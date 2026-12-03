@@ -71,6 +71,7 @@ const DATA_PATHS=['data/market_pulse_combined.json','./data/market_pulse_combine
 const LAST_PATHS=['data/last_updated.json','./data/last_updated.json','last_updated.json','./last_updated.json'];
 const TECH_PATHS=['data/technical_summary.json','./data/technical_summary.json','technical_summary.json','./technical_summary.json'];
 const AI_PULSE_PATHS=['data/ai_pulse.json','./data/ai_pulse.json','ai_pulse.json','./ai_pulse.json'];
+const VALIDATION_PATHS=['data/validation_report.json','./data/validation_report.json','validation_report.json','./validation_report.json'];
 const MONTHS=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
 const GROUP_ORDER=['US Markets','Canada Markets','India Markets','Global / International','Gold','Silver & Other Metals','Crude Oil & Commodities','Natural Gas','Bonds Universe','Crypto'];
 const GROUP_LABELS={
@@ -96,7 +97,7 @@ async function fetchFirst(paths,optional=false){let e;for(const p of paths){try{
 function num(v){if(v===null||v===undefined||v==='')return null;if(typeof v==='number')return isFinite(v)?v:null;const n=parseFloat(String(v).replace('%','').replace('+','').replace(/,/g,''));return isFinite(n)?n:null}
 function get(o,paths,f=null){for(const p of paths){let x=o;for(const k of p.split('.')){if(x&&Object.prototype.hasOwnProperty.call(x,k))x=x[k];else{x=undefined;break}}if(x!==undefined&&x!==null&&x!=='')return x}return f}
 function fmt(v,d=1){const n=num(v);return n===null?'—':(n>=0?'+':'')+n.toFixed(d)+'%'}function money(v){const n=num(v);if(n===null)return'—';return n>=1000?n.toLocaleString(undefined,{maximumFractionDigits:0}):n.toLocaleString(undefined,{maximumFractionDigits:2})}function cls(v){const n=num(v);return n===null?'z':n>=0?'p':'n'}function avg(a){const x=a.map(num).filter(v=>v!==null);return x.length?x.reduce((p,c)=>p+c,0)/x.length:null}function esc(s){return String(s??'').replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]))}
-function cy(){return new Date().getFullYear()}function cm(){return new Date().getMonth()}function itemName(i){return i.name||i.display_name||i.long_name||i.symbol||'Unknown'}function sectorTargetName(i){return get(i,['variant','exposure_detail','sector_name','display_sector','mapped_sector','target_sector','proxy_for','underlying_sector','classification.sector','meta.sector_name','sector_group','subsector'],null)}function proxyLine(i){const target=sectorTargetName(i),nm=itemName(i);if(target&&String(target)!==String(nm))return `${esc(target)} · ${esc(i.symbol)} / ${esc(nm)}`;return `${esc(i.symbol)}`}function normKey(x){return String(x||'').toLowerCase().replace(/[^a-z0-9]/g,'')}function canonicalGroupKey(x){const k=normKey(x);for(const [raw,label] of Object.entries(GROUP_LABELS)){if(normKey(raw)===k||normKey(label)===k)return label}return x||'Group'}function groupName(g){return canonicalGroupKey(g?.market_group||g?.display_name||g?.name||'Group')}function groupBenchSymbol(g){const key=canonicalGroupKey(g?.market_group||g?.display_name||g?.name);return BENCH[key]||BENCH[g?.market_group]||g?.benchmark_symbol}function safeSym(s){return String(s||'').replace(/\^/g,'').replace(/=/g,'').replace(/\./g,'_').toUpperCase()}
+function cy(){return new Date().getFullYear()}function cm(){return new Date().getMonth()}function itemName(i){return i.name||i.display_name||i.long_name||i.symbol||'Unknown'}function sectorTargetName(i){return get(i,['variant','exposure_detail','sector_name','display_sector','mapped_sector','target_sector','proxy_for','underlying_sector','classification.sector','meta.sector_name','sector_group','subsector'],null)}function proxyLine(i){const target=sectorTargetName(i),nm=itemName(i);if(target&&String(target)!==String(nm))return `${esc(target)} · ${esc(i.symbol)} / ${esc(nm)}`;return `${esc(i.symbol)}`}function normKey(x){return String(x||'').toLowerCase().replace(/[^a-z0-9]/g,'')}function canonicalGroupKey(x){const k=normKey(x);for(const [raw,label] of Object.entries(GROUP_LABELS)){if(normKey(raw)===k||normKey(label)===k)return label}return x||'Group'}function groupName(g){return canonicalGroupKey(g?.market_group||g?.display_name||g?.name||'Group')}function groupBenchSymbol(g){return g?.benchmark_symbol||null}function safeSym(s){return String(s||'').replace(/\^/g,'').replace(/=/g,'').replace(/\./g,'_').toUpperCase()}
 function ret(i,k){return num(get(i,[`returns.${k}`,`returns.${k.toUpperCase()}`,`kpi.${k}`,`kpi.${k.toUpperCase()}`,k,`${k}_pct`,`return_${k}`]))}function mtd(i){return ret(i,'mtd')}function ytd(i){return ret(i,'ytd')}function r1m(i){return ret(i,'r1m')}function r3m(i){return ret(i,'r3m')}function close(i){return num(get(i,['last_close','close','price','last_price','current_price','Current_Price','kpi.close','kpi.last_close']))}function daily(i){return num(get(i,['returns.r1d','returns.d1','returns.day','returns.daily','returns.daily_pct','returns.one_day','returns.1d','kpi.r1d','kpi.d1','kpi.day','kpi.daily','r1d','d1','day_change_pct','daily_change_pct','pct_change','change_pct','regularMarketChangePercent','price_change_pct']))}
 function dd(i){return num(get(i,['drawdown.current_drawdown','drawdown.current_drawdown_pct','drawdown.current_dd','drawdown.current_dd_pct','drawdown.curdd','drawdown.curdd_pct','kpi.curdd','kpi.current_dd','kpi.current_drawdown','current_dd','current_drawdown','curdd','dd','drawdown.max_drawdown','maxdd','kpi.maxdd']))}
 function maxdd(i){return num(get(i,['drawdown.max_drawdown','drawdown.max_drawdown_pct','drawdown.maxdd','drawdown.maxdd_pct','kpi.maxdd','maxdd','max_drawdown']))}
@@ -136,11 +137,11 @@ function priceVsLevels(i){const c=num(close(i)),p=level(i,'pivot'),s1=level(i,'s
 function hasClose(i){return close(i)!==null}
 function hasReturns(i){return ['daily','mtd','ytd','r1m','r3m','r6m','r1y','weekly','monthly','annual'].some(k=>ret(i,k)!==null)}
 function hasTechLevels(i,tf=STATE.techTf){return ['pivot','s1','s2','r1','r2','bc','tc','cpr_low','cpr_high'].some(k=>level(i,k,tf)!==null)}
-function techCoverage(i,tf=STATE.techTf){const c=hasClose(i),r=hasReturns(i),t=hasTechLevels(i,tf);if(c&&r&&t)return 'complete';if(c||r||t)return 'partial';return 'pending'}
+function techCoverage(i,tf=STATE.techTf){const declared=techRec(i)?.technical_coverage?.status;if(['complete','partial','pending'].includes(declared))return declared;const r=techRec(i),t=r.technicals||{},rot=r.rotation||{},v=r.vsa||{};const checks=[t.daily?.ma18!==null&&t.daily?.ma18!==undefined,t.weekly?.ma18!==null&&t.weekly?.ma18!==undefined,hasTechLevels(i,'weekly'),hasTechLevels(i,'monthly'),['leading','improving','weakening','lagging'].includes(rot.daily_price_rrg?.quadrant),['leading','improving','weakening','lagging'].includes((rot.weekly_price_rrg||rot.return_rrg)?.quadrant),v.daily?.signal&&v.daily.signal!=='Unavailable',v.weekly?.signal&&v.weekly.signal!=='Unavailable'];return checks.every(Boolean)?'complete':checks.some(Boolean)?'partial':'pending'}
 function coverageSummary(items,tf=STATE.techTf){return items.reduce((a,i)=>{a[techCoverage(i,tf)]++;return a},{complete:0,partial:0,pending:0})}
 
-function setUpdated(){const ts=STATE.last?.generated_at||STATE.data?.generated_at,count=STATE.last?.universe_count||STATE.data?.universe_count||STATE.items.length;document.getElementById('updated').textContent=ts?`Updated ${String(ts).replace('T',' ').replace('+00:00',' UTC')} · ${count} items`:`${count} items`}
-function groupBench(g){const sym=groupBenchSymbol(g);return (g.items||[]).find(i=>String(i.symbol)===String(sym))||(g.items||[]).find(i=>String(i.benchmark_ticker)===String(sym))||(g.items||[]).find(i=>String(i.role||'').toLowerCase().includes('benchmark'))||(g.items||[]).find(i=>MAJOR_SYMS.includes(String(i.symbol)))||(g.items||[])[0]}
+function setUpdated(){const ts=STATE.last?.generated_at||STATE.data?.generated_at,count=STATE.last?.universe_count||STATE.data?.universe_count||STATE.items.length;const src=STATE.last?.source_freshness||{};const stale=Object.entries(src).filter(([,v])=>v.status==='stale'||v.status==='missing').map(([k])=>k);document.getElementById('updated').textContent=(ts?`Snapshot ${String(ts).replace('T',' ').replace('+00:00',' UTC')} · ${count} instruments`:`${count} instruments`)+(stale.length?` · Stale sources: ${stale.join(', ')}`:'')}
+function groupBench(g){const sym=groupBenchSymbol(g);if(!sym)return null;return (g.items||[]).find(i=>String(i.symbol)===String(sym))||null}
 function benchmarks(){return STATE.groups.map(g=>{const b=groupBench(g);return b?{...b,display_group:groupName(g),asset_key:(g.market_group+'_'+b.symbol).replace(/[^A-Za-z0-9_]/g,'_')}:null}).filter(Boolean)}
 function broadAssets(){const arr=[];const seen=new Set();function add(i,label){if(!i||!i.symbol)return;const key=String(i.symbol).toUpperCase();if(seen.has(key))return;seen.add(key);arr.push({...i,display_group:label||i.group_display_name||i.market_group,asset_key:safeSym(i.symbol)})}benchmarks().forEach(b=>add(b,b.display_group));STATE.items.forEach(i=>{const role=String(i.role||i.type||i.category||'').toLowerCase();if(MAJOR_SYMS.includes(String(i.symbol))||role.includes('benchmark')||role.includes('major')||role.includes('market')||role.includes('index'))add(i,i.group_display_name)});return arr}
 function groupByAny(names){const set=names.map(normKey);return STATE.groups.find(g=>set.includes(normKey(g.market_group))||set.includes(normKey(groupName(g)))||set.includes(normKey(canonicalGroupKey(g.market_group))))}
@@ -151,6 +152,10 @@ function topStripItems(){const order=[
 ];
   const seen=new Set(),out=[];
   order.forEach(o=>{const g=groupByAny(o.names);const b=g?groupBench(g):null;if(b&&b.symbol&&!seen.has(String(b.symbol).toUpperCase())){seen.add(String(b.symbol).toUpperCase());out.push({...b,display_group:o.label,asset_key:safeSym(b.symbol)})}});
+  // Commodity and crypto prices are shown as explicit constituents, not as a
+  // fabricated single benchmark for the mixed Commodities & Alternatives group.
+  const crossAssets=[['GC=F','Gold'],['SI=F','Silver'],['CL=F','Crude Oil'],['NG=F','Natural Gas'],['BTC-USD','Bitcoin'],['ETH-USD','Ethereum']];
+  crossAssets.forEach(([symbol,label])=>{const item=STATE.items.find(i=>String(i.symbol).toUpperCase()===symbol.toUpperCase());if(item&&!seen.has(symbol.toUpperCase())){seen.add(symbol.toUpperCase());out.push({...item,display_group:label,asset_key:safeSym(symbol)})}});
   return out;
 }
 function buildStrip(){const benches=topStripItems();const el=document.getElementById('mktStrip');if(!el)return;el.innerHTML=benches.map(b=>{const d=daily(b);return`<div class="ms" onclick="showBroadAsset('${esc(b.asset_key)}')"><div class="ms-n">${esc(b.display_group||b.market_group)} · ${esc(b.symbol)}</div><div class="ms-p">${money(close(b))}</div><div class="ms-v ${cls(d)}">D ${fmt(d)}</div></div>`}).join('')}
@@ -189,7 +194,8 @@ function yearCards(i){const yrs=Object.keys(annualObj(i)).map(Number).filter(Boo
 function seasonalityGrid(i){return`<div class="seas-grid">${MONTHS.map((m,mi)=>{let v=num(get(i,[`seasonality.monthly_avg.${m.toLowerCase()}`,`seas.avg.${mi}`,`seasonality.avg.${mi}`]));if(v===null){const yrs=monthlyObj(i);v=avg(Object.keys(yrs).filter(y=>+y<cy()).map(y=>monthly(i,y,mi)))}return`<div class="seas-card"><div class="seas-m">${m}</div><div class="seas-v ${cls(v)}">${fmt(v)}</div><div class="small">${posRate(i,mi)!==null?fmt(posRate(i,mi),0):''}</div></div>`}).join('')}</div>`}
 function singleCalendarHeatmap(i){return`<div class="grid g2"><div>${yearCards(i)}</div><div>${monthlyHeatmap([i],true)}</div></div>`}
 function monthlyHeatmap(items,single=false){const years=single?Object.keys(monthlyObj(items[0]||{})).map(Number).filter(Boolean).sort((a,b)=>b-a).slice(0,16):[cy()];return`<div class="table-wrap"><table class="hm"><tr><th>${single?'Year':'Instrument'}</th>${single?'': '<th>Close</th><th>YTD</th>'}${MONTHS.map(m=>`<th>${m}</th>`).join('')}</tr>${single?years.map(y=>`<tr><td class="name">${y}</td>${MONTHS.map((m,mi)=>{const v=monthly(items[0],y,mi);return`<td style="${heatColor(v)}">${v===null?'—':fmt(v)}</td>`}).join('')}</tr>`).join(''):items.map(i=>`<tr><td class="name">${esc(i.symbol)}<div class="small">${esc(i.display_group||itemName(i)).slice(0,36)}</div></td><td>${money(close(i))}</td><td style="${heatColor(ytd(i))}">${fmt(ytd(i))}</td>${MONTHS.map((m,mi)=>{const v=monthly(i,cy(),mi),show=v??(mi===cm()?mtd(i):null);return`<td style="${heatColor(show)}">${show===null?'—':fmt(show)}</td>`}).join('')}</tr>`).join('')}</table></div>`}
-function renderDetail(){const g=STATE.groups.find(x=>x.market_group===STATE.group)||STATE.groups[0],items=g?.items||[],bench=groupBench(g||{});const leaders=[...items].filter(i=>mtd(i)!==null).sort((a,b)=>mtd(b)-mtd(a)).slice(0,10),lags=[...items].filter(i=>mtd(i)!==null).sort((a,b)=>mtd(a)-mtd(b)).slice(0,10);const rows=items.map(i=>({Symbol:i.symbol,Name:itemName(i),Close:close(i),MTD:mtd(i),YTD:ytd(i),'MTD vs Benchmark':bench?(mtd(i)-mtd(bench)):null,MonthAvg:monthAvg(i),AvgAnnual:avgAnnual(i),CurrentDD:dd(i),Signal:signal(i),_item:i}));const s=summaries(items);document.getElementById('app').innerHTML=`<div class="intel"><div class="intel-l">${esc(groupName(g))} intelligence summary</div><div class="intel-t"><b>${esc(groupName(g))}</b> average MTD is <b class="${cls(s.m)}">${fmt(s.m)}</b> versus benchmark <b>${esc(bench?.symbol||'—')}</b> MTD <b class="${cls(mtd(bench||{}))}">${fmt(mtd(bench||{}))}</b>. Breadth is <b>${s.pos}/${items.length}</b> positive. Current average drawdown is <b class="${cls(s.cd)}">${fmt(s.cd)}</b>. Benchmark close: <b>${money(close(bench||{}))}</b>.</div></div><div class="grid g2"><div class="pnl"><div class="ptl">Top 10 leaders <span>Close + MTD</span></div>${leaderList(leaders,bench)}</div><div class="pnl"><div class="ptl">Top 10 laggards <span>Close + MTD</span></div>${leaderList(lags,bench)}</div></div><div class="pnl"><div class="ptl">Group instruments — returns, MTD vs benchmark, drawdown, zones</div>${controls('detail')}${sortableTable(rows,'detail')}</div><div class="pnl"><div class="ptl">Combined Annual + Monthly heatmap — ${esc(groupName(g))}</div>${monthlyHeatmap(items.slice(0,80),false)}</div><div class="grid g2"><div class="pnl"><div class="ptl">Drawdown analysis</div>${drawdownTable(items)}</div><div class="pnl"><div class="ptl">Support zones</div>${supportTable(items)}</div></div>`}
+function sectorRollups(items){const by={};items.forEach(i=>{const key=String(i.sector_group||i.subsector||i.category||i.type||'Unclassified').trim()||'Unclassified';(by[key]||(by[key]=[])).push(i)});return Object.entries(by).map(([sector,a])=>({Sector:sector,Instruments:a.length,'Positive MTD':a.filter(x=>num(mtd(x))>0).length,'Average MTD':avg(a.map(mtd)),'Average YTD':avg(a.map(ytd)),'Average Drawdown':avg(a.map(dd)),_item:a[0]})).sort((a,b)=>b.Instruments-a.Instruments)}
+function renderDetail(){const g=STATE.groups.find(x=>x.market_group===STATE.group)||STATE.groups[0],items=g?.items||[],bench=groupBench(g||{});const leaders=[...items].filter(i=>mtd(i)!==null).sort((a,b)=>mtd(b)-mtd(a)).slice(0,10),lags=[...items].filter(i=>mtd(i)!==null).sort((a,b)=>mtd(a)-mtd(b)).slice(0,10);const rows=items.map(i=>({Symbol:i.symbol,Name:itemName(i),Close:close(i),MTD:mtd(i),YTD:ytd(i),'MTD vs Benchmark':bench?(mtd(i)-mtd(bench)):null,MonthAvg:monthAvg(i),AvgAnnual:avgAnnual(i),CurrentDD:dd(i),Signal:signal(i),_item:i}));const s=summaries(items);const benchmarkText=bench?`versus benchmark <b>${esc(bench.symbol)}</b> MTD <b class="${cls(mtd(bench))}">${fmt(mtd(bench))}</b>. Benchmark close: <b>${money(close(bench))}</b>.`:'<b>No single representative benchmark.</b> This is a multi-asset group; compare constituents using their individual benchmark assignments.';document.getElementById('app').innerHTML=`<div class="intel"><div class="intel-l">${esc(groupName(g))} intelligence summary</div><div class="intel-t"><b>${esc(groupName(g))}</b> average MTD is <b class="${cls(s.m)}">${fmt(s.m)}</b> ${benchmarkText} Breadth is <b>${s.pos}/${items.length}</b> positive. Current average drawdown is <b class="${cls(s.cd)}">${fmt(s.cd)}</b>.</div></div><div class="grid g2"><div class="pnl"><div class="ptl">Top 10 leaders <span>Close + MTD</span></div>${leaderList(leaders,bench)}</div><div class="pnl"><div class="ptl">Top 10 laggards <span>Close + MTD</span></div>${leaderList(lags,bench)}</div></div><div class="pnl"><div class="ptl">Sector / subgroup breadth and performance</div>${sortableTable(sectorRollups(items),'sectorRollup')}</div><div class="pnl"><div class="ptl">Group instruments — returns, MTD vs benchmark, drawdown, zones</div>${controls('detail')}${sortableTable(rows,'detail')}</div><div class="pnl"><div class="ptl">Combined Annual + Monthly heatmap — ${esc(groupName(g))}</div>${monthlyHeatmap(items.slice(0,80),false)}</div><div class="grid g2"><div class="pnl"><div class="ptl">Drawdown analysis</div>${drawdownTable(items)}</div><div class="pnl"><div class="ptl">Support zones</div>${supportTable(items)}</div></div>`}
 function leaderList(items,bench){return items.length?items.map((i,idx)=>{const rel=bench?(mtd(i)-mtd(bench)):null;return`<div style="display:grid;grid-template-columns:28px 1fr 76px 76px 82px;gap:8px;align-items:center;border-bottom:1px solid #f3f4f6;padding:6px 0"><b class="small">${idx+1}</b><span><b>${esc(sectorTargetName(i)||itemName(i))}</b><br><span class="small mono">${proxyLine(i)} · Close ${money(close(i))}</span></span><b class="mono ${cls(mtd(i))}">${fmt(mtd(i))}</b><span class="mono">${money(close(i))}</span><b class="mono ${cls(rel)}">${fmt(rel)}</b></div>`}).join(''):'<div class="small">No data available.</div>'}
 function controls(scope){return`<div class="controls"><input class="search" placeholder="Filter symbol/name…" value="${esc(STATE.filter)}" oninput="STATE.filter=this.value;render()"></div>`}
 
@@ -235,78 +241,57 @@ function combinedInterpretation(daily,weekly,quadrant){
   return 'Mixed signals · wait for confirmation';
 }
 function rrgQuadrantLabel(q){return q?String(q).replaceAll('_',' ').replace(/\b\w/g,c=>c.toUpperCase()):'Unavailable'}
+function rrgChartHtml(items,tf){
+  const points=items.map(i=>{const r=techRec(i)?.rotation||{};const p=tf==='daily'?r.daily_price_rrg:(r.weekly_price_rrg||r.return_rrg);return p&&['leading','improving','weakening','lagging'].includes(String(p.quadrant||'').toLowerCase())?{symbol:i.symbol,x:num(p.rs_ratio),y:num(p.rs_momentum),q:String(p.quadrant).toLowerCase()}:null}).filter(p=>p&&p.x!==null&&p.y!==null);
+  if(!points.length)return `<div class="small">No valid ${tf} RRG coordinates in this snapshot.</div>`;
+  const minX=Math.min(90,Math.floor((Math.min(...points.map(p=>p.x))-2)/5)*5),maxX=Math.max(110,Math.ceil((Math.max(...points.map(p=>p.x))+2)/5)*5),minY=Math.min(90,Math.floor((Math.min(...points.map(p=>p.y))-2)/5)*5),maxY=Math.max(110,Math.ceil((Math.max(...points.map(p=>p.y))+2)/5)*5);
+  const W=520,H=330,L=48,R=14,T=18,B=38,pw=W-L-R,ph=H-T-B,x=v=>L+(v-minX)/(maxX-minX)*pw,y=v=>T+ph-(v-minY)/(maxY-minY)*ph,cx=x(100),cy=y(100),colors={leading:'#16a34a',improving:'#2563eb',weakening:'#d97706',lagging:'#dc2626'};
+  let svg=`<svg viewBox="0 0 ${W} ${H}" style="width:100%;height:auto" role="img" aria-label="${tf} relative rotation scatter chart"><rect x="${L}" y="${T}" width="${cx-L}" height="${cy-T}" fill="#2563eb" opacity=".08"/><rect x="${cx}" y="${T}" width="${W-R-cx}" height="${cy-T}" fill="#16a34a" opacity=".08"/><rect x="${L}" y="${cy}" width="${cx-L}" height="${T+ph-cy}" fill="#dc2626" opacity=".08"/><rect x="${cx}" y="${cy}" width="${W-R-cx}" height="${T+ph-cy}" fill="#d97706" opacity=".08"/><line x1="${cx}" y1="${T}" x2="${cx}" y2="${T+ph}" stroke="#64748b" stroke-dasharray="4 4"/><line x1="${L}" y1="${cy}" x2="${W-R}" y2="${cy}" stroke="#64748b" stroke-dasharray="4 4"/><text x="${L+7}" y="${T+13}" font-size="10">IMPROVING</text><text x="${cx+7}" y="${T+13}" font-size="10">LEADING</text><text x="${L+7}" y="${T+ph-7}" font-size="10">LAGGING</text><text x="${cx+7}" y="${T+ph-7}" font-size="10">WEAKENING</text>`;
+  points.forEach(p=>{svg+=`<circle cx="${x(p.x)}" cy="${y(p.y)}" r="4" fill="${colors[p.q]}" stroke="white" stroke-width=".8"><title>${esc(p.symbol)} · ${p.q} · RS ${p.x.toFixed(2)} · Momentum ${p.y.toFixed(2)}</title></circle>`});
+  const labelled=[...points].sort((a,b)=>Math.abs(b.x-100)+Math.abs(b.y-100)-Math.abs(a.x-100)-Math.abs(a.y-100)).slice(0,12);
+  labelled.forEach(p=>{svg+=`<text x="${x(p.x)+5}" y="${y(p.y)-5}" font-size="8">${esc(p.symbol)}</text>`});
+  svg+=`<text x="${L+pw/2}" y="${H-6}" text-anchor="middle" font-size="10">RS-Ratio</text><text x="12" y="${T+ph/2}" transform="rotate(-90 12 ${T+ph/2})" text-anchor="middle" font-size="10">RS-Momentum</text></svg>`;
+  return `<div>${svg}<div class="small">${points.length}/${items.length} valid ${tf} RRG records · centre = 100</div></div>`;
+}
 function renderTechnical(){
   const groups=['ALL',...STATE.groups.map(g=>g.market_group)];
   let base=STATE.techGroup==='ALL'?STATE.items:STATE.items.filter(i=>i.market_group===STATE.techGroup);
   const cov=coverageSummary(base,STATE.techTf);
   let items=base;
   if(STATE.techCoverage&&STATE.techCoverage!=='all')items=base.filter(i=>techCoverage(i,STATE.techTf)===STATE.techCoverage);
+  const validQuadrant=q=>['leading','improving','weakening','lagging'].includes(String(q||'').toLowerCase());
+  const counts={
+    daily_ma18:base.filter(i=>num(techRec(i)?.technicals?.daily?.ma18)!==null).length,
+    weekly_ma18:base.filter(i=>num(techRec(i)?.technicals?.weekly?.ma18)!==null).length,
+    weekly_pivot:base.filter(i=>num(techRec(i)?.technicals?.weekly?.pivot)!==null).length,
+    monthly_pivot:base.filter(i=>num(techRec(i)?.technicals?.monthly?.pivot)!==null).length,
+    annual_pivot:base.filter(i=>num(techRec(i)?.technicals?.annual?.pivot)!==null).length,
+    daily_rrg:base.filter(i=>validQuadrant(techRec(i)?.rotation?.daily_price_rrg?.quadrant)).length,
+    weekly_rrg:base.filter(i=>validQuadrant(techRec(i)?.rotation?.weekly_price_rrg?.quadrant)).length,
+    daily_vsa:base.filter(i=>!!techRec(i)?.vsa?.daily?.signal).length,
+    weekly_vsa:base.filter(i=>!!techRec(i)?.vsa?.weekly?.signal).length
+  };
+  const freshnessHtml=Object.entries(STATE.last?.source_files||{}).map(([bucket,stamp])=>`<div class="kpi"><div class="kl">${esc(bucket.replaceAll('_',' ').replace('.json',''))}</div><div class="kv">${esc(stamp||'—')}</div><div class="ks">Source file timestamp</div></div>`).join('');
   const rows=items.map(i=>{
-    const daily=technicalSignalRecord(i,'daily_signal');
-    const weekly=technicalSignalRecord(i,'weekly_signal');
-    const rec=techRec(i), rotation=rec.rotation||{};
-    const weeklyRrg=rrgPoint(rotation.weekly_price_rrg||rotation.return_rrg);
-    const dailyRrg=rrgPoint(rotation.daily_price_rrg);
-    const vsa=rec.vsa||{};
-    const dailyVsa=vsa.daily||{}, weeklyVsa=vsa.weekly||{};
-    return {
-      Symbol:i.symbol,
-      Group:i.market_group,
-      'Name ▲':itemName(i),
-      Close:close(i),
-      MTD:mtd(i),
-      YTD:ytd(i),
-      CurrentDD:dd(i),
-      MaxDD:maxdd(i),
-      'Daily Signal ▲':daily?.signal||'Watch',
-      'Daily Signal Levels':daily?.signal_level||'Unavailable',
-      'Weekly Signal ▲':weekly?.signal||'Watch',
-      'Weekly Signal Levels':weekly?.signal_level||'Unavailable',
-      'Daily Pivot':compactPivot(daily),
-      'Weekly Pivot':compactPivot(weekly),
-      Coverage:techCoverage(i,STATE.techTf),
-      'Weekly Price RRG':rrgQuadrantLabel(weeklyRrg?.quadrant),
-      'Weekly RS-Ratio':weeklyRrg?.rs_ratio??null,
-      'Weekly RS-Momentum':weeklyRrg?.rs_momentum??null,
-      'Daily Price RRG':rrgQuadrantLabel(dailyRrg?.quadrant),
-      'Daily RS-Ratio':dailyRrg?.rs_ratio??null,
-      'Daily RS-Momentum':dailyRrg?.rs_momentum??null,
-      'Daily VSA':dailyVsa.signal||'Unavailable',
-      'Weekly VSA':weeklyVsa.signal||'Unavailable',
-      'VSA Confirmation':rec.combined_interpretation?.vsa_confirmation||'Unavailable',
+    const record=techRec(i),tech=record.technicals||{},dailySignal=tech.daily_signal||{},weeklySignal=tech.weekly_signal||{},weekly=tech.weekly||{},monthly=tech.monthly||{},annual=tech.annual||{};
+    const rotation=record.rotation||{},weeklyRrg=rotation.weekly_price_rrg||rotation.return_rrg,dailyRrg=rotation.daily_price_rrg,vsa=record.vsa||{},dailyVsa=vsa.daily||{},weeklyVsa=vsa.weekly||{};
+    return {Symbol:i.symbol,Group:i.market_group,Name:itemName(i),Close:close(i),MTD:mtd(i),YTD:ytd(i),CurrentDD:dd(i),MaxDD:maxdd(i),
+      'Daily MA18':tech.daily?.ma18??null,'Daily MA18 Distance %':tech.daily?.distance_to_ma18_pct??null,'Daily MA18 Slope %':'Not supplied',
+      'Weekly MA18':weekly.ma18??null,'Weekly MA18 Distance %':weekly.distance_to_ma18_pct??null,'Weekly MA18 Slope %':'Not supplied',
+      'Daily Signal':dailySignal.signal||'Unavailable','Daily Signal Pivot':compactPivot(dailySignal),'Daily Signal Ref Date':dailySignal.source_period_end||'—',
+      'Weekly Signal':weeklySignal.signal||'Unavailable','Weekly Signal Pivot':compactPivot(weeklySignal),'Weekly Signal Ref Date':weeklySignal.source_period_end||'—',
+      'Weekly Pivot':compactPivot(weekly),'Monthly Pivot':compactPivot(monthly),'Annual Pivot':compactPivot(annual),
+      'Daily Signal Level':dailySignal.signal_level||'Unavailable','Weekly Signal Level':weeklySignal.signal_level||'Unavailable',
+      Coverage:techCoverage(i,STATE.techTf),'Daily RRG':rrgQuadrantLabel(dailyRrg?.quadrant),'Daily RS-Ratio':dailyRrg?.rs_ratio??null,'Daily RS-Momentum':dailyRrg?.rs_momentum??null,
+      'Weekly RRG':rrgQuadrantLabel(weeklyRrg?.quadrant),'Weekly RS-Ratio':weeklyRrg?.rs_ratio??null,'Weekly RS-Momentum':weeklyRrg?.rs_momentum??null,
+      'Daily VSA':dailyVsa.signal||'Unavailable','Weekly VSA':weeklyVsa.signal||'Unavailable',
+      'VSA Confirmation':record.combined_interpretation?.vsa_confirmation||'Unavailable',
       'Rotation Direction':rotationDirection(dailyRrg||weeklyRrg),
-      'Combined Interpretation':rec.combined_interpretation?.interpretation||'Rotation/VSA evidence pending',
-      _item:i
-    };
+      'Combined Interpretation':record.combined_interpretation?.interpretation||'Rotation/VSA evidence pending',_item:i};
   });
-  const rotationCount=base.filter(i=>techRec(i)?.rotation?.weekly_price_rrg||techRec(i)?.rotation?.return_rrg).length;
-  const dailyRrgCount=base.filter(i=>techRec(i)?.rotation?.daily_price_rrg).length;
-  const vsaCount=base.filter(i=>techRec(i)?.vsa?.daily||techRec(i)?.vsa?.weekly).length;
-  document.getElementById('app').innerHTML=`
-    <div class="pnl">
-      <div class="ptl">
-        Technical Analysis — one table, table-level filters
-        <span>${rows.length} shown · ${cov.complete} complete · ${cov.partial} partial · ${cov.pending} pending · Weekly RRG ${rotationCount}/${base.length} · Daily RRG ${dailyRrgCount}/${base.length} · VSA ${vsaCount}/${base.length}</span>
-      </div>
-      <div class="controls">
-        <select class="select" onchange="STATE.techGroup=this.value;STATE.filter='';render()">
-          ${groups.map(g=>`<option value="${esc(g)}" ${STATE.techGroup===g?'selected':''}>${esc(g==='ALL'?'All Markets':g)}</option>`).join('')}
-        </select>
-        <select class="select" onchange="STATE.techTf=this.value;render()">
-          <option value="weekly" ${STATE.techTf==='weekly'?'selected':''}>Weekly</option>
-          <option value="monthly" ${STATE.techTf==='monthly'?'selected':''}>Monthly</option>
-          <option value="annual" ${STATE.techTf==='annual'?'selected':''}>Annual</option>
-        </select>
-        <select class="select" onchange="STATE.techCoverage=this.value;STATE.filter='';render()">
-          <option value="complete" ${STATE.techCoverage==='complete'?'selected':''}>Complete technical rows</option>
-          <option value="partial" ${STATE.techCoverage==='partial'?'selected':''}>Partial / price rows</option>
-          <option value="pending" ${STATE.techCoverage==='pending'?'selected':''}>Data pending rows</option>
-          <option value="all" ${STATE.techCoverage==='all'?'selected':''}>All ${base.length} instruments</option>
-        </select>
-        <input class="search" placeholder="Filter symbol/name/rotation/VSA…" value="${esc(STATE.filter)}" oninput="STATE.filter=this.value;render()">
-      </div>
-      ${sortableTable(rows,'technical')}
-    </div>`;
+  const components=Object.keys(counts);
+  const componentHtml=Object.entries(counts).map(([k,v])=>`<div class="kpi"><div class="kl">${esc(k.replaceAll('_',' '))}</div><div class="kv">${v}/${base.length}</div></div>`).join('');
+  document.getElementById('app').innerHTML=`<div class="pnl"><div class="ptl">Data quality and freshness <span>${STATE.items.length} instruments · complete ${cov.complete} · partial ${cov.partial} · pending ${cov.pending}</span></div><div class="grid g4">${freshnessHtml||'<div class="small">No regional freshness manifest available.</div>'}</div></div><div class="pnl"><div class="ptl">Indicator coverage <span>Valid records only; unavailable values are not counted</span></div><div class="grid g4">${componentHtml}</div></div><div class="grid g2"><div class="pnl"><div class="ptl">Daily price RRG <span>Relative strength and momentum</span></div>${rrgChartHtml(base,'daily')}</div><div class="pnl"><div class="ptl">Weekly price RRG <span>Completed weekly observations</span></div>${rrgChartHtml(base,'weekly')}</div></div><div class="pnl"><div class="ptl">Technical Analysis <span>${rows.length} shown · ${cov.complete} truly complete · ${cov.partial} partial · ${cov.pending} pending</span></div><div class="controls"><select class="select" onchange="STATE.techGroup=this.value;STATE.filter='';render()">${groups.map(g=>`<option value="${esc(g)}" ${STATE.techGroup===g?'selected':''}>${esc(g==='ALL'?'All Markets':g)}</option>`).join('')}</select><select class="select" onchange="STATE.techTf=this.value;render()"><option value="daily" ${STATE.techTf==='daily'?'selected':''}>Daily</option><option value="weekly" ${STATE.techTf==='weekly'?'selected':''}>Weekly</option><option value="monthly" ${STATE.techTf==='monthly'?'selected':''}>Monthly</option><option value="annual" ${STATE.techTf==='annual'?'selected':''}>Annual</option></select><select class="select" onchange="STATE.techCoverage=this.value;STATE.filter='';render()"><option value="complete" ${STATE.techCoverage==='complete'?'selected':''}>Complete evidence</option><option value="partial" ${STATE.techCoverage==='partial'?'selected':''}>Partial evidence</option><option value="pending" ${STATE.techCoverage==='pending'?'selected':''}>Pending</option><option value="all" ${STATE.techCoverage==='all'?'selected':''}>All ${base.length} instruments</option></select><input class="search" placeholder="Filter symbol/name/rotation/VSA…" value="${esc(STATE.filter)}" oninput="STATE.filter=this.value;render()"></div>${sortableTable(rows,'technical')}</div>`;
 }
 function sortableTable(rows,key){const f=(STATE.filter||'').toLowerCase();if(f)rows=rows.filter(r=>Object.values(r).some(v=>String(v??'').toLowerCase().includes(f)));const cols=Object.keys(rows[0]||{}).filter(c=>c!=='_item'),sort=STATE.sort[key]||{col:null,dir:1};if(sort.col)rows=[...rows].sort((a,b)=>{const av=a[sort.col],bv=b[sort.col],an=num(av),bn=num(bv);if(an!==null&&bn!==null)return(an-bn)*sort.dir;return String(av??'').localeCompare(String(bv??''))*sort.dir});const technical=key==='technical';return`<div class="table-wrap ${technical?'index-table-wrap':''}"><table class="${technical?'index-table':''}"><tr>${cols.map(c=>`<th onclick="sortTable('${key}','${esc(c)}')">${esc(c)} ${sort.col===c?(sort.dir>0?'▲':'▼'):''}</th>`).join('')}</tr>${rows.map(r=>`<tr>${cols.map(c=>cell(c,r[c])).join('')}</tr>`).join('')||'<tr><td>No rows</td></tr>'}</table></div>`}
 function cell(c,v){
@@ -350,7 +335,7 @@ function aiList(items){return items&&items.length?'<ul>'+items.map(x=>'<li>'+esc
 function aiAnalysisCards(items,limited=false){return items&&items.length?items.map(x=>`<article class="ai-pulse-row"><div class="ai-pulse-row-head"><b>${esc(x.symbol||'')}</b><span class="ai-pill">${esc(x.priority|| (limited?'Limited data':'Full data'))}</span></div><div>${esc(x.view||x.rationale||'')}</div>${x.evidence?`<div class="ai-muted">Evidence: ${esc(Array.isArray(x.evidence)?x.evidence.join(' · '):x.evidence)}</div>`:''}${x.available_evidence?`<div class="ai-muted">Available: ${esc(x.available_evidence.join(', '))}</div>`:''}${x.limitations?`<div class="ai-muted">Unavailable: ${esc(x.limitations.join(', '))}</div>`:''}</article>`).join(''):'<div class="ai-muted">No instrument commentary generated for this section.</div>'}
 function renderAIPulse(){
  const d=STATE.aiPulse;
- if(!d){document.getElementById('app').innerHTML='<div class="err">AI Pulse is not available yet. The daily AI workflow may not have completed successfully.</div>';return}
+ if(!d){document.getElementById('app').innerHTML='<div class="err">No complete AI Pulse matches the current Technical Summary snapshot. The previous AI run may be stale or the latest synthesis may have failed.</div>';return}
  const groups=Array.isArray(d.quantitative_group_analysis)?d.quantitative_group_analysis:[];
  const narratives=Array.isArray(d.group_analysis)?d.group_analysis:[];
  const daily=Array.isArray(d.daily_picks)?d.daily_picks:[],weekly=Array.isArray(d.weekly_picks)?d.weekly_picks:[];
@@ -402,6 +387,22 @@ function renderAIPulse(){
 function priorityRank(p){const s=String(p||'').toLowerCase();return s.includes('standout')?0:s.includes('high')?1:s.includes('emerging')?2:s.includes('watch')?3:4}
 function priorityClass(p){const s=String(p||'').toLowerCase();return s.includes('caution')||s.includes('risk')||s.includes('bear')?'risk':s.includes('watch')||s.includes('emerging')?'watch':''}
 
-async function init(){try{const[data,last,tech,aiPulse]=await Promise.all([fetchFirst(DATA_PATHS),fetchFirst(LAST_PATHS,true),fetchFirst(TECH_PATHS,true),fetchFirst(AI_PULSE_PATHS,true).catch(()=>null)]);const n=norm(data);STATE.data=data;STATE.last=last;STATE.techRaw=tech;STATE.aiPulse=aiPulse;STATE.techMap=buildTechMap(tech);STATE.groups=n.groups;STATE.items=n.items;STATE.group=STATE.groups[0]?.market_group||'ALL';setUpdated();buildStrip();render()}catch(e){document.getElementById('app').innerHTML=`<div class="err"><b>Unable to load MarketPulse data.</b><br>${esc(e.message)}<br><br>Expected JSON paths: ${DATA_PATHS.join(', ')}</div>`}}init();
+async function init(){try{
+ const[data,last,tech,aiPulse,validation]=await Promise.all([
+  fetchFirst(DATA_PATHS),fetchFirst(LAST_PATHS),fetchFirst(TECH_PATHS),
+  fetchFirst(AI_PULSE_PATHS,true).catch(()=>null),fetchFirst(VALIDATION_PATHS)
+ ]);
+ if(!data?.groups||!tech?.items||!last?.generated_at||!validation?.status)throw new Error('A required published data feed is missing.');
+ if(validation.status!=='pass'||(validation.errors||[]).length||(validation.warnings||[]).length)throw new Error('Snapshot validation is not clean. Check data/validation_report.json.');
+ const dataCount=Number(data.universe_count||0),techCount=Object.keys(tech.items||{}).length,validCount=Number(validation.instrument_count||0);
+ if(!dataCount||dataCount!==techCount||dataCount!==validCount)throw new Error(`Instrument count mismatch: market ${dataCount}, technical ${techCount}, validation ${validCount}.`);
+ if(data.generated_at!==tech.generated_at||data.generated_at!==last.generated_at)throw new Error('Market data, technical summary and freshness manifest are from different snapshots.');
+ const n=norm(data);
+ STATE.data=data;STATE.last=last;STATE.techRaw=tech;STATE.validation=validation;
+ STATE.aiPulse=(aiPulse&&aiPulse.data_generated_at===tech.generated_at&&String(aiPulse.ai_status||'').toLowerCase()==='complete')?aiPulse:null;
+ STATE.techMap=buildTechMap(tech);STATE.groups=n.groups;STATE.items=n.items;STATE.group=STATE.groups[0]?.market_group||'ALL';
+ setUpdated();buildStrip();render();
+ }catch(e){document.getElementById('app').innerHTML=`<div class="err"><b>Unable to load a validated MarketPulse snapshot.</b><br>${esc(e.message)}<br><br>Check the published JSON feeds and validation report before using this dashboard.</div>`}}
+
 </script>
 </body></html>

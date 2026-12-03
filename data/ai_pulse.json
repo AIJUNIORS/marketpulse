@@ -1,13 +1,13 @@
 {
   "schema_version": "1.0",
   "prompt_version": "ai-pulse-v2.0-independent-batches-executive",
-  "generated_at": "2026-12-02T17:54:56+00:00",
-  "data_generated_at": "2026-12-02T09:13:18+00:00",
-  "asof": "2026-12-02",
-  "model": "openai/gpt-oss-120b,openai/gpt-oss-20b,fallback",
+  "generated_at": "2026-12-03T04:52:27+00:00",
+  "data_generated_at": "2026-12-03T04:38:46+00:00",
+  "asof": "2026-12-03",
+  "model": "openai/gpt-oss-120b,fallback",
   "meta": {
-    "data_generated_at": "2026-12-02T09:13:18+00:00",
-    "asof": "2026-12-02",
+    "data_generated_at": "2026-12-03T04:38:46+00:00",
+    "asof": "2026-12-03",
     "universe_count": 206,
     "full_data_count": 180,
     "limited_data_count": 26,
@@ -24,382 +24,388 @@
   "group_analysis": [],
   "full_data_analysis": [
     {
-      "symbol": "SILVERBEES.NS",
-      "priority": "high",
-      "view": "Bearish outlook due to extreme distance below MA18 and lagging RRG.",
-      "evidence": "Daily MA18 -9.85%, Weekly MA18 -36.07%, RRG quadrant lagging, RS momentum 56.11, VSA weekly buying pressure but overall weakness."
-    },
-    {
-      "symbol": "LIQUIDBEES.NS",
-      "priority": "high",
-      "view": "Potential downside pressure from selling‑pressure VSA and below‑MA18 positioning.",
-      "evidence": "Daily MA18 -0.0004%, Weekly MA18 -0.0006%, VSA daily signal Selling Pressure (vol ratio 1.521), RRG lagging, RS momentum 92.77."
-    },
-    {
-      "symbol": "HNGSNGBEES.NS",
-      "priority": "high",
-      "view": "Mixed signal: strength coming in daily but weekly below MA18 and risk‑off annual signal.",
-      "evidence": "Daily MA18 +1.18%, Weekly MA18 -2.22%, VSA daily Strength Coming In (vol ratio 2.428), RRG lagging, annual signal Risk Off."
-    },
-    {
-      "symbol": "^INDIAVIX",
-      "priority": "high",
-      "view": "Volatility is rising sharply.",
-      "evidence": "RRG quadrant leading, RS momentum 136.52, Weekly MA18 above MA18 (+13.35%), annual signal Watch."
-    },
-    {
       "symbol": "NV20BEES.NS",
-      "priority": "medium",
-      "view": "Strong bullish momentum with improving RRG.",
-      "evidence": "RRG quadrant improving, RS momentum 101.21, Weekly MA18 above MA18 (+6.57%), weekly signal Good Buy."
+      "priority": "High Conviction",
+      "view": "Strong bullish setup",
+      "evidence": "Weekly Good Buy, above MA18 (6.73% distance), improving RRG quadrant with RS momentum 101.21, VSA daily No Supply (vol ratio 0.051)"
+    },
+    {
+      "symbol": "NIFTY_FIN_SERVICE.NS",
+      "priority": "High Conviction",
+      "view": "Leading momentum",
+      "evidence": "Weekly Better Buy, above MA18 (8.27% distance), leading RRG quadrant, RS momentum 100.92, VSA daily No Supply (vol ratio 0.0)"
     },
     {
       "symbol": "NIFTY_PVT_BANK.NS",
-      "priority": "medium",
-      "view": "Robust bullish stance supported by leading RRG.",
-      "evidence": "RRG quadrant leading, RS momentum 102.96, Weekly MA18 above MA18 (+10.36%), weekly signal Better Buy."
+      "priority": "High Conviction",
+      "view": "Leading momentum",
+      "evidence": "Weekly Better Buy, above MA18 (10.26% distance), leading RRG quadrant, RS momentum 102.96, VSA data unavailable but weekly signal strong"
     },
     {
-      "symbol": "^CNXPSUBANK",
-      "priority": "high",
-      "view": "Strong weekly Good Buy with leading RRG quadrant and RS momentum >100, price well above MA18.",
-      "evidence": "Weekly Good Buy, MA18 above, rs_momentum 100.17, quadrant leading, volume neutral."
+      "symbol": "HDFCBSE500.NS",
+      "priority": "Medium Conviction",
+      "view": "Consistently bullish",
+      "evidence": "Weekly Good Buy, above MA18 (4.17% distance), lagging RRG quadrant with high RS momentum 94.89, VSA daily No Supply (vol ratio 0.003)"
     },
     {
-      "symbol": "^NSEBANK",
-      "priority": "high",
-      "view": "Leading RRG and RS momentum >101, weekly Good Buy and solid MA18 support.",
-      "evidence": "Weekly Good Buy, MA18 above, rs_momentum 101.46, quadrant leading, volume neutral."
+      "symbol": "JUNIORBEES.NS",
+      "priority": "Medium Conviction",
+      "view": "Solid buy signal",
+      "evidence": "Weekly Better Buy, above MA18 (2.53% distance), lagging RRG quadrant, RS momentum 90.34, VSA daily Neutral"
     },
     {
-      "symbol": "EQL.TO",
-      "priority": "high",
-      "view": "Leading quadrant with the highest RS momentum (106.9) and weekly Better Buy, price above MA18.",
-      "evidence": "Weekly Better Buy, MA18 above, rs_momentum 106.94, quadrant leading, volume neutral."
+      "symbol": "ALPHA.NS",
+      "priority": "Medium Conviction",
+      "view": "Positive bias",
+      "evidence": "Weekly Good Buy, above MA18 (0.81% distance), lagging RRG quadrant, RS momentum 84.25, VSA daily Neutral"
     },
     {
-      "symbol": "XUU.TO",
-      "priority": "high",
-      "view": "Leading RRG, RS momentum 103.2, weekly Better Buy despite being below MA18, indicating potential upside.",
-      "evidence": "Weekly Better Buy, MA18 below, rs_momentum 103.22, quadrant leading, volume neutral."
+      "symbol": "LOWVOL.NS",
+      "priority": "Medium Conviction",
+      "view": "Stable bullish trend",
+      "evidence": "Weekly Better Buy, above MA18 (4.54% distance), lagging RRG quadrant, RS momentum 96.32, VSA weekly Neutral"
     },
     {
-      "symbol": "FCUQ.TO",
-      "priority": "high",
-      "view": "Leading quadrant, RS momentum 102.7, weekly Better Buy while below MA18, volume neutral.",
-      "evidence": "Weekly Better Buy, MA18 below, rs_momentum 102.74, quadrant leading, volume neutral."
+      "symbol": "MAKEINDIA.NS",
+      "priority": "Medium Conviction",
+      "view": "Bullish with strong volume",
+      "evidence": "Weekly Better Buy, above MA18 (1.84% distance), lagging RRG quadrant, RS momentum 89.01, VSA weekly Stopping Volume (vol ratio 4.681)"
     },
     {
-      "symbol": "FCUV.TO",
-      "priority": "high",
-      "view": "Leading quadrant, RS momentum just above 100, weekly Better Buy with price above MA18.",
-      "evidence": "Weekly Better Buy, MA18 above, rs_momentum 100.23, quadrant leading, volume neutral."
+      "symbol": "SILVERBEES.NS",
+      "priority": "Caution",
+      "view": "Weakness evident",
+      "evidence": "Daily below MA18 (-3.85%), weekly Risk On, lagging RRG quadrant, RS momentum 56.11, VSA weekly Buying Pressure (vol ratio 2.636)"
     },
     {
-      "symbol": "JGRO.TO",
-      "priority": "high",
-      "view": "Improving quadrant, RS momentum 100.9, weekly Better Buy while below MA18, stopping volume suggests accumulation.",
-      "evidence": "Weekly Better Buy, MA18 below, rs_momentum 100.91, quadrant improving, vsa_weekly stopping volume."
+      "symbol": "^INDIAVIX",
+      "priority": "Caution",
+      "view": "Elevated volatility risk",
+      "evidence": "Daily below MA18 (-7.0%), weekly Watch, leading RRG quadrant with RS momentum 136.52, no VSA data"
+    },
+    {
+      "symbol": "USDINR=X",
+      "priority": "Caution",
+      "view": "Currency under pressure",
+      "evidence": "Daily below MA18 (-0.09%), weekly Good Buy but below MA18, lagging RRG quadrant, RS momentum 88.33, VSA unavailable"
+    },
+    {
+      "symbol": "HNGSNGBEES.NS",
+      "priority": "Caution",
+      "view": "Mixed signals, risk off bias",
+      "evidence": "Weekly Good Buy but MA18 below on weekly chart, lagging RRG quadrant, RS momentum 91.74, annual signal Risk Off"
+    },
+    {
+      "symbol": "^CNXFMCG",
+      "priority": "High",
+      "view": "Strong bullish bias; weekly and monthly signals are \"Better Buy\" and the RRG quadrant is \"improving\" with RS momentum >100.",
+      "evidence": "Above MA18 daily (+0.65%); weekly distance to MA18 +4.55%; RRG improving; VSA weekly Upthrust."
     },
     {
       "symbol": "^CNXIT",
-      "priority": "high",
-      "view": "Improving quadrant, RS momentum 100.9, weekly Good Buy and price comfortably above MA18.",
-      "evidence": "Weekly Good Buy, MA18 above, rs_momentum 100.91, quadrant improving, volume neutral."
+      "priority": "High",
+      "view": "Consistently bullish; weekly \"Good Buy\" and RRG improving with RS momentum ~101.",
+      "evidence": "Above MA18 daily (+0.67%); weekly distance to MA18 +4.88%; RRG improving; VSA daily No Supply."
+    },
+    {
+      "symbol": "^CNXPSUBANK",
+      "priority": "High",
+      "view": "Leading sector strength; weekly \"Good Buy\", RRG leading and RS momentum just above 100.",
+      "evidence": "Above MA18 daily (+0.19%); weekly distance to MA18 +8.67%; RRG leading; VSA weekly Supply Coming In."
+    },
+    {
+      "symbol": "^NSEBANK",
+      "priority": "High",
+      "view": "Banking index shows leading momentum and strong weekly buy signal.",
+      "evidence": "Above MA18 daily (+1.57%); weekly distance to MA18 +8.80%; RRG leading; VSA daily No Supply."
+    },
+    {
+      "symbol": "XUU.TO",
+      "priority": "High",
+      "view": "US equity with leading RRG, weekly \"Better Buy\" despite being below MA18, and volume indicating strength coming in.",
+      "evidence": "Above MA18 daily (+0.55%); weekly distance to MA18 -1.24%; RRG leading (RS 103.22); VSA weekly Strength Coming In."
+    },
+    {
+      "symbol": "EQL.TO",
+      "priority": "High",
+      "view": "Strong bullish case; leading RRG, weekly above MA18, and volume strength.",
+      "evidence": "Above MA18 daily (+0.84%); weekly distance to MA18 +2.59%; RRG leading (RS 106.94); VSA weekly Strength Coming In."
+    },
+    {
+      "symbol": "FCUQ.TO",
+      "priority": "Medium",
+      "view": "Leading RRG with weekly \"Better Buy\"; volume shows stopping volume, suggesting possible short‑term consolidation.",
+      "evidence": "Below MA18 daily (-0.17%); weekly distance to MA18 -1.34%; RRG leading (RS 102.74); VSA weekly Stopping Volume."
+    },
+    {
+      "symbol": "^CNXMETAL",
+      "priority": "Low",
+      "view": "Lagging sector; weekly signal \"Better Buy\" but MA18 below and RRG lagging with low RS momentum.",
+      "evidence": "Below MA18 daily (-2.70%); weekly distance to MA18 -5.74%; RRG lagging (RS 77.83); VSA weekly Stopping Volume."
+    },
+    {
+      "symbol": "COWZ",
+      "priority": "Low",
+      "view": "Weakening RRG and neutral volume; weekly \"Better Buy\" but below MA18.",
+      "evidence": "Above MA18 daily (+0.58%); weekly distance to MA18 -0.34%; RRG weakening (RS 99.64); VSA daily Neutral."
+    },
+    {
+      "symbol": "QMOM",
+      "priority": "Medium",
+      "view": "Good weekly buy signal with strong distance to MA18, but RRG lagging and volume neutral.",
+      "evidence": "Above MA18 daily (+2.36%); weekly distance to MA18 -5.37%; RRG lagging (RS 95.06); VSA weekly Neutral."
     },
     {
       "symbol": "IHI",
       "priority": "High",
-      "view": "Strong leading momentum (RS 118) and weekly Better Buy despite a monthly Watch and annual Risk Off.",
-      "evidence": "RRG quadrant leading; RS momentum 118.19; weekly signal Better Buy; daily MA18 above."
+      "view": "Strong leading momentum despite daily price below MA18.",
+      "evidence": "RRG leading, rs_momentum 118.19, weekly Good Buy, weekly ma18 above (+4.33%), annual Risk Off."
     },
     {
       "symbol": "XLP",
       "priority": "High",
-      "view": "High RS (115) in leading quadrant with weekly Better Buy and a monthly Good Buy.",
-      "evidence": "RRG quadrant leading; RS momentum 115.27; weekly signal Better Buy; daily MA18 above."
-    },
-    {
-      "symbol": "UUP",
-      "priority": "High",
-      "view": "Leading quadrant, high RS (113.9) and weekly Better Buy; monthly Good Buy supports risk‑on stance.",
-      "evidence": "RRG quadrant leading; RS momentum 113.8914; weekly signal Better Buy; daily MA18 above."
-    },
-    {
-      "symbol": "KIE",
-      "priority": "High",
-      "view": "Leading quadrant with RS 111, weekly Better Buy and a monthly Good Buy.",
-      "evidence": "RRG quadrant leading; RS momentum 111.102; weekly signal Better Buy; daily MA18 above."
-    },
-    {
-      "symbol": "XLU",
-      "priority": "High",
-      "view": "Improving quadrant, RS 112.7 and weekly Better Buy; daily MA18 above.",
-      "evidence": "RRG quadrant improving; RS momentum 112.6726; weekly signal Better Buy; daily MA18 above."
-    },
-    {
-      "symbol": "XEXP.TO",
-      "priority": "High Conviction",
-      "view": "Strong weekly Best Buy with leading RRG; daily price just below MA18, volume neutral.",
-      "evidence": "Weekly signal: Best Buy; daily MA18: Below (‑0.04%); RRG quadrant: leading (RS 101.52); VSA daily: Unavailable; VSA weekly: Neutral (vol ratio 0.54)."
-    },
-    {
-      "symbol": "CIBR.TO",
-      "priority": "High Conviction",
-      "view": "Good Buy weekly, daily above MA18, buying pressure in VSA and leading RRG.",
-      "evidence": "Weekly signal: Good Buy; daily MA18: Above (6.54%); RRG quadrant: leading (RS 103.20); VSA weekly: Buying Pressure (vol ratio 3.44)."
+      "view": "Top‑tier momentum with leading RRG and rs_momentum >115.",
+      "evidence": "RRG leading, rs_momentum 115.27, weekly Good Buy, daily ma18 above (+0.42%)."
     },
     {
       "symbol": "HERO.TO",
-      "priority": "High Conviction",
-      "view": "Better Buy weekly, daily above MA18, strength coming in per VSA, high RS momentum.",
-      "evidence": "Weekly signal: Better Buy; daily MA18: Above (2.37%); RRG quadrant: leading (RS 126.10); VSA weekly: Strength Coming In (vol ratio 1.505)."
+      "priority": "high",
+      "view": "Strong bullish bias with leading RRG, highest weekly distance above MA18 (+7.20%) and VSA weekly strength coming in.",
+      "evidence": "RRG quadrant leading, rs_momentum 126.10; weekly ma18_position Above, distance_to_ma18_pct 7.20%; VSA weekly signal Strength Coming In, volume_ratio_20 1.505."
+    },
+    {
+      "symbol": "CIBR.TO",
+      "priority": "high",
+      "view": "Leading RRG, above MA18 on both daily and weekly, and VSA weekly buying pressure with high volume.",
+      "evidence": "RRG quadrant leading, rs_momentum 103.20; daily & weekly ma18_position Above, distance_to_ma18_pct 5.69% & 4.35%; VSA weekly Buying Pressure, volume_ratio_20 3.443."
     },
     {
       "symbol": "XMC.TO",
-      "priority": "High Conviction",
-      "view": "Better Buy weekly, daily above MA18, strength coming in VSA, leading RRG.",
-      "evidence": "Weekly signal: Better Buy; daily MA18: Above (0.61%); RRG quadrant: leading (RS 104.64); VSA weekly: Strength Coming In (vol ratio 1.997)."
+      "priority": "high",
+      "view": "Leading RRG, above MA18 daily & weekly, VSA weekly strength coming in.",
+      "evidence": "RRG quadrant leading, rs_momentum 104.64; weekly ma18_position Above, distance_to_ma18_pct 0.66%; VSA weekly Strength Coming In, volume_ratio_20 1.997."
     },
     {
       "symbol": "ZLB.TO",
-      "priority": "High Conviction",
-      "view": "Better Buy weekly, leading RRG with high RS, daily below MA18 but volume shows No Demand.",
-      "evidence": "Weekly signal: Better Buy; daily MA18: Below (‑0.50%); RRG quadrant: leading (RS 113.12); VSA daily: No Demand (vol ratio 0.36)."
+      "priority": "high",
+      "view": "Leading RRG with rs_momentum >113, weekly ma18 above, neutral VSA.",
+      "evidence": "RRG quadrant leading, rs_momentum 113.12; weekly ma18_position Above, distance_to_ma18_pct 3.65%; VSA daily neutral, volume_ratio_20 0.86."
     },
     {
-      "symbol": "FCCQ.TO",
-      "priority": "High Conviction",
-      "view": "Better Buy weekly, improving RRG, strength coming in VSA weekly.",
-      "evidence": "Weekly signal: Better Buy; daily MA18: Below (‑0.20%); RRG quadrant: improving (RS 100.15); VSA weekly: Strength Coming In (vol ratio 2.147)."
+      "symbol": "XIU.TO",
+      "priority": "high",
+      "view": "Leading RRG, weekly ma18 below but distance modest, neutral VSA.",
+      "evidence": "RRG quadrant leading, rs_momentum 101.20; weekly ma18_position Below, distance_to_ma18_pct -0.94%; VSA daily neutral, volume_ratio_20 0.912."
+    },
+    {
+      "symbol": "TQSM.TO",
+      "priority": "medium",
+      "view": "Lagging RRG with selling pressure VSA, price just above daily MA18.",
+      "evidence": "RRG quadrant leading but rs_momentum 103.23; VSA daily Selling Pressure, volume_ratio_20 2.446; daily ma18_position Above, distance 0.16%."
+    },
+    {
+      "symbol": "XSU.TO",
+      "priority": "medium",
+      "view": "Lagging RRG, VSA daily No Demand, price modestly above MA18.",
+      "evidence": "RRG quadrant lagging, rs_momentum 97.76; VSA daily No Demand, volume_ratio_20 0.232; daily ma18_position Above, distance 1.50%."
     },
     {
       "symbol": "XIT.TO",
-      "priority": "high",
-      "view": "Strong bullish bias with daily buying pressure and a leading RRG quadrant.",
-      "evidence": "Daily MA18 above (0.65%); weekly Good Buy despite MA18 below; VSA daily Buying Pressure (vol ratio 2.416); RRG quadrant leading (RS 106.58)."
-    },
-    {
-      "symbol": "XUT.TO",
-      "priority": "high",
-      "view": "Bullish with leading momentum and upthrust weekly signal.",
-      "evidence": "Daily MA18 above (2.50%); weekly Good Buy with MA18 above (7.50%); VSA daily No Supply (vol ratio 0.562); weekly Upthrust (vol ratio 1.547); RRG leading (RS 117.49)."
+      "priority": "Leading Strength",
+      "view": "Above MA18 daily, weekly Risk On, leading RRG quadrant, neutral VSA with solid volume.",
+      "evidence": "daily_ma18 Above MA18 (+2.059%); weekly signal Risk On, ma18 Above MA18 (+0.04%); rrg quadrant leading (RS 106.58); vsa_daily Neutral (vol_ratio 0.917)."
     },
     {
       "symbol": "XST.TO",
-      "priority": "high",
-      "view": "Bullish but showing potential short‑term exhaustion (upthrust).",
-      "evidence": "Daily MA18 below (-0.70%); weekly Good Buy with MA18 above (4.33%); VSA weekly Upthrust (vol ratio 3.044); RRG leading (RS 119.22)."
+      "priority": "Leading Strength",
+      "view": "Above MA18 daily, weekly Good Buy, leading RRG, VSA shows upthrust with high volume.",
+      "evidence": "daily_ma18 Above MA18 (+0.019%); weekly Good Buy, ma18 Above MA18 (+5.02%); rrg leading (RS 119.22); vsa_weekly Upthrust (vol_ratio 3.044)."
+    },
+    {
+      "symbol": "XUT.TO",
+      "priority": "Leading Strength",
+      "view": "Strongly above MA18 daily, weekly Good Buy, leading RRG, high volume support.",
+      "evidence": "daily_ma18 Above MA18 (+3.22%); weekly Good Buy, ma18 Above MA18 (+8.44%); rrg leading (RS 117.49); vsa_daily Neutral (vol_ratio 1.464)."
     },
     {
       "symbol": "DBMF",
-      "priority": "high",
-      "view": "Consistently bullish across timeframes with leading RRG.",
-      "evidence": "Daily MA18 above (1.29%); weekly Better Buy with MA18 above (0.47%); RRG leading (RS 104.66); VSA neutral daily/weekly."
+      "priority": "Leading Strength",
+      "view": "Above MA18 daily, weekly Better Buy, leading RRG, neutral VSA.",
+      "evidence": "daily_ma18 Above MA18 (+1.187%); weekly Better Buy, ma18 Above MA18 (+0.56%); rrg leading (RS 104.66); vsa_daily Neutral (vol_ratio 1.289)."
+    },
+    {
+      "symbol": "WSRI.TO",
+      "priority": "Leading Strength",
+      "view": "Above MA18 daily, weekly Better Buy, leading RRG, neutral VSA.",
+      "evidence": "daily_ma18 Above MA18 (+0.255%); weekly Better Buy, ma18 Above MA18 (+3.21%); rrg leading (RS 109.61); vsa_daily Neutral (vol_ratio 0.391)."
     },
     {
       "symbol": "ZEQ.TO",
-      "priority": "medium",
-      "view": "Leading momentum but daily volume indicates limited supply.",
-      "evidence": "Daily MA18 above (0.42%); weekly Better Buy with MA18 above (1.39%); RRG leading (RS 105.05); VSA daily No Supply (vol ratio 0.026)."
+      "priority": "Leading Strength",
+      "view": "Above MA18 daily, weekly Good Buy, leading RRG, neutral VSA.",
+      "evidence": "daily_ma18 Above MA18 (+1.20%); weekly Good Buy, ma18 Above MA18 (+2.20%); rrg leading (RS 105.05); vsa_daily Neutral (vol_ratio 1.128)."
     },
     {
       "symbol": "RING.TO",
-      "priority": "medium",
-      "view": "Improving momentum with modest weekly buy signal.",
-      "evidence": "Daily MA18 above (2.16%); weekly Good Buy with MA18 above (5.69%); RRG improving (RS 119.14); VSA daily No Demand (vol ratio 0.343)."
+      "priority": "Improving Momentum",
+      "view": "Above MA18 daily, weekly Good Buy, improving RRG, neutral VSA.",
+      "evidence": "daily_ma18 Above MA18 (+1.51%); weekly Good Buy, ma18 Above MA18 (+5.42%); rrg improving (RS 119.14); vsa_daily Neutral (vol_ratio 0.668)."
     },
     {
-      "symbol": "XMA.TO",
-      "priority": "low",
-      "view": "Lagging momentum despite weekly Good Buy; large negative weekly distance to MA18.",
-      "evidence": "Daily MA18 above (0.28%); weekly Good Buy but MA18 below (-10.44%); RRG lagging (RS 84.11); VSA daily Neutral (vol ratio 0.156)."
+      "symbol": "XRE.TO",
+      "priority": "Improving Momentum",
+      "view": "Above MA18 daily, weekly Better Buy, improving RRG, neutral VSA.",
+      "evidence": "daily_ma18 Above MA18 (+1.06%); weekly Better Buy, ma18 Above MA18 (+0.67%); rrg improving (RS 108.84); vsa_daily Neutral (vol_ratio 0.537)."
     },
     {
-      "symbol": "MTRX",
-      "priority": "low",
-      "view": "Extremely weak weekly position (MA18 -22%) despite Good Buy label; lagging quadrant.",
-      "evidence": "Daily MA18 below (-5.49%); weekly Good Buy with MA18 below (-22.13%); RRG lagging (RS 86.11); VSA daily No Demand (vol ratio 0.312)."
-    },
-    {
-      "symbol": "RBOT",
-      "priority": "low",
-      "view": "Severe negative technical positioning and risk‑off stance.",
-      "evidence": "Daily MA18 far below (-744%); weekly Watch with MA18 far below (-3505%); RRG lagging (RS 6.76); VSA daily No Supply."
-    },
-    {
-      "symbol": "ZWB.TO",
-      "priority": "low",
-      "view": "Lagging momentum with modest weekly buy but below MA18.",
-      "evidence": "Daily MA18 below (-4.45%); weekly Better Buy with MA18 below (-6.33%); RRG lagging (RS 95.92); VSA daily No Supply (vol ratio 0.401)."
-    },
-    {
-      "symbol": "ZXM.TO",
-      "priority": "Low",
-      "view": "Weak upside potential; weekly \"Better Buy\" but lagging RRG and neutral VSA.",
-      "evidence": "Weekly Better Buy, Monthly Risk On, RRG lagging, VSA daily Neutral, VSA weekly Neutral"
-    },
-    {
-      "symbol": "AFK",
-      "priority": "Medium",
-      "view": "Solid bullish case; weekly and monthly \"Better Buy\" with lagging RRG but neutral VSA.",
-      "evidence": "Weekly Better Buy, Monthly Better Buy, RRG lagging, VSA daily No Supply, VSA weekly Neutral"
-    },
-    {
-      "symbol": "ASEA",
-      "priority": "Medium",
-      "view": "Consistent bullish signals; weekly and monthly \"Better Buy\" with lagging RRG and neutral VSA.",
-      "evidence": "Weekly Better Buy, Monthly Better Buy, RRG lagging, VSA daily Neutral, VSA weekly Neutral"
-    },
-    {
-      "symbol": "ASHR",
-      "priority": "Medium",
-      "view": "Bullish but with a \"No Demand\" daily VSA, suggesting some supply pressure.",
-      "evidence": "Weekly Better Buy, Monthly Better Buy, RRG lagging, VSA daily No Demand, VSA weekly Neutral"
-    },
-    {
-      "symbol": "BBJP",
-      "priority": "Medium",
-      "view": "Positive weekly and monthly signals; RRG lagging but VSA neutral.",
-      "evidence": "Weekly Good Buy, Monthly Better Buy, RRG lagging, VSA daily Neutral, VSA weekly Neutral"
-    },
-    {
-      "symbol": "EWA",
-      "priority": "Medium",
-      "view": "Bullish weekly and monthly; lagging RRG and neutral VSA.",
-      "evidence": "Weekly Good Buy, Monthly Better Buy, RRG lagging, VSA daily Neutral, VSA weekly Neutral"
-    },
-    {
-      "symbol": "EWT",
-      "priority": "Medium",
-      "view": "Strong weekly upside; RRG lagging, VSA shows \"Stopping Volume\" weekly.",
-      "evidence": "Weekly Good Buy, Monthly Good Buy, RRG lagging, VSA daily No Demand, VSA weekly Stopping Volume"
+      "symbol": "MCSM.TO",
+      "priority": "Improving Momentum",
+      "view": "Above MA18 daily, weekly Good Buy, improving RRG, strong buying pressure on VSA.",
+      "evidence": "daily_ma18 Above MA18 (+2.62%); weekly Good Buy, ma18 Below MA18 (≈0%); rrg improving (RS 100.23); vsa_daily Buying Pressure (vol_ratio 5.98)."
     },
     {
       "symbol": "EWU",
       "priority": "High",
-      "view": "Leading RRG with consistent bullish weekly and monthly signals; VSA neutral.",
-      "evidence": "Weekly Better Buy, Monthly Better Buy, RRG leading, VSA daily Neutral, VSA weekly Neutral"
+      "view": "Leading RRG, RS momentum 101.1, weekly Good Buy, price 1.37% above MA18, neutral VSA.",
+      "evidence": "RRG quadrant leading; rs_momentum=101.1029; weekly signal Good Buy; daily_ma18_position=Above; vsa_weekly=Neutral"
     },
     {
-      "symbol": "EWY",
-      "priority": "Medium",
-      "view": "Bullish weekly and monthly; lagging RRG, VSA shows \"No Demand\" daily.",
-      "evidence": "Weekly Good Buy, Monthly Good Buy, RRG lagging, VSA daily No Demand, VSA weekly Neutral"
+      "symbol": "HUTS.TO",
+      "priority": "High",
+      "view": "Leading RRG, RS momentum 112.5, weekly Good Buy, price well above MA18 (4.0%).",
+      "evidence": "RRG quadrant leading; rs_momentum=112.5365; weekly signal Good Buy; daily_ma18_position=Above; vsa_weekly=Neutral"
     },
     {
-      "symbol": "EWZ",
-      "priority": "Medium",
-      "view": "Bullish weekly and monthly; lagging RRG, VSA neutral.",
-      "evidence": "Weekly Better Buy, Monthly Better Buy, RRG lagging, VSA daily Neutral, VSA weekly Neutral"
+      "symbol": "CIF.TO",
+      "priority": "High",
+      "view": "Leading RRG, RS momentum 104.6, weekly Good Buy, price 3.55% above MA18.",
+      "evidence": "RRG quadrant leading; rs_momentum=104.5671; weekly signal Good Buy; daily_ma18_position=Above; vsa_weekly=Neutral"
     },
     {
-      "symbol": "KSA",
-      "priority": "Medium",
-      "view": "Bullish weekly and monthly; lagging RRG, VSA shows \"No Demand\" daily.",
-      "evidence": "Weekly Better Buy, Monthly Better Buy, RRG lagging, VSA daily No Demand, VSA weekly Neutral"
-    },
-    {
-      "symbol": "VEE.TO",
-      "priority": "Medium",
-      "view": "Bullish weekly and monthly; lagging RRG, VSA neutral.",
-      "evidence": "Weekly Better Buy, Monthly Better Buy, RRG lagging, VSA daily No Demand, VSA weekly Strength Coming In"
+      "symbol": "HHL.TO",
+      "priority": "High",
+      "view": "Leading RRG, RS momentum 111.4, weekly Good Buy, price 0.72% above MA18.",
+      "evidence": "RRG quadrant leading; rs_momentum=111.4237; weekly signal Good Buy; daily_ma18_position=Above; vsa_weekly=Neutral"
     },
     {
       "symbol": "XAW.TO",
       "priority": "High",
-      "view": "Leading RRG with bullish weekly and monthly signals; VSA neutral.",
-      "evidence": "Weekly Better Buy, Monthly Better Buy, RRG leading, VSA daily No Demand, VSA weekly Neutral"
+      "view": "Leading RRG, RS momentum 100.25, weekly Better Buy, price 0.67% above MA18, VSA weekly neutral.",
+      "evidence": "RRG quadrant leading; rs_momentum=100.2521; weekly signal Better Buy; daily_ma18_position=Above; vsa_weekly=Neutral"
     },
     {
-      "symbol": "IPAY",
+      "symbol": "XEU.TO",
       "priority": "High",
-      "view": "Strong buy setup; monthly Best Buy, weekly Better Buy, leading RRG and high rs_momentum, price just above MA18, VSA shows No Supply.",
-      "evidence": "Monthly Best Buy; Weekly Better Buy; RRG leading (rs_momentum 106.56); Daily above MA18 (+0.08%); VSA No Supply (vol ratio 0.037)"
+      "view": "Leading RRG, RS momentum 100.56, weekly Better Buy, price just below MA18, neutral VSA.",
+      "evidence": "RRG quadrant leading; rs_momentum=100.559; weekly signal Better Buy; daily_ma18_position=Below; vsa_weekly=Neutral"
+    },
+    {
+      "symbol": "BBJP",
+      "priority": "Medium",
+      "view": "Lagging RRG but strong RS momentum 97.6, weekly Good Buy, price 2.34% above MA18, VSA daily No Demand.",
+      "evidence": "RRG quadrant lagging; rs_momentum=97.6216; weekly signal Good Buy; daily_ma18_position=Above; vsa_daily=No Demand"
+    },
+    {
+      "symbol": "EWA",
+      "priority": "Medium",
+      "view": "Lagging RRG, RS momentum 98.2, weekly Good Buy, price 1.63% above MA18, VSA daily No Demand.",
+      "evidence": "RRG quadrant lagging; rs_momentum=98.227; weekly signal Good Buy; daily_ma18_position=Above; vsa_daily=No Demand"
+    },
+    {
+      "symbol": "ARKF",
+      "priority": "Medium",
+      "view": "Lagging RRG, RS momentum 96.9, weekly Good Buy, price 0.74% above MA18, VSA daily No Demand, weekly Strength Coming In.",
+      "evidence": "RRG quadrant lagging; rs_momentum=96.9197; weekly signal Good Buy; daily_ma18_position=Above; vsa_daily=No Demand; vsa_weekly=Strength Coming In"
+    },
+    {
+      "symbol": "AFK",
+      "priority": "Low",
+      "view": "Lagging RRG, RS momentum 87.5, weekly Good Buy but daily below MA18 and VSA Upthrust indicating short‑term pressure.",
+      "evidence": "RRG quadrant lagging; rs_momentum=87.4898; weekly signal Good Buy; daily_ma18_position=Below; vsa_daily=Upthrust"
+    },
+    {
+      "symbol": "STPL.TO",
+      "priority": "High",
+      "view": "Leading RRG quadrant, high RS momentum (113.1) and weekly Good Buy above MA18 indicate strong upside.",
+      "evidence": "RRG: leading, rs_momentum 113.08; Weekly: Good Buy, ma18_position Above, distance_to_ma18_pct 4.46%; VSA daily: No Demand, volume_ratio_20 0.13"
     },
     {
       "symbol": "CWW.TO",
       "priority": "High",
-      "view": "Robust bullish case; Best Buy monthly, weekly above MA18, leading RRG with rs_momentum 110.23, daily above MA18.",
-      "evidence": "Monthly Best Buy; Weekly above MA18 (+3.53%); RRG leading (rs_momentum 110.23); Daily above MA18 (+1.82%)"
+      "view": "Leading RRG with RS momentum 110.2 and weekly Better Buy above MA18 suggest continued strength.",
+      "evidence": "RRG: leading, rs_momentum 110.23; Weekly: Better Buy, ma18_position Above, distance_to_ma18_pct 3.71%; VSA daily: No Demand, volume_ratio_20 0.518"
     },
     {
-      "symbol": "BNDX",
+      "symbol": "NASA",
       "priority": "High",
-      "view": "Bond outlier; Good Buy annual, leading RRG, weekly MA18 above price, modest distance to MA18, neutral VSA.",
-      "evidence": "Annual Good Buy; RRG leading (rs_momentum 100.43); Weekly MA18 above (+0.12%); Daily below MA18 (-0.10%); VSA neutral"
-    },
-    {
-      "symbol": "ZDJ.TO",
-      "priority": "Medium",
-      "view": "Equity with risk‑on tilt; weekly Better Buy, lagging RRG, No Demand VSA, price modestly above MA18.",
-      "evidence": "Weekly Better Buy; RRG lagging (rs_momentum 99.69); Daily above MA18 (+0.16%); VSA No Demand (vol ratio 0.251)"
+      "view": "Improving RRG quadrant and strong weekly Risk On signal point to potential upside despite being a watch on annual.",
+      "evidence": "RRG: improving, rs_momentum 110.61; Weekly: Risk On, ma18_position Below, distance_to_ma18_pct -9.28%; VSA daily: No Demand, volume_ratio_20 0.606"
     },
     {
       "symbol": "GRID",
       "priority": "Medium",
-      "view": "Strong weekly Good Buy, lagging RRG, No Demand VSA, price well above MA18.",
-      "evidence": "Weekly Good Buy; RRG lagging (rs_momentum 89.94); Daily above MA18 (+2.87%); VSA No Demand (vol ratio 0.347)"
+      "view": "Lagging RRG with upthrust volume (ratio 2.97) and weekly Good Buy below MA18 may signal a short‑term pullback risk.",
+      "evidence": "RRG: lagging, rs_momentum 89.94; Weekly: Good Buy, ma18_position Below, distance_to_ma18_pct -6.06%; VSA daily: Upthrust, volume_ratio_20 2.971"
+    },
+    {
+      "symbol": "BOTZ",
+      "priority": "Medium",
+      "view": "Lagging RRG, risk‑off annual stance, but weekly Good Buy far below MA18 could indicate oversold condition.",
+      "evidence": "RRG: lagging, rs_momentum 92.61; Weekly: Good Buy, ma18_position Below, distance_to_ma18_pct -8.67%; VSA daily: Neutral, volume_ratio_20 0.946"
+    },
+    {
+      "symbol": "HYG",
+      "priority": "Medium",
+      "view": "Bond with weakening RRG quadrant but weekly Better Buy below MA18 and annual Good Buy suggest relative value appeal.",
+      "evidence": "RRG: weakening, rs_momentum 96.32; Weekly: Better Buy, ma18_position Below, distance_to_ma18_pct -2.02%; VSA daily: Neutral, volume_ratio_20 0.82"
     },
     {
       "symbol": "PFF",
       "priority": "Medium",
-      "view": "Bond with improving volume; weekly Better Buy, lagging RRG, weekly Strength Coming In VSA, price just above MA18.",
-      "evidence": "Weekly Better Buy; RRG lagging (rs_momentum 91.27); Daily above MA18 (+0.39%); VSA weekly Strength Coming In (vol ratio 1.632)"
+      "view": "Lagging RRG yet weekly Good Buy below MA18 and strength‑coming‑in volume (1.63) highlight potential upside in preferred‑stock sector.",
+      "evidence": "RRG: lagging, rs_momentum 91.27; Weekly: Good Buy, ma18_position Below, distance_to_ma18_pct -4.69%; VSA weekly: Strength Coming In, volume_ratio_20 1.632"
     },
     {
-      "symbol": "BOTZ",
+      "symbol": "SRVR",
       "priority": "Low",
-      "view": "Risk‑off bias; annual Risk Off, lagging RRG, No Demand VSA, large weekly distance below MA18.",
-      "evidence": "Annual Risk Off; RRG lagging (rs_momentum 92.61); Daily above MA18 (+2.83%); Weekly MA18 below (-8.37%); VSA No Demand (vol ratio 0.459)"
-    },
-    {
-      "symbol": "HYG",
-      "priority": "Low",
-      "view": "Bond in weakening quadrant; weekly Better Buy but below MA18, neutral VSA, annual Good Buy.",
-      "evidence": "Weekly Better Buy; RRG weakening (rs_momentum 96.32); Daily below MA18 (-0.73%); Annual Good Buy"
-    },
-    {
-      "symbol": "EMB",
-      "priority": "Low",
-      "view": "Mixed signals; weekly Better Buy, weakening RRG, neutral VSA, price below MA18.",
-      "evidence": "Weekly Better Buy; RRG weakening (rs_momentum 96.29); Daily below MA18 (-1.30%); VSA neutral"
-    },
-    {
-      "symbol": "SVR.TO",
-      "priority": "high",
-      "view": "Leading RRG quadrant, Good Buy weekly, and a -33.5% distance to MA18 suggest strong upside momentum.",
-      "evidence": "weekly signal Good Buy; ma18_position Below MA18; distance_to_ma18_pct -33.45; rrg quadrant leading; vsa_weekly Strength Coming In."
+      "view": "Daily price below MA18 and weekly Good Buy below MA18 show weakness, but RRG lagging and neutral volume keep outlook cautious.",
+      "evidence": "RRG: lagging, rs_momentum 93.13; Daily MA18: Below, distance -0.98%; Weekly: Good Buy, ma18_position Below, distance_to_ma18_pct -7.64%; VSA daily: No Demand, volume_ratio_20 0.6"
     },
     {
       "symbol": "ETH-USD",
-      "priority": "medium",
-      "view": "Deep weekly discount (-33.7%) but lagging RRG and annual Risk Off indicate caution despite Good Buy monthly.",
-      "evidence": "weekly signal Risk On; distance_to_ma18_pct -33.68; rrg quadrant lagging; monthly_signal Good Buy; annual_signal Risk Off."
+      "priority": "low",
+      "view": "Short‑term bearish as price sits well below MA18 and RRG is lagging, but monthly signal is a Good Buy, creating mixed evidence.",
+      "evidence": "daily MA18 below (-3.39%), weekly MA18 below (-35.63%), RRG lagging (rs_momentum 92.58), monthly Good Buy, annual Risk Off, VSA neutral"
     },
     {
       "symbol": "CGL.TO",
-      "priority": "medium",
-      "view": "Improving RRG, Better Buy weekly, and moderate -15.1% distance to MA18 point to potential upside.",
-      "evidence": "weekly signal Better Buy; distance_to_ma18_pct -15.12; rrg quadrant improving; monthly_signal Better Buy; annual_signal Risk Off."
+      "priority": "high",
+      "view": "Strong bullish case: buying pressure, improving RRG quadrant and rs_momentum above 100, despite price below MA18.",
+      "evidence": "daily MA18 below (-2.45%), weekly Good Buy, monthly Good Buy, annual Risk Off, RRG improving (rs_momentum 101.66), VSA daily Buying Pressure (vol ratio 1.969)"
     },
     {
       "symbol": "GOLDBEES.NS",
       "priority": "medium",
-      "view": "Weakening RRG but weekly Buying Pressure VSA and -16.4% distance to MA18 give a mixed bullish case.",
-      "evidence": "weekly signal Better Buy; distance_to_ma18_pct -16.40; rrg quadrant weakening; vsa_weekly Buying Pressure; monthly_signal Risk Off."
+      "view": "Mixed signals: weekly buying pressure and Good Buy signal contrast with weakening RRG and low momentum.",
+      "evidence": "daily MA18 below (-4.49%), weekly Good Buy, monthly Good Buy, annual Watch, RRG weakening (rs_momentum 94.21), VSA weekly Buying Pressure (vol ratio 2.047)"
+    },
+    {
+      "symbol": "SVR.TO",
+      "priority": "high",
+      "view": "Bullish outlook supported by leading RRG, high rs_momentum, and strength‑coming‑in volume, though price is far below MA18.",
+      "evidence": "daily MA18 below (-2.51%), weekly Risk On, monthly Good Buy, annual Risk Off, RRG leading (rs_momentum 103.52), VSA weekly Strength Coming In (vol ratio 1.877)"
     },
     {
       "symbol": "XGD.TO",
-      "priority": "low",
-      "view": "Weekly Better Buy with small -9.8% distance to MA18; weakening RRG tempers the view.",
-      "evidence": "weekly signal Better Buy; distance_to_ma18_pct -9.78; rrg quadrant weakening; monthly_signal Better Buy; annual_signal Watch."
+      "priority": "medium",
+      "view": "Neutral to slightly bullish: daily price above MA18 but weekly price below, with weakening RRG and neutral VSA.",
+      "evidence": "daily MA18 above (+1.27%), weekly Good Buy, monthly Good Buy, annual Watch, RRG weakening (rs_momentum 96.85), VSA neutral"
     }
   ],
   "limited_data_analysis": [
     {
       "symbol": "^NSEI",
-      "view": "Index above MA18, Better Buy weekly, annual Risk On; RRG unavailable.",
+      "view": "Bullish weekly and monthly signals with price above MA18, but no RRG data limits momentum assessment.",
       "available_evidence": [
         "close",
         "daily_ma18",
@@ -415,7 +421,7 @@
     },
     {
       "symbol": "^GSPC",
-      "view": "Below MA18 on both daily and weekly, Better Buy weekly, annual Risk On; RRG unavailable.",
+      "view": "Mixed: weekly signal Better Buy but weekly MA18 below price; annual Risk On suggests upside, yet lack of RRG.",
       "available_evidence": [
         "close",
         "daily_ma18",
@@ -430,8 +436,8 @@
       ]
     },
     {
-      "symbol": "SI=F",
-      "view": "Strong Good Buy weekly, Upthrust VSA daily (vol ratio 6.58) and Buying Pressure weekly, suggesting aggressive bullish pressure.",
+      "symbol": "XIC.TO",
+      "view": "Bullish weekly Good Buy despite weekly MA18 below price; VSA weekly shows Strength Coming In.",
       "available_evidence": [
         "close",
         "daily_ma18",
@@ -446,8 +452,40 @@
       ]
     },
     {
-      "symbol": "PDBC",
-      "view": "Good Buy weekly with Upthrust VSA daily (vol ratio 2.28); annual Risk On adds bullish tilt.",
+      "symbol": "XEF.TO",
+      "view": "Positive weekly Better Buy with volume ratios indicating low demand; annual Risk On supports upside.",
+      "available_evidence": [
+        "close",
+        "daily_ma18",
+        "weekly",
+        "monthly_signal",
+        "annual_signal",
+        "vsa_daily",
+        "vsa_weekly"
+      ],
+      "limitations": [
+        "RRG"
+      ]
+    },
+    {
+      "symbol": "TLT",
+      "view": "Bond index shows Better Buy weekly but price below MA18 and annual Risk Off, indicating caution.",
+      "available_evidence": [
+        "close",
+        "daily_ma18",
+        "weekly",
+        "monthly_signal",
+        "annual_signal",
+        "vsa_daily",
+        "vsa_weekly"
+      ],
+      "limitations": [
+        "RRG"
+      ]
+    },
+    {
+      "symbol": "DBA",
+      "view": "Better Buy weekly with price above MA18 daily; annual Watch adds uncertainty.",
       "available_evidence": [
         "close",
         "daily_ma18",
@@ -463,7 +501,7 @@
     },
     {
       "symbol": "BATT",
-      "view": "Daily price sits above the 18‑day MA and weekly signal is Good Buy; monthly Better Buy supports bullish bias, though annual Risk Off tempers enthusiasm.",
+      "view": "Weekly and monthly Good Buy signals clash with a daily MA above MA18 and an annual Risk Off stance, yielding mixed bullish bias tempered by overall risk aversion.",
       "available_evidence": [
         "close",
         "daily_ma18",
@@ -479,7 +517,7 @@
     },
     {
       "symbol": "COW.TO",
-      "view": "Daily price below the 18‑day MA but weekly and monthly signals are Better Buy; annual Watch and neutral VSA suggest limited conviction.",
+      "view": "Better Buy weekly/monthly with daily MA below MA18, but an upthrust VSA daily suggests potential downside pressure; overall mixed.",
       "available_evidence": [
         "close",
         "daily_ma18",
@@ -495,7 +533,7 @@
     },
     {
       "symbol": "HYDR",
-      "view": "Daily price above the 18‑day MA and monthly Good Buy are bullish, yet weekly Risk On and annual Watch indicate mixed momentum; VSA shows elevated volume but neutral direction.",
+      "view": "Daily MA above MA18 contrasts with a weekly Risk On signal and weekly MA below, producing a bearish tilt despite neutral VSA.",
       "available_evidence": [
         "close",
         "daily_ma18",
@@ -511,7 +549,7 @@
     },
     {
       "symbol": "LIT",
-      "view": "Daily price below the 18‑day MA but weekly Good Buy and monthly Better Buy are bullish; annual Risk Off and neutral VSA point to a cautious stance.",
+      "view": "Good Buy weekly and Better Buy monthly offset a daily MA below MA18 and an annual Risk Off label; signals are mixed with slight bullish lean.",
       "available_evidence": [
         "close",
         "daily_ma18",
@@ -527,7 +565,7 @@
     },
     {
       "symbol": "NLR",
-      "view": "Daily price below the 18‑day MA with weekly Risk On; monthly Good Buy and annual Risk Off are contradictory, and VSA daily shows No Demand, suggesting weak buying pressure.",
+      "view": "Weekly Risk On and MA below MA18 oppose a daily MA above MA18 and a monthly Good Buy, resulting in mixed but leaning bearish sentiment.",
       "available_evidence": [
         "close",
         "daily_ma18",
@@ -543,7 +581,7 @@
     },
     {
       "symbol": "SETM",
-      "view": "Daily price below the 18‑day MA; weekly Risk On but VSA weekly indicates Buying Pressure; monthly Good Buy and annual Risk Off create a mixed picture.",
+      "view": "Weekly Risk On is mitigated by a Buying Pressure VSA weekly and a Good Buy monthly; daily MA above MA18 adds bullish support despite overall risk‑off backdrop.",
       "available_evidence": [
         "close",
         "daily_ma18",
@@ -575,36 +613,6 @@
       "limitations": []
     },
     {
-      "symbol": "COMM.TO",
-      "group": "Global / International",
-      "region": "Global / International",
-      "timeframe": "daily",
-      "evidence_score": 4,
-      "available_dimensions": 4,
-      "evidence": [
-        "Daily MA18: Above MA18",
-        "Daily signal: Risk On",
-        "Daily price RRG: leading",
-        "Daily VSA: Strength Coming In"
-      ],
-      "limitations": []
-    },
-    {
-      "symbol": "ECAPINSURE.NS",
-      "group": "India Markets",
-      "region": "India",
-      "timeframe": "daily",
-      "evidence_score": 4,
-      "available_dimensions": 4,
-      "evidence": [
-        "Daily MA18: Above MA18",
-        "Daily signal: Risk On",
-        "Daily price RRG: improving",
-        "Daily VSA: No Supply"
-      ],
-      "limitations": []
-    },
-    {
       "symbol": "EQL.TO",
       "group": "US Markets",
       "region": "United States",
@@ -616,6 +624,21 @@
         "Weekly signal: Better Buy",
         "Weekly price RRG: leading",
         "Weekly VSA: Strength Coming In"
+      ],
+      "limitations": []
+    },
+    {
+      "symbol": "EWZ",
+      "group": "Global / International",
+      "region": "Global / International",
+      "timeframe": "daily",
+      "evidence_score": 4,
+      "available_dimensions": 4,
+      "evidence": [
+        "Daily MA18: Above MA18",
+        "Daily signal: Risk On",
+        "Daily price RRG: improving",
+        "Daily VSA: No Supply"
       ],
       "limitations": []
     },
@@ -635,16 +658,16 @@
       "limitations": []
     },
     {
-      "symbol": "HUTS.TO",
-      "group": "Global / International",
-      "region": "Global / International",
+      "symbol": "ICICIB22.NS",
+      "group": "India Markets",
+      "region": "India",
       "timeframe": "daily",
       "evidence_score": 4,
       "available_dimensions": 4,
       "evidence": [
         "Daily MA18: Above MA18",
         "Daily signal: Risk On",
-        "Daily price RRG: leading",
+        "Daily price RRG: improving",
         "Daily VSA: No Supply"
       ],
       "limitations": []
@@ -658,9 +681,54 @@
       "available_dimensions": 4,
       "evidence": [
         "Daily MA18: Above MA18",
-        "Daily signal: Good Buy",
+        "Daily signal: Risk On",
         "Daily price RRG: leading",
         "Daily VSA: Buying Pressure"
+      ],
+      "limitations": []
+    },
+    {
+      "symbol": "NIF100BEES.NS",
+      "group": "India Markets",
+      "region": "India",
+      "timeframe": "daily",
+      "evidence_score": 4,
+      "available_dimensions": 4,
+      "evidence": [
+        "Daily MA18: Above MA18",
+        "Daily signal: Risk On",
+        "Daily price RRG: improving",
+        "Daily VSA: No Supply"
+      ],
+      "limitations": []
+    },
+    {
+      "symbol": "NIFTY_FIN_SERVICE.NS",
+      "group": "India Markets",
+      "region": "India",
+      "timeframe": "daily",
+      "evidence_score": 4,
+      "available_dimensions": 4,
+      "evidence": [
+        "Daily MA18: Above MA18",
+        "Daily signal: Risk On",
+        "Daily price RRG: leading",
+        "Daily VSA: No Supply"
+      ],
+      "limitations": []
+    },
+    {
+      "symbol": "NV20BEES.NS",
+      "group": "India Markets",
+      "region": "India",
+      "timeframe": "daily",
+      "evidence_score": 4,
+      "available_dimensions": 4,
+      "evidence": [
+        "Daily MA18: Above MA18",
+        "Daily signal: Risk On",
+        "Daily price RRG: leading",
+        "Daily VSA: No Supply"
       ],
       "limitations": []
     },
@@ -668,6 +736,36 @@
       "symbol": "XMC.TO",
       "group": "US Markets",
       "region": "United States",
+      "timeframe": "weekly",
+      "evidence_score": 4,
+      "available_dimensions": 4,
+      "evidence": [
+        "Weekly MA18: Above MA18",
+        "Weekly signal: Better Buy",
+        "Weekly price RRG: leading",
+        "Weekly VSA: Strength Coming In"
+      ],
+      "limitations": []
+    },
+    {
+      "symbol": "^CNXFMCG",
+      "group": "India Markets",
+      "region": "India",
+      "timeframe": "daily",
+      "evidence_score": 4,
+      "available_dimensions": 4,
+      "evidence": [
+        "Daily MA18: Above MA18",
+        "Daily signal: Risk On",
+        "Daily price RRG: improving",
+        "Daily VSA: No Supply"
+      ],
+      "limitations": []
+    },
+    {
+      "symbol": "^CNXREALTY",
+      "group": "India Markets",
+      "region": "India",
       "timeframe": "daily",
       "evidence_score": 4,
       "available_dimensions": 4,
@@ -680,24 +778,9 @@
       "limitations": []
     },
     {
-      "symbol": "XUT.TO",
-      "group": "Canada Markets",
-      "region": "Canada",
-      "timeframe": "daily",
-      "evidence_score": 4,
-      "available_dimensions": 4,
-      "evidence": [
-        "Daily MA18: Above MA18",
-        "Daily signal: Risk On",
-        "Daily price RRG: leading",
-        "Daily VSA: No Supply"
-      ],
-      "limitations": []
-    },
-    {
-      "symbol": "ZEQ.TO",
-      "group": "Global / International",
-      "region": "Global / International",
+      "symbol": "^NSEBANK",
+      "group": "India Markets",
+      "region": "India",
       "timeframe": "daily",
       "evidence_score": 4,
       "available_dimensions": 4,
@@ -712,7 +795,7 @@
   ],
   "daily_picks": [
     {
-      "symbol": "COMM.TO",
+      "symbol": "EWZ",
       "group": "Global / International",
       "region": "Global / International",
       "timeframe": "daily",
@@ -727,15 +810,15 @@
       "evidence": [
         "Daily MA18: Above MA18",
         "Daily signal: Risk On",
-        "Daily price RRG: leading",
-        "Daily VSA: Strength Coming In"
+        "Daily price RRG: improving",
+        "Daily VSA: No Supply"
       ],
       "limitations": [],
       "standout": true,
       "adverse_alignment": false
     },
     {
-      "symbol": "ECAPINSURE.NS",
+      "symbol": "ICICIB22.NS",
       "group": "India Markets",
       "region": "India",
       "timeframe": "daily",
@@ -758,29 +841,6 @@
       "adverse_alignment": false
     },
     {
-      "symbol": "HUTS.TO",
-      "group": "Global / International",
-      "region": "Global / International",
-      "timeframe": "daily",
-      "evidence_score": 4,
-      "available_dimensions": 4,
-      "dimensions": {
-        "trend": 1,
-        "technical_signal": 1,
-        "relative_rotation": 1,
-        "volume_spread": 1
-      },
-      "evidence": [
-        "Daily MA18: Above MA18",
-        "Daily signal: Risk On",
-        "Daily price RRG: leading",
-        "Daily VSA: No Supply"
-      ],
-      "limitations": [],
-      "standout": true,
-      "adverse_alignment": false
-    },
-    {
       "symbol": "MCSM.TO",
       "group": "Canada Markets",
       "region": "Canada",
@@ -795,7 +855,7 @@
       },
       "evidence": [
         "Daily MA18: Above MA18",
-        "Daily signal: Good Buy",
+        "Daily signal: Risk On",
         "Daily price RRG: leading",
         "Daily VSA: Buying Pressure"
       ],
@@ -804,78 +864,193 @@
       "adverse_alignment": false
     },
     {
-      "symbol": "XMC.TO",
+      "symbol": "NIF100BEES.NS",
+      "group": "India Markets",
+      "region": "India",
+      "timeframe": "daily",
+      "evidence_score": 4,
+      "available_dimensions": 4,
+      "dimensions": {
+        "trend": 1,
+        "technical_signal": 1,
+        "relative_rotation": 1,
+        "volume_spread": 1
+      },
+      "evidence": [
+        "Daily MA18: Above MA18",
+        "Daily signal: Risk On",
+        "Daily price RRG: improving",
+        "Daily VSA: No Supply"
+      ],
+      "limitations": [],
+      "standout": true,
+      "adverse_alignment": false
+    },
+    {
+      "symbol": "NIFTY_FIN_SERVICE.NS",
+      "group": "India Markets",
+      "region": "India",
+      "timeframe": "daily",
+      "evidence_score": 4,
+      "available_dimensions": 4,
+      "dimensions": {
+        "trend": 1,
+        "technical_signal": 1,
+        "relative_rotation": 1,
+        "volume_spread": 1
+      },
+      "evidence": [
+        "Daily MA18: Above MA18",
+        "Daily signal: Risk On",
+        "Daily price RRG: leading",
+        "Daily VSA: No Supply"
+      ],
+      "limitations": [],
+      "standout": true,
+      "adverse_alignment": false
+    },
+    {
+      "symbol": "NV20BEES.NS",
+      "group": "India Markets",
+      "region": "India",
+      "timeframe": "daily",
+      "evidence_score": 4,
+      "available_dimensions": 4,
+      "dimensions": {
+        "trend": 1,
+        "technical_signal": 1,
+        "relative_rotation": 1,
+        "volume_spread": 1
+      },
+      "evidence": [
+        "Daily MA18: Above MA18",
+        "Daily signal: Risk On",
+        "Daily price RRG: leading",
+        "Daily VSA: No Supply"
+      ],
+      "limitations": [],
+      "standout": true,
+      "adverse_alignment": false
+    },
+    {
+      "symbol": "^CNXFMCG",
+      "group": "India Markets",
+      "region": "India",
+      "timeframe": "daily",
+      "evidence_score": 4,
+      "available_dimensions": 4,
+      "dimensions": {
+        "trend": 1,
+        "technical_signal": 1,
+        "relative_rotation": 1,
+        "volume_spread": 1
+      },
+      "evidence": [
+        "Daily MA18: Above MA18",
+        "Daily signal: Risk On",
+        "Daily price RRG: improving",
+        "Daily VSA: No Supply"
+      ],
+      "limitations": [],
+      "standout": true,
+      "adverse_alignment": false
+    },
+    {
+      "symbol": "^CNXREALTY",
+      "group": "India Markets",
+      "region": "India",
+      "timeframe": "daily",
+      "evidence_score": 4,
+      "available_dimensions": 4,
+      "dimensions": {
+        "trend": 1,
+        "technical_signal": 1,
+        "relative_rotation": 1,
+        "volume_spread": 1
+      },
+      "evidence": [
+        "Daily MA18: Above MA18",
+        "Daily signal: Risk On",
+        "Daily price RRG: leading",
+        "Daily VSA: No Supply"
+      ],
+      "limitations": [],
+      "standout": true,
+      "adverse_alignment": false
+    },
+    {
+      "symbol": "^NSEBANK",
+      "group": "India Markets",
+      "region": "India",
+      "timeframe": "daily",
+      "evidence_score": 4,
+      "available_dimensions": 4,
+      "dimensions": {
+        "trend": 1,
+        "technical_signal": 1,
+        "relative_rotation": 1,
+        "volume_spread": 1
+      },
+      "evidence": [
+        "Daily MA18: Above MA18",
+        "Daily signal: Risk On",
+        "Daily price RRG: leading",
+        "Daily VSA: No Supply"
+      ],
+      "limitations": [],
+      "standout": true,
+      "adverse_alignment": false
+    },
+    {
+      "symbol": "AIPO",
       "group": "US Markets",
       "region": "United States",
       "timeframe": "daily",
-      "evidence_score": 4,
+      "evidence_score": 3,
       "available_dimensions": 4,
       "dimensions": {
         "trend": 1,
         "technical_signal": 1,
         "relative_rotation": 1,
-        "volume_spread": 1
+        "volume_spread": 0
       },
       "evidence": [
         "Daily MA18: Above MA18",
         "Daily signal: Risk On",
-        "Daily price RRG: leading",
-        "Daily VSA: No Supply"
+        "Daily price RRG: improving",
+        "Daily VSA: Neutral"
       ],
       "limitations": [],
-      "standout": true,
+      "standout": false,
       "adverse_alignment": false
     },
     {
-      "symbol": "XUT.TO",
-      "group": "Canada Markets",
-      "region": "Canada",
-      "timeframe": "daily",
-      "evidence_score": 4,
-      "available_dimensions": 4,
-      "dimensions": {
-        "trend": 1,
-        "technical_signal": 1,
-        "relative_rotation": 1,
-        "volume_spread": 1
-      },
-      "evidence": [
-        "Daily MA18: Above MA18",
-        "Daily signal: Risk On",
-        "Daily price RRG: leading",
-        "Daily VSA: No Supply"
-      ],
-      "limitations": [],
-      "standout": true,
-      "adverse_alignment": false
-    },
-    {
-      "symbol": "ZEQ.TO",
+      "symbol": "ASHR",
       "group": "Global / International",
       "region": "Global / International",
       "timeframe": "daily",
-      "evidence_score": 4,
+      "evidence_score": 3,
       "available_dimensions": 4,
       "dimensions": {
         "trend": 1,
         "technical_signal": 1,
         "relative_rotation": 1,
-        "volume_spread": 1
+        "volume_spread": 0
       },
       "evidence": [
         "Daily MA18: Above MA18",
         "Daily signal: Risk On",
-        "Daily price RRG: leading",
-        "Daily VSA: No Supply"
+        "Daily price RRG: improving",
+        "Daily VSA: Neutral"
       ],
       "limitations": [],
-      "standout": true,
+      "standout": false,
       "adverse_alignment": false
     },
     {
-      "symbol": "CIBR.TO",
-      "group": "US Markets",
-      "region": "United States",
+      "symbol": "BNDX",
+      "group": "Bonds Universe",
+      "region": "Bonds",
       "timeframe": "daily",
       "evidence_score": 3,
       "available_dimensions": 4,
@@ -896,7 +1071,99 @@
       "adverse_alignment": false
     },
     {
-      "symbol": "CWW.TO",
+      "symbol": "BOTZ",
+      "group": "Global / International",
+      "region": "Global / International",
+      "timeframe": "daily",
+      "evidence_score": 3,
+      "available_dimensions": 4,
+      "dimensions": {
+        "trend": 1,
+        "technical_signal": 1,
+        "relative_rotation": 1,
+        "volume_spread": 0
+      },
+      "evidence": [
+        "Daily MA18: Above MA18",
+        "Daily signal: Risk On",
+        "Daily price RRG: improving",
+        "Daily VSA: Neutral"
+      ],
+      "limitations": [],
+      "standout": false,
+      "adverse_alignment": false
+    },
+    {
+      "symbol": "CIAI.TO",
+      "group": "US Markets",
+      "region": "United States",
+      "timeframe": "daily",
+      "evidence_score": 3,
+      "available_dimensions": 4,
+      "dimensions": {
+        "trend": 1,
+        "technical_signal": 1,
+        "relative_rotation": 1,
+        "volume_spread": 0
+      },
+      "evidence": [
+        "Daily MA18: Above MA18",
+        "Daily signal: Risk On",
+        "Daily price RRG: improving",
+        "Daily VSA: Neutral"
+      ],
+      "limitations": [],
+      "standout": false,
+      "adverse_alignment": false
+    },
+    {
+      "symbol": "CIBR.TO",
+      "group": "US Markets",
+      "region": "United States",
+      "timeframe": "daily",
+      "evidence_score": 3,
+      "available_dimensions": 4,
+      "dimensions": {
+        "trend": 1,
+        "technical_signal": 1,
+        "relative_rotation": 1,
+        "volume_spread": 0
+      },
+      "evidence": [
+        "Daily MA18: Above MA18",
+        "Daily signal: Risk On",
+        "Daily price RRG: leading",
+        "Daily VSA: Neutral"
+      ],
+      "limitations": [],
+      "standout": false,
+      "adverse_alignment": false
+    },
+    {
+      "symbol": "CIF.TO",
+      "group": "Global / International",
+      "region": "Global / International",
+      "timeframe": "daily",
+      "evidence_score": 3,
+      "available_dimensions": 4,
+      "dimensions": {
+        "trend": 1,
+        "technical_signal": 1,
+        "relative_rotation": 1,
+        "volume_spread": 0
+      },
+      "evidence": [
+        "Daily MA18: Above MA18",
+        "Daily signal: Risk On",
+        "Daily price RRG: leading",
+        "Daily VSA: Neutral"
+      ],
+      "limitations": [],
+      "standout": false,
+      "adverse_alignment": false
+    },
+    {
+      "symbol": "COMM.TO",
       "group": "Global / International",
       "region": "Global / International",
       "timeframe": "daily",
@@ -919,7 +1186,30 @@
       "adverse_alignment": false
     },
     {
-      "symbol": "DBMF",
+      "symbol": "DATA.TO",
+      "group": "US Markets",
+      "region": "United States",
+      "timeframe": "daily",
+      "evidence_score": 3,
+      "available_dimensions": 4,
+      "dimensions": {
+        "trend": 1,
+        "technical_signal": 1,
+        "relative_rotation": 1,
+        "volume_spread": 0
+      },
+      "evidence": [
+        "Daily MA18: Above MA18",
+        "Daily signal: Risk On",
+        "Daily price RRG: improving",
+        "Daily VSA: Neutral"
+      ],
+      "limitations": [],
+      "standout": false,
+      "adverse_alignment": false
+    },
+    {
+      "symbol": "DRFD.TO",
       "group": "Global / International",
       "region": "Global / International",
       "timeframe": "daily",
@@ -934,6 +1224,52 @@
       "evidence": [
         "Daily MA18: Above MA18",
         "Daily signal: Risk On",
+        "Daily price RRG: improving",
+        "Daily VSA: Neutral"
+      ],
+      "limitations": [],
+      "standout": false,
+      "adverse_alignment": false
+    },
+    {
+      "symbol": "ECAPINSURE.NS",
+      "group": "India Markets",
+      "region": "India",
+      "timeframe": "daily",
+      "evidence_score": 3,
+      "available_dimensions": 4,
+      "dimensions": {
+        "trend": 1,
+        "technical_signal": 1,
+        "relative_rotation": 1,
+        "volume_spread": 0
+      },
+      "evidence": [
+        "Daily MA18: Above MA18",
+        "Daily signal: Risk On",
+        "Daily price RRG: improving",
+        "Daily VSA: Neutral"
+      ],
+      "limitations": [],
+      "standout": false,
+      "adverse_alignment": false
+    },
+    {
+      "symbol": "EMAX.TO",
+      "group": "Global / International",
+      "region": "Global / International",
+      "timeframe": "daily",
+      "evidence_score": 3,
+      "available_dimensions": 4,
+      "dimensions": {
+        "trend": 1,
+        "technical_signal": 1,
+        "relative_rotation": 1,
+        "volume_spread": 0
+      },
+      "evidence": [
+        "Daily MA18: Above MA18",
+        "Daily signal: Good Buy",
         "Daily price RRG: leading",
         "Daily VSA: Neutral"
       ],
@@ -965,9 +1301,9 @@
       "adverse_alignment": false
     },
     {
-      "symbol": "EWZ",
-      "group": "Global / International",
-      "region": "Global / International",
+      "symbol": "ESG.NS",
+      "group": "India Markets",
+      "region": "India",
       "timeframe": "daily",
       "evidence_score": 3,
       "available_dimensions": 4,
@@ -988,7 +1324,53 @@
       "adverse_alignment": false
     },
     {
-      "symbol": "FCUV.TO",
+      "symbol": "EWU",
+      "group": "Global / International",
+      "region": "Global / International",
+      "timeframe": "daily",
+      "evidence_score": 3,
+      "available_dimensions": 4,
+      "dimensions": {
+        "trend": 1,
+        "technical_signal": 1,
+        "relative_rotation": 1,
+        "volume_spread": 0
+      },
+      "evidence": [
+        "Daily MA18: Above MA18",
+        "Daily signal: Risk On",
+        "Daily price RRG: leading",
+        "Daily VSA: Neutral"
+      ],
+      "limitations": [],
+      "standout": false,
+      "adverse_alignment": false
+    },
+    {
+      "symbol": "GROWWDEFNC.NS",
+      "group": "India Markets",
+      "region": "India",
+      "timeframe": "daily",
+      "evidence_score": 3,
+      "available_dimensions": 4,
+      "dimensions": {
+        "trend": 1,
+        "technical_signal": 1,
+        "relative_rotation": 1,
+        "volume_spread": 0
+      },
+      "evidence": [
+        "Daily MA18: Above MA18",
+        "Daily signal: Risk On",
+        "Daily price RRG: improving",
+        "Daily VSA: Neutral"
+      ],
+      "limitations": [],
+      "standout": false,
+      "adverse_alignment": false
+    },
+    {
+      "symbol": "HERO.TO",
       "group": "US Markets",
       "region": "United States",
       "timeframe": "daily",
@@ -1002,7 +1384,30 @@
       },
       "evidence": [
         "Daily MA18: Above MA18",
-        "Daily signal: Good Buy",
+        "Daily signal: Risk On",
+        "Daily price RRG: leading",
+        "Daily VSA: Unavailable"
+      ],
+      "limitations": [],
+      "standout": false,
+      "adverse_alignment": false
+    },
+    {
+      "symbol": "HUTS.TO",
+      "group": "Global / International",
+      "region": "Global / International",
+      "timeframe": "daily",
+      "evidence_score": 3,
+      "available_dimensions": 4,
+      "dimensions": {
+        "trend": 1,
+        "technical_signal": 1,
+        "relative_rotation": 1,
+        "volume_spread": 0
+      },
+      "evidence": [
+        "Daily MA18: Above MA18",
+        "Daily signal: Risk On",
         "Daily price RRG: leading",
         "Daily VSA: Neutral"
       ],
@@ -1011,7 +1416,30 @@
       "adverse_alignment": false
     },
     {
-      "symbol": "HERO.TO",
+      "symbol": "ITA",
+      "group": "US Markets",
+      "region": "United States",
+      "timeframe": "daily",
+      "evidence_score": 3,
+      "available_dimensions": 4,
+      "dimensions": {
+        "trend": 1,
+        "technical_signal": 1,
+        "relative_rotation": 1,
+        "volume_spread": 0
+      },
+      "evidence": [
+        "Daily MA18: Above MA18",
+        "Daily signal: Risk On",
+        "Daily price RRG: improving",
+        "Daily VSA: Neutral"
+      ],
+      "limitations": [],
+      "standout": false,
+      "adverse_alignment": false
+    },
+    {
+      "symbol": "IYT",
       "group": "US Markets",
       "region": "United States",
       "timeframe": "daily",
@@ -1048,7 +1476,7 @@
       },
       "evidence": [
         "Daily MA18: Above MA18",
-        "Daily signal: Good Buy",
+        "Daily signal: Risk On",
         "Daily price RRG: improving",
         "Daily VSA: Unavailable"
       ],
@@ -1057,9 +1485,9 @@
       "adverse_alignment": false
     },
     {
-      "symbol": "KIE",
-      "group": "US Markets",
-      "region": "United States",
+      "symbol": "KSA",
+      "group": "Global / International",
+      "region": "Global / International",
       "timeframe": "daily",
       "evidence_score": 3,
       "available_dimensions": 4,
@@ -1072,7 +1500,7 @@
       "evidence": [
         "Daily MA18: Above MA18",
         "Daily signal: Risk On",
-        "Daily price RRG: leading",
+        "Daily price RRG: improving",
         "Daily VSA: Neutral"
       ],
       "limitations": [],
@@ -1080,9 +1508,9 @@
       "adverse_alignment": false
     },
     {
-      "symbol": "NIFTY_FIN_SERVICE.NS",
-      "group": "India Markets",
-      "region": "India",
+      "symbol": "MORE.TO",
+      "group": "Canada Markets",
+      "region": "Canada",
       "timeframe": "daily",
       "evidence_score": 3,
       "available_dimensions": 4,
@@ -1095,7 +1523,7 @@
       "evidence": [
         "Daily MA18: Above MA18",
         "Daily signal: Risk On",
-        "Daily price RRG: leading",
+        "Daily price RRG: improving",
         "Daily VSA: Neutral"
       ],
       "limitations": [],
@@ -1126,9 +1554,9 @@
       "adverse_alignment": false
     },
     {
-      "symbol": "NV20BEES.NS",
-      "group": "India Markets",
-      "region": "India",
+      "symbol": "PAVE",
+      "group": "US Markets",
+      "region": "United States",
       "timeframe": "daily",
       "evidence_score": 3,
       "available_dimensions": 4,
@@ -1149,9 +1577,9 @@
       "adverse_alignment": false
     },
     {
-      "symbol": "PAVE",
-      "group": "US Markets",
-      "region": "United States",
+      "symbol": "PFF",
+      "group": "Bonds Universe",
+      "region": "Bonds",
       "timeframe": "daily",
       "evidence_score": 3,
       "available_dimensions": 4,
@@ -1163,7 +1591,7 @@
       },
       "evidence": [
         "Daily MA18: Above MA18",
-        "Daily signal: Good Buy",
+        "Daily signal: Risk On",
         "Daily price RRG: improving",
         "Daily VSA: Neutral"
       ],
@@ -1172,9 +1600,9 @@
       "adverse_alignment": false
     },
     {
-      "symbol": "PEJ",
-      "group": "US Markets",
-      "region": "United States",
+      "symbol": "PHARMABEES.NS",
+      "group": "India Markets",
+      "region": "India",
       "timeframe": "daily",
       "evidence_score": 3,
       "available_dimensions": 4,
@@ -1195,9 +1623,32 @@
       "adverse_alignment": false
     },
     {
-      "symbol": "PFF",
-      "group": "Bonds Universe",
-      "region": "Bonds",
+      "symbol": "PZW.TO",
+      "group": "Global / International",
+      "region": "Global / International",
+      "timeframe": "daily",
+      "evidence_score": 3,
+      "available_dimensions": 4,
+      "dimensions": {
+        "trend": 1,
+        "technical_signal": 1,
+        "relative_rotation": 1,
+        "volume_spread": 0
+      },
+      "evidence": [
+        "Daily MA18: Above MA18",
+        "Daily signal: Risk On",
+        "Daily price RRG: leading",
+        "Daily VSA: Unavailable"
+      ],
+      "limitations": [],
+      "standout": false,
+      "adverse_alignment": false
+    },
+    {
+      "symbol": "QMOM",
+      "group": "US Markets",
+      "region": "United States",
       "timeframe": "daily",
       "evidence_score": 3,
       "available_dimensions": 4,
@@ -1232,9 +1683,55 @@
       },
       "evidence": [
         "Daily MA18: Above MA18",
-        "Daily signal: Better Buy",
+        "Daily signal: Risk On",
         "Daily price RRG: improving",
         "Daily VSA: Neutral"
+      ],
+      "limitations": [],
+      "standout": false,
+      "adverse_alignment": false
+    },
+    {
+      "symbol": "RING.TO",
+      "group": "Canada Markets",
+      "region": "Canada",
+      "timeframe": "daily",
+      "evidence_score": 3,
+      "available_dimensions": 4,
+      "dimensions": {
+        "trend": 1,
+        "technical_signal": 1,
+        "relative_rotation": 1,
+        "volume_spread": 0
+      },
+      "evidence": [
+        "Daily MA18: Above MA18",
+        "Daily signal: Risk On",
+        "Daily price RRG: leading",
+        "Daily VSA: Neutral"
+      ],
+      "limitations": [],
+      "standout": false,
+      "adverse_alignment": false
+    },
+    {
+      "symbol": "RPD.TO",
+      "group": "Global / International",
+      "region": "Global / International",
+      "timeframe": "daily",
+      "evidence_score": 3,
+      "available_dimensions": 4,
+      "dimensions": {
+        "trend": 1,
+        "technical_signal": 1,
+        "relative_rotation": 1,
+        "volume_spread": 0
+      },
+      "evidence": [
+        "Daily MA18: Above MA18",
+        "Daily signal: Risk On",
+        "Daily price RRG: leading",
+        "Daily VSA: Unavailable"
       ],
       "limitations": [],
       "standout": false,
@@ -1264,30 +1761,7 @@
       "adverse_alignment": false
     },
     {
-      "symbol": "TECH.TO",
-      "group": "US Markets",
-      "region": "United States",
-      "timeframe": "daily",
-      "evidence_score": 3,
-      "available_dimensions": 4,
-      "dimensions": {
-        "trend": 1,
-        "technical_signal": 1,
-        "relative_rotation": 1,
-        "volume_spread": 0
-      },
-      "evidence": [
-        "Daily MA18: Above MA18",
-        "Daily signal: Good Buy",
-        "Daily price RRG: leading",
-        "Daily VSA: Neutral"
-      ],
-      "limitations": [],
-      "standout": false,
-      "adverse_alignment": false
-    },
-    {
-      "symbol": "USMV",
+      "symbol": "SOXX",
       "group": "US Markets",
       "region": "United States",
       "timeframe": "daily",
@@ -1302,7 +1776,30 @@
       "evidence": [
         "Daily MA18: Above MA18",
         "Daily signal: Risk On",
-        "Daily price RRG: leading",
+        "Daily price RRG: improving",
+        "Daily VSA: Neutral"
+      ],
+      "limitations": [],
+      "standout": false,
+      "adverse_alignment": false
+    },
+    {
+      "symbol": "SPHB",
+      "group": "US Markets",
+      "region": "United States",
+      "timeframe": "daily",
+      "evidence_score": 3,
+      "available_dimensions": 4,
+      "dimensions": {
+        "trend": 1,
+        "technical_signal": 1,
+        "relative_rotation": 1,
+        "volume_spread": 0
+      },
+      "evidence": [
+        "Daily MA18: Above MA18",
+        "Daily signal: Risk On",
+        "Daily price RRG: improving",
         "Daily VSA: Neutral"
       ],
       "limitations": [],
@@ -1333,6 +1830,75 @@
       "adverse_alignment": false
     },
     {
+      "symbol": "VIG",
+      "group": "US Markets",
+      "region": "United States",
+      "timeframe": "daily",
+      "evidence_score": 3,
+      "available_dimensions": 4,
+      "dimensions": {
+        "trend": 1,
+        "technical_signal": 1,
+        "relative_rotation": 1,
+        "volume_spread": 0
+      },
+      "evidence": [
+        "Daily MA18: Above MA18",
+        "Daily signal: Risk On",
+        "Daily price RRG: leading",
+        "Daily VSA: Neutral"
+      ],
+      "limitations": [],
+      "standout": false,
+      "adverse_alignment": false
+    },
+    {
+      "symbol": "WSRI.TO",
+      "group": "Global / International",
+      "region": "Global / International",
+      "timeframe": "daily",
+      "evidence_score": 3,
+      "available_dimensions": 4,
+      "dimensions": {
+        "trend": 1,
+        "technical_signal": 1,
+        "relative_rotation": 1,
+        "volume_spread": 0
+      },
+      "evidence": [
+        "Daily MA18: Above MA18",
+        "Daily signal: Risk On",
+        "Daily price RRG: leading",
+        "Daily VSA: Neutral"
+      ],
+      "limitations": [],
+      "standout": false,
+      "adverse_alignment": false
+    },
+    {
+      "symbol": "XAW.TO",
+      "group": "Global / International",
+      "region": "Global / International",
+      "timeframe": "daily",
+      "evidence_score": 3,
+      "available_dimensions": 4,
+      "dimensions": {
+        "trend": 1,
+        "technical_signal": 1,
+        "relative_rotation": 1,
+        "volume_spread": 0
+      },
+      "evidence": [
+        "Daily MA18: Above MA18",
+        "Daily signal: Risk On",
+        "Daily price RRG: improving",
+        "Daily VSA: Neutral"
+      ],
+      "limitations": [],
+      "standout": false,
+      "adverse_alignment": false
+    },
+    {
       "symbol": "XBI",
       "group": "US Markets",
       "region": "United States",
@@ -1356,9 +1922,9 @@
       "adverse_alignment": false
     },
     {
-      "symbol": "XEC.TO",
-      "group": "Global / International",
-      "region": "Global / International",
+      "symbol": "XCS.TO",
+      "group": "Canada Markets",
+      "region": "Canada",
       "timeframe": "daily",
       "evidence_score": 3,
       "available_dimensions": 4,
@@ -1379,9 +1945,55 @@
       "adverse_alignment": false
     },
     {
-      "symbol": "XLB",
+      "symbol": "XEG.TO",
+      "group": "Canada Markets",
+      "region": "Canada",
+      "timeframe": "daily",
+      "evidence_score": 3,
+      "available_dimensions": 4,
+      "dimensions": {
+        "trend": 1,
+        "technical_signal": 1,
+        "relative_rotation": 1,
+        "volume_spread": 0
+      },
+      "evidence": [
+        "Daily MA18: Above MA18",
+        "Daily signal: Good Buy",
+        "Daily price RRG: leading",
+        "Daily VSA: Neutral"
+      ],
+      "limitations": [],
+      "standout": false,
+      "adverse_alignment": false
+    },
+    {
+      "symbol": "XEXP.TO",
       "group": "US Markets",
       "region": "United States",
+      "timeframe": "daily",
+      "evidence_score": 3,
+      "available_dimensions": 4,
+      "dimensions": {
+        "trend": 1,
+        "technical_signal": 1,
+        "relative_rotation": 1,
+        "volume_spread": 0
+      },
+      "evidence": [
+        "Daily MA18: Above MA18",
+        "Daily signal: Risk On",
+        "Daily price RRG: leading",
+        "Daily VSA: Unavailable"
+      ],
+      "limitations": [],
+      "standout": false,
+      "adverse_alignment": false
+    },
+    {
+      "symbol": "XGD.TO",
+      "group": "Commodities & Alternatives",
+      "region": "Commodities & Alternatives",
       "timeframe": "daily",
       "evidence_score": 3,
       "available_dimensions": 4,
@@ -1425,6 +2037,29 @@
       "adverse_alignment": false
     },
     {
+      "symbol": "XLF",
+      "group": "US Markets",
+      "region": "United States",
+      "timeframe": "daily",
+      "evidence_score": 3,
+      "available_dimensions": 4,
+      "dimensions": {
+        "trend": 1,
+        "technical_signal": 1,
+        "relative_rotation": 1,
+        "volume_spread": 0
+      },
+      "evidence": [
+        "Daily MA18: Above MA18",
+        "Daily signal: Risk On",
+        "Daily price RRG: leading",
+        "Daily VSA: Neutral"
+      ],
+      "limitations": [],
+      "standout": false,
+      "adverse_alignment": false
+    },
+    {
       "symbol": "XLI",
       "group": "US Markets",
       "region": "United States",
@@ -1439,8 +2074,31 @@
       },
       "evidence": [
         "Daily MA18: Above MA18",
-        "Daily signal: Good Buy",
-        "Daily price RRG: improving",
+        "Daily signal: Risk On",
+        "Daily price RRG: leading",
+        "Daily VSA: Neutral"
+      ],
+      "limitations": [],
+      "standout": false,
+      "adverse_alignment": false
+    },
+    {
+      "symbol": "XLP",
+      "group": "US Markets",
+      "region": "United States",
+      "timeframe": "daily",
+      "evidence_score": 3,
+      "available_dimensions": 4,
+      "dimensions": {
+        "trend": 1,
+        "technical_signal": 1,
+        "relative_rotation": 1,
+        "volume_spread": 0
+      },
+      "evidence": [
+        "Daily MA18: Above MA18",
+        "Daily signal: Risk On",
+        "Daily price RRG: leading",
         "Daily VSA: Neutral"
       ],
       "limitations": [],
@@ -1494,9 +2152,55 @@
       "adverse_alignment": false
     },
     {
-      "symbol": "XMA.TO",
+      "symbol": "XMC.TO",
+      "group": "US Markets",
+      "region": "United States",
+      "timeframe": "daily",
+      "evidence_score": 3,
+      "available_dimensions": 4,
+      "dimensions": {
+        "trend": 1,
+        "technical_signal": 1,
+        "relative_rotation": 1,
+        "volume_spread": 0
+      },
+      "evidence": [
+        "Daily MA18: Above MA18",
+        "Daily signal: Risk On",
+        "Daily price RRG: leading",
+        "Daily VSA: Neutral"
+      ],
+      "limitations": [],
+      "standout": false,
+      "adverse_alignment": false
+    },
+    {
+      "symbol": "XMD.TO",
       "group": "Canada Markets",
       "region": "Canada",
+      "timeframe": "daily",
+      "evidence_score": 3,
+      "available_dimensions": 4,
+      "dimensions": {
+        "trend": 1,
+        "technical_signal": 1,
+        "relative_rotation": 1,
+        "volume_spread": 0
+      },
+      "evidence": [
+        "Daily MA18: Above MA18",
+        "Daily signal: Risk On",
+        "Daily price RRG: improving",
+        "Daily VSA: Neutral"
+      ],
+      "limitations": [],
+      "standout": false,
+      "adverse_alignment": false
+    },
+    {
+      "symbol": "XQQ.TO",
+      "group": "US Markets",
+      "region": "United States",
       "timeframe": "daily",
       "evidence_score": 3,
       "available_dimensions": 4,
@@ -1540,29 +2244,6 @@
       "adverse_alignment": false
     },
     {
-      "symbol": "XSU.TO",
-      "group": "US Markets",
-      "region": "United States",
-      "timeframe": "daily",
-      "evidence_score": 3,
-      "available_dimensions": 4,
-      "dimensions": {
-        "trend": 1,
-        "technical_signal": 1,
-        "relative_rotation": 1,
-        "volume_spread": 0
-      },
-      "evidence": [
-        "Daily MA18: Above MA18",
-        "Daily signal: Good Buy",
-        "Daily price RRG: improving",
-        "Daily VSA: Neutral"
-      ],
-      "limitations": [],
-      "standout": false,
-      "adverse_alignment": false
-    },
-    {
       "symbol": "XSUS.TO",
       "group": "US Markets",
       "region": "United States",
@@ -1577,7 +2258,30 @@
       },
       "evidence": [
         "Daily MA18: Above MA18",
-        "Daily signal: Good Buy",
+        "Daily signal: Risk On",
+        "Daily price RRG: leading",
+        "Daily VSA: Neutral"
+      ],
+      "limitations": [],
+      "standout": false,
+      "adverse_alignment": false
+    },
+    {
+      "symbol": "XUT.TO",
+      "group": "Canada Markets",
+      "region": "Canada",
+      "timeframe": "daily",
+      "evidence_score": 3,
+      "available_dimensions": 4,
+      "dimensions": {
+        "trend": 1,
+        "technical_signal": 1,
+        "relative_rotation": 1,
+        "volume_spread": 0
+      },
+      "evidence": [
+        "Daily MA18: Above MA18",
+        "Daily signal: Risk On",
         "Daily price RRG: leading",
         "Daily VSA: Neutral"
       ],
@@ -1600,7 +2304,7 @@
       },
       "evidence": [
         "Daily MA18: Above MA18",
-        "Daily signal: Good Buy",
+        "Daily signal: Risk On",
         "Daily price RRG: leading",
         "Daily VSA: Neutral"
       ],
@@ -1609,9 +2313,78 @@
       "adverse_alignment": false
     },
     {
-      "symbol": "^CNXFMCG",
-      "group": "India Markets",
-      "region": "India",
+      "symbol": "ZEQ.TO",
+      "group": "Global / International",
+      "region": "Global / International",
+      "timeframe": "daily",
+      "evidence_score": 3,
+      "available_dimensions": 4,
+      "dimensions": {
+        "trend": 1,
+        "technical_signal": 1,
+        "relative_rotation": 1,
+        "volume_spread": 0
+      },
+      "evidence": [
+        "Daily MA18: Above MA18",
+        "Daily signal: Risk On",
+        "Daily price RRG: leading",
+        "Daily VSA: Neutral"
+      ],
+      "limitations": [],
+      "standout": false,
+      "adverse_alignment": false
+    },
+    {
+      "symbol": "ZJG.TO",
+      "group": "US Markets",
+      "region": "United States",
+      "timeframe": "daily",
+      "evidence_score": 3,
+      "available_dimensions": 4,
+      "dimensions": {
+        "trend": 1,
+        "technical_signal": 1,
+        "relative_rotation": 1,
+        "volume_spread": 0
+      },
+      "evidence": [
+        "Daily MA18: Above MA18",
+        "Daily signal: Good Buy",
+        "Daily price RRG: improving",
+        "Daily VSA: Neutral"
+      ],
+      "limitations": [],
+      "standout": false,
+      "adverse_alignment": false
+    },
+    {
+      "symbol": "ZLB.TO",
+      "group": "Canada Markets",
+      "region": "Canada",
+      "timeframe": "daily",
+      "evidence_score": 3,
+      "available_dimensions": 4,
+      "dimensions": {
+        "trend": 1,
+        "technical_signal": 1,
+        "relative_rotation": 1,
+        "volume_spread": 0
+      },
+      "evidence": [
+        "Daily MA18: Above MA18",
+        "Daily signal: Risk On",
+        "Daily price RRG: leading",
+        "Daily VSA: Neutral"
+      ],
+      "limitations": [],
+      "standout": false,
+      "adverse_alignment": false
+    },
+    {
+      "symbol": "ZLE.TO",
+      "group": "Global / International",
+      "region": "Global / International",
       "timeframe": "daily",
       "evidence_score": 3,
       "available_dimensions": 4,
@@ -1626,6 +2399,52 @@
         "Daily signal: Risk On",
         "Daily price RRG: improving",
         "Daily VSA: Neutral"
+      ],
+      "limitations": [],
+      "standout": false,
+      "adverse_alignment": false
+    },
+    {
+      "symbol": "ZLU.TO",
+      "group": "US Markets",
+      "region": "United States",
+      "timeframe": "daily",
+      "evidence_score": 3,
+      "available_dimensions": 4,
+      "dimensions": {
+        "trend": 1,
+        "technical_signal": 1,
+        "relative_rotation": 1,
+        "volume_spread": 0
+      },
+      "evidence": [
+        "Daily MA18: Above MA18",
+        "Daily signal: Risk On",
+        "Daily price RRG: leading",
+        "Daily VSA: Neutral"
+      ],
+      "limitations": [],
+      "standout": false,
+      "adverse_alignment": false
+    },
+    {
+      "symbol": "ZXM.TO",
+      "group": "Global / International",
+      "region": "Global / International",
+      "timeframe": "daily",
+      "evidence_score": 3,
+      "available_dimensions": 4,
+      "dimensions": {
+        "trend": 1,
+        "technical_signal": 1,
+        "relative_rotation": 1,
+        "volume_spread": 0
+      },
+      "evidence": [
+        "Daily MA18: Above MA18",
+        "Daily signal: Risk On",
+        "Daily price RRG: improving",
+        "Daily VSA: Unavailable"
       ],
       "limitations": [],
       "standout": false,
@@ -1655,214 +2474,145 @@
       "adverse_alignment": false
     },
     {
-      "symbol": "^CNXREALTY",
-      "group": "India Markets",
-      "region": "India",
+      "symbol": "NG=F",
+      "group": "Commodities & Alternatives",
+      "region": "Commodities & Alternatives",
       "timeframe": "daily",
       "evidence_score": 3,
-      "available_dimensions": 4,
+      "available_dimensions": 3,
       "dimensions": {
         "trend": 1,
         "technical_signal": 1,
-        "relative_rotation": 1,
-        "volume_spread": 0
-      },
-      "evidence": [
-        "Daily MA18: Above MA18",
-        "Daily signal: Risk On",
-        "Daily price RRG: leading",
-        "Daily VSA: Neutral"
-      ],
-      "limitations": [],
-      "standout": false,
-      "adverse_alignment": false
-    },
-    {
-      "symbol": "^NSEBANK",
-      "group": "India Markets",
-      "region": "India",
-      "timeframe": "daily",
-      "evidence_score": 3,
-      "available_dimensions": 4,
-      "dimensions": {
-        "trend": 1,
-        "technical_signal": 1,
-        "relative_rotation": 1,
-        "volume_spread": 0
-      },
-      "evidence": [
-        "Daily MA18: Above MA18",
-        "Daily signal: Risk On",
-        "Daily price RRG: leading",
-        "Daily VSA: Neutral"
-      ],
-      "limitations": [],
-      "standout": false,
-      "adverse_alignment": false
-    },
-    {
-      "symbol": "ASHR",
-      "group": "Global / International",
-      "region": "Global / International",
-      "timeframe": "daily",
-      "evidence_score": 2,
-      "available_dimensions": 4,
-      "dimensions": {
-        "trend": 1,
-        "technical_signal": 1,
-        "relative_rotation": 1,
-        "volume_spread": -1
-      },
-      "evidence": [
-        "Daily MA18: Above MA18",
-        "Daily signal: Risk On",
-        "Daily price RRG: improving",
-        "Daily VSA: No Demand"
-      ],
-      "limitations": [],
-      "standout": false,
-      "adverse_alignment": false
-    },
-    {
-      "symbol": "BOTZ",
-      "group": "Global / International",
-      "region": "Global / International",
-      "timeframe": "daily",
-      "evidence_score": 2,
-      "available_dimensions": 4,
-      "dimensions": {
-        "trend": 1,
-        "technical_signal": 1,
-        "relative_rotation": 1,
-        "volume_spread": -1
-      },
-      "evidence": [
-        "Daily MA18: Above MA18",
-        "Daily signal: Risk On",
-        "Daily price RRG: improving",
-        "Daily VSA: No Demand"
-      ],
-      "limitations": [],
-      "standout": false,
-      "adverse_alignment": false
-    },
-    {
-      "symbol": "CIF.TO",
-      "group": "Global / International",
-      "region": "Global / International",
-      "timeframe": "daily",
-      "evidence_score": 2,
-      "available_dimensions": 4,
-      "dimensions": {
-        "trend": 1,
-        "technical_signal": 1,
-        "relative_rotation": 1,
-        "volume_spread": -1
-      },
-      "evidence": [
-        "Daily MA18: Above MA18",
-        "Daily signal: Risk On",
-        "Daily price RRG: leading",
-        "Daily VSA: No Demand"
-      ],
-      "limitations": [],
-      "standout": false,
-      "adverse_alignment": false
-    },
-    {
-      "symbol": "EWY",
-      "group": "Global / International",
-      "region": "Global / International",
-      "timeframe": "daily",
-      "evidence_score": 2,
-      "available_dimensions": 4,
-      "dimensions": {
-        "trend": 1,
-        "technical_signal": 1,
-        "relative_rotation": 1,
-        "volume_spread": -1
-      },
-      "evidence": [
-        "Daily MA18: Above MA18",
-        "Daily signal: Risk On",
-        "Daily price RRG: improving",
-        "Daily VSA: No Demand"
-      ],
-      "limitations": [],
-      "standout": false,
-      "adverse_alignment": false
-    },
-    {
-      "symbol": "GRID",
-      "group": "Global / International",
-      "region": "Global / International",
-      "timeframe": "daily",
-      "evidence_score": 2,
-      "available_dimensions": 4,
-      "dimensions": {
-        "trend": 1,
-        "technical_signal": 1,
-        "relative_rotation": 1,
-        "volume_spread": -1
-      },
-      "evidence": [
-        "Daily MA18: Above MA18",
-        "Daily signal: Risk On",
-        "Daily price RRG: improving",
-        "Daily VSA: No Demand"
-      ],
-      "limitations": [],
-      "standout": false,
-      "adverse_alignment": false
-    },
-    {
-      "symbol": "GROWWDEFNC.NS",
-      "group": "India Markets",
-      "region": "India",
-      "timeframe": "daily",
-      "evidence_score": 2,
-      "available_dimensions": 4,
-      "dimensions": {
-        "trend": 1,
-        "technical_signal": 1,
-        "relative_rotation": -1,
         "volume_spread": 1
       },
       "evidence": [
         "Daily MA18: Above MA18",
         "Daily signal: Risk On",
-        "Daily price RRG: lagging",
-        "Daily VSA: Strength Coming In"
+        "Daily VSA: No Supply"
       ],
-      "limitations": [],
+      "limitations": [
+        "daily price RRG unavailable"
+      ],
       "standout": false,
       "adverse_alignment": false
     },
     {
-      "symbol": "HNGSNGBEES.NS",
+      "symbol": "SI=F",
+      "group": "Commodities & Alternatives",
+      "region": "Commodities & Alternatives",
+      "timeframe": "daily",
+      "evidence_score": 3,
+      "available_dimensions": 3,
+      "dimensions": {
+        "trend": 1,
+        "technical_signal": 1,
+        "volume_spread": 1
+      },
+      "evidence": [
+        "Daily MA18: Above MA18",
+        "Daily signal: Risk On",
+        "Daily VSA: Strength Coming In"
+      ],
+      "limitations": [
+        "daily price RRG unavailable"
+      ],
+      "standout": false,
+      "adverse_alignment": false
+    },
+    {
+      "symbol": "^NSEI",
       "group": "India Markets",
       "region": "India",
+      "timeframe": "daily",
+      "evidence_score": 3,
+      "available_dimensions": 3,
+      "dimensions": {
+        "trend": 1,
+        "technical_signal": 1,
+        "volume_spread": 1
+      },
+      "evidence": [
+        "Daily MA18: Above MA18",
+        "Daily signal: Risk On",
+        "Daily VSA: No Supply"
+      ],
+      "limitations": [
+        "daily price RRG unavailable"
+      ],
+      "standout": false,
+      "adverse_alignment": false
+    },
+    {
+      "symbol": "CLML.TO",
+      "group": "Global / International",
+      "region": "Global / International",
       "timeframe": "daily",
       "evidence_score": 2,
       "available_dimensions": 4,
       "dimensions": {
         "trend": 1,
         "technical_signal": 1,
-        "relative_rotation": -1,
-        "volume_spread": 1
+        "relative_rotation": 1,
+        "volume_spread": -1
       },
       "evidence": [
         "Daily MA18: Above MA18",
         "Daily signal: Risk On",
-        "Daily price RRG: lagging",
-        "Daily VSA: Strength Coming In"
+        "Daily price RRG: improving",
+        "Daily VSA: No Demand"
       ],
       "limitations": [],
       "standout": false,
       "adverse_alignment": false
     },
     {
-      "symbol": "INFRA.NS",
+      "symbol": "CWW.TO",
+      "group": "Global / International",
+      "region": "Global / International",
+      "timeframe": "daily",
+      "evidence_score": 2,
+      "available_dimensions": 4,
+      "dimensions": {
+        "trend": 1,
+        "technical_signal": 1,
+        "relative_rotation": 1,
+        "volume_spread": -1
+      },
+      "evidence": [
+        "Daily MA18: Above MA18",
+        "Daily signal: Risk On",
+        "Daily price RRG: leading",
+        "Daily VSA: No Demand"
+      ],
+      "limitations": [],
+      "standout": false,
+      "adverse_alignment": false
+    },
+    {
+      "symbol": "FCUQ.TO",
+      "group": "US Markets",
+      "region": "United States",
+      "timeframe": "daily",
+      "evidence_score": 2,
+      "available_dimensions": 4,
+      "dimensions": {
+        "trend": -1,
+        "technical_signal": 1,
+        "relative_rotation": 1,
+        "volume_spread": 1
+      },
+      "evidence": [
+        "Daily MA18: Below MA18",
+        "Daily signal: Risk On",
+        "Daily price RRG: leading",
+        "Daily VSA: No Supply"
+      ],
+      "limitations": [],
+      "standout": false,
+      "adverse_alignment": false
+    },
+    {
+      "symbol": "HDFCBSE500.NS",
       "group": "India Markets",
       "region": "India",
       "timeframe": "daily",
@@ -1885,9 +2635,9 @@
       "adverse_alignment": false
     },
     {
-      "symbol": "IPAY",
-      "group": "Global / International",
-      "region": "Global / International",
+      "symbol": "HDFCSML250.NS",
+      "group": "India Markets",
+      "region": "India",
       "timeframe": "daily",
       "evidence_score": 2,
       "available_dimensions": 4,
@@ -1900,7 +2650,7 @@
       "evidence": [
         "Daily MA18: Above MA18",
         "Daily signal: Risk On",
-        "Daily price RRG: weakening",
+        "Daily price RRG: lagging",
         "Daily VSA: No Supply"
       ],
       "limitations": [],
@@ -1908,69 +2658,23 @@
       "adverse_alignment": false
     },
     {
-      "symbol": "ITA",
-      "group": "US Markets",
-      "region": "United States",
+      "symbol": "MAKEINDIA.NS",
+      "group": "India Markets",
+      "region": "India",
       "timeframe": "daily",
       "evidence_score": 2,
       "available_dimensions": 4,
       "dimensions": {
         "trend": 1,
         "technical_signal": 1,
-        "relative_rotation": 1,
-        "volume_spread": -1
+        "relative_rotation": -1,
+        "volume_spread": 1
       },
       "evidence": [
         "Daily MA18: Above MA18",
         "Daily signal: Risk On",
-        "Daily price RRG: improving",
-        "Daily VSA: No Demand"
-      ],
-      "limitations": [],
-      "standout": false,
-      "adverse_alignment": false
-    },
-    {
-      "symbol": "IYT",
-      "group": "US Markets",
-      "region": "United States",
-      "timeframe": "daily",
-      "evidence_score": 2,
-      "available_dimensions": 4,
-      "dimensions": {
-        "trend": 1,
-        "technical_signal": 1,
-        "relative_rotation": 1,
-        "volume_spread": -1
-      },
-      "evidence": [
-        "Daily MA18: Above MA18",
-        "Daily signal: Risk On",
-        "Daily price RRG: leading",
-        "Daily VSA: No Demand"
-      ],
-      "limitations": [],
-      "standout": false,
-      "adverse_alignment": false
-    },
-    {
-      "symbol": "KSA",
-      "group": "Global / International",
-      "region": "Global / International",
-      "timeframe": "daily",
-      "evidence_score": 2,
-      "available_dimensions": 4,
-      "dimensions": {
-        "trend": 1,
-        "technical_signal": 1,
-        "relative_rotation": 1,
-        "volume_spread": -1
-      },
-      "evidence": [
-        "Daily MA18: Above MA18",
-        "Daily signal: Risk On",
-        "Daily price RRG: improving",
-        "Daily VSA: No Demand"
+        "Daily price RRG: lagging",
+        "Daily VSA: No Supply"
       ],
       "limitations": [],
       "standout": false,
@@ -2023,9 +2727,55 @@
       "adverse_alignment": false
     },
     {
-      "symbol": "QTUM",
-      "group": "Global / International",
-      "region": "Global / International",
+      "symbol": "PEJ",
+      "group": "US Markets",
+      "region": "United States",
+      "timeframe": "daily",
+      "evidence_score": 2,
+      "available_dimensions": 4,
+      "dimensions": {
+        "trend": 1,
+        "technical_signal": 1,
+        "relative_rotation": 1,
+        "volume_spread": -1
+      },
+      "evidence": [
+        "Daily MA18: Above MA18",
+        "Daily signal: Risk On",
+        "Daily price RRG: leading",
+        "Daily VSA: No Demand"
+      ],
+      "limitations": [],
+      "standout": false,
+      "adverse_alignment": false
+    },
+    {
+      "symbol": "SHY",
+      "group": "Bonds Universe",
+      "region": "Bonds",
+      "timeframe": "daily",
+      "evidence_score": 2,
+      "available_dimensions": 4,
+      "dimensions": {
+        "trend": -1,
+        "technical_signal": 1,
+        "relative_rotation": 1,
+        "volume_spread": 1
+      },
+      "evidence": [
+        "Daily MA18: Below MA18",
+        "Daily signal: Better Buy",
+        "Daily price RRG: leading",
+        "Daily VSA: No Supply"
+      ],
+      "limitations": [],
+      "standout": false,
+      "adverse_alignment": false
+    },
+    {
+      "symbol": "TECH.TO",
+      "group": "US Markets",
+      "region": "United States",
       "timeframe": "daily",
       "evidence_score": 2,
       "available_dimensions": 4,
@@ -2046,9 +2796,32 @@
       "adverse_alignment": false
     },
     {
-      "symbol": "RING.TO",
-      "group": "Canada Markets",
-      "region": "Canada",
+      "symbol": "TNIDETF.NS",
+      "group": "India Markets",
+      "region": "India",
+      "timeframe": "daily",
+      "evidence_score": 2,
+      "available_dimensions": 4,
+      "dimensions": {
+        "trend": 1,
+        "technical_signal": 1,
+        "relative_rotation": -1,
+        "volume_spread": 1
+      },
+      "evidence": [
+        "Daily MA18: Above MA18",
+        "Daily signal: Good Buy",
+        "Daily price RRG: lagging",
+        "Daily VSA: No Supply"
+      ],
+      "limitations": [],
+      "standout": false,
+      "adverse_alignment": false
+    },
+    {
+      "symbol": "USMV",
+      "group": "US Markets",
+      "region": "United States",
       "timeframe": "daily",
       "evidence_score": 2,
       "available_dimensions": 4,
@@ -2063,29 +2836,6 @@
         "Daily signal: Risk On",
         "Daily price RRG: leading",
         "Daily VSA: No Demand"
-      ],
-      "limitations": [],
-      "standout": false,
-      "adverse_alignment": false
-    },
-    {
-      "symbol": "RPD.TO",
-      "group": "Global / International",
-      "region": "Global / International",
-      "timeframe": "daily",
-      "evidence_score": 2,
-      "available_dimensions": 4,
-      "dimensions": {
-        "trend": -1,
-        "technical_signal": 1,
-        "relative_rotation": 1,
-        "volume_spread": 1
-      },
-      "evidence": [
-        "Daily MA18: Below MA18",
-        "Daily signal: Good Buy",
-        "Daily price RRG: leading",
-        "Daily VSA: No Supply"
       ],
       "limitations": [],
       "standout": false,
@@ -2115,29 +2865,6 @@
       "adverse_alignment": false
     },
     {
-      "symbol": "WSRI.TO",
-      "group": "Global / International",
-      "region": "Global / International",
-      "timeframe": "daily",
-      "evidence_score": 2,
-      "available_dimensions": 4,
-      "dimensions": {
-        "trend": -1,
-        "technical_signal": 1,
-        "relative_rotation": 1,
-        "volume_spread": 1
-      },
-      "evidence": [
-        "Daily MA18: Below MA18",
-        "Daily signal: Risk On",
-        "Daily price RRG: leading",
-        "Daily VSA: No Supply"
-      ],
-      "limitations": [],
-      "standout": false,
-      "adverse_alignment": false
-    },
-    {
       "symbol": "WXM.TO",
       "group": "Canada Markets",
       "region": "Canada",
@@ -2161,53 +2888,7 @@
       "adverse_alignment": false
     },
     {
-      "symbol": "XAW.TO",
-      "group": "Global / International",
-      "region": "Global / International",
-      "timeframe": "daily",
-      "evidence_score": 2,
-      "available_dimensions": 4,
-      "dimensions": {
-        "trend": 1,
-        "technical_signal": 1,
-        "relative_rotation": 1,
-        "volume_spread": -1
-      },
-      "evidence": [
-        "Daily MA18: Above MA18",
-        "Daily signal: Risk On",
-        "Daily price RRG: leading",
-        "Daily VSA: No Demand"
-      ],
-      "limitations": [],
-      "standout": false,
-      "adverse_alignment": false
-    },
-    {
-      "symbol": "XBB",
-      "group": "Bonds Universe",
-      "region": "Bonds",
-      "timeframe": "daily",
-      "evidence_score": 2,
-      "available_dimensions": 4,
-      "dimensions": {
-        "trend": -1,
-        "technical_signal": 1,
-        "relative_rotation": 1,
-        "volume_spread": 1
-      },
-      "evidence": [
-        "Daily MA18: Below MA18",
-        "Daily signal: Good Buy",
-        "Daily price RRG: leading",
-        "Daily VSA: No Supply"
-      ],
-      "limitations": [],
-      "standout": false,
-      "adverse_alignment": false
-    },
-    {
-      "symbol": "XCS.TO",
+      "symbol": "XCG.TO",
       "group": "Canada Markets",
       "region": "Canada",
       "timeframe": "daily",
@@ -2230,9 +2911,9 @@
       "adverse_alignment": false
     },
     {
-      "symbol": "XIT.TO",
-      "group": "Canada Markets",
-      "region": "Canada",
+      "symbol": "XDNA.TO",
+      "group": "US Markets",
+      "region": "United States",
       "timeframe": "daily",
       "evidence_score": 2,
       "available_dimensions": 4,
@@ -2246,7 +2927,53 @@
         "Daily MA18: Above MA18",
         "Daily signal: Risk On",
         "Daily price RRG: weakening",
-        "Daily VSA: Buying Pressure"
+        "Daily VSA: No Supply"
+      ],
+      "limitations": [],
+      "standout": false,
+      "adverse_alignment": false
+    },
+    {
+      "symbol": "XEC.TO",
+      "group": "Global / International",
+      "region": "Global / International",
+      "timeframe": "daily",
+      "evidence_score": 2,
+      "available_dimensions": 4,
+      "dimensions": {
+        "trend": 1,
+        "technical_signal": 1,
+        "relative_rotation": 1,
+        "volume_spread": -1
+      },
+      "evidence": [
+        "Daily MA18: Above MA18",
+        "Daily signal: Risk On",
+        "Daily price RRG: improving",
+        "Daily VSA: No Demand"
+      ],
+      "limitations": [],
+      "standout": false,
+      "adverse_alignment": false
+    },
+    {
+      "symbol": "XLB",
+      "group": "US Markets",
+      "region": "United States",
+      "timeframe": "daily",
+      "evidence_score": 2,
+      "available_dimensions": 4,
+      "dimensions": {
+        "trend": 1,
+        "technical_signal": 1,
+        "relative_rotation": -1,
+        "volume_spread": 1
+      },
+      "evidence": [
+        "Daily MA18: Above MA18",
+        "Daily signal: Risk On",
+        "Daily price RRG: weakening",
+        "Daily VSA: No Supply"
       ],
       "limitations": [],
       "standout": false,
@@ -2267,7 +2994,7 @@
       },
       "evidence": [
         "Daily MA18: Above MA18",
-        "Daily signal: Better Buy",
+        "Daily signal: Risk On",
         "Daily price RRG: weakening",
         "Daily VSA: No Supply"
       ],
@@ -2276,9 +3003,32 @@
       "adverse_alignment": false
     },
     {
-      "symbol": "XMD.TO",
+      "symbol": "XMA.TO",
       "group": "Canada Markets",
       "region": "Canada",
+      "timeframe": "daily",
+      "evidence_score": 2,
+      "available_dimensions": 4,
+      "dimensions": {
+        "trend": 1,
+        "technical_signal": 1,
+        "relative_rotation": 1,
+        "volume_spread": -1
+      },
+      "evidence": [
+        "Daily MA18: Above MA18",
+        "Daily signal: Risk On",
+        "Daily price RRG: improving",
+        "Daily VSA: No Demand"
+      ],
+      "limitations": [],
+      "standout": false,
+      "adverse_alignment": false
+    },
+    {
+      "symbol": "XSU.TO",
+      "group": "US Markets",
+      "region": "United States",
       "timeframe": "daily",
       "evidence_score": 2,
       "available_dimensions": 4,
@@ -2322,30 +3072,30 @@
       "adverse_alignment": false
     },
     {
-      "symbol": "ZLE.TO",
-      "group": "Global / International",
-      "region": "Global / International",
+      "symbol": "ZCS.TO",
+      "group": "Bonds Universe",
+      "region": "Bonds",
       "timeframe": "daily",
       "evidence_score": 2,
       "available_dimensions": 4,
       "dimensions": {
-        "trend": 1,
+        "trend": -1,
         "technical_signal": 1,
         "relative_rotation": 1,
-        "volume_spread": -1
+        "volume_spread": 1
       },
       "evidence": [
-        "Daily MA18: Above MA18",
-        "Daily signal: Good Buy",
-        "Daily price RRG: improving",
-        "Daily VSA: No Demand"
+        "Daily MA18: Below MA18",
+        "Daily signal: Better Buy",
+        "Daily price RRG: leading",
+        "Daily VSA: No Supply"
       ],
       "limitations": [],
       "standout": false,
       "adverse_alignment": false
     },
     {
-      "symbol": "ZLU.TO",
+      "symbol": "ZUE.TO",
       "group": "US Markets",
       "region": "United States",
       "timeframe": "daily",
@@ -2360,15 +3110,15 @@
       "evidence": [
         "Daily MA18: Above MA18",
         "Daily signal: Risk On",
-        "Daily price RRG: leading",
-        "Daily VSA: Upthrust"
+        "Daily price RRG: improving",
+        "Daily VSA: No Demand"
       ],
       "limitations": [],
       "standout": false,
       "adverse_alignment": false
     },
     {
-      "symbol": "^CNXPHARMA",
+      "symbol": "^CNXENERGY",
       "group": "India Markets",
       "region": "India",
       "timeframe": "daily",
@@ -2383,7 +3133,53 @@
       "evidence": [
         "Daily MA18: Above MA18",
         "Daily signal: Risk On",
+        "Daily price RRG: lagging",
+        "Daily VSA: No Supply"
+      ],
+      "limitations": [],
+      "standout": false,
+      "adverse_alignment": false
+    },
+    {
+      "symbol": "^CNXIT",
+      "group": "India Markets",
+      "region": "India",
+      "timeframe": "daily",
+      "evidence_score": 2,
+      "available_dimensions": 4,
+      "dimensions": {
+        "trend": 1,
+        "technical_signal": 1,
+        "relative_rotation": -1,
+        "volume_spread": 1
+      },
+      "evidence": [
+        "Daily MA18: Above MA18",
+        "Daily signal: Good Buy",
         "Daily price RRG: weakening",
+        "Daily VSA: No Supply"
+      ],
+      "limitations": [],
+      "standout": false,
+      "adverse_alignment": false
+    },
+    {
+      "symbol": "^CNXMNC",
+      "group": "India Markets",
+      "region": "India",
+      "timeframe": "daily",
+      "evidence_score": 2,
+      "available_dimensions": 4,
+      "dimensions": {
+        "trend": 1,
+        "technical_signal": 1,
+        "relative_rotation": -1,
+        "volume_spread": 1
+      },
+      "evidence": [
+        "Daily MA18: Above MA18",
+        "Daily signal: Risk On",
+        "Daily price RRG: lagging",
         "Daily VSA: No Supply"
       ],
       "limitations": [],
@@ -2483,7 +3279,7 @@
       "adverse_alignment": false
     },
     {
-      "symbol": "NG=F",
+      "symbol": "NLR",
       "group": "Commodities & Alternatives",
       "region": "Commodities & Alternatives",
       "timeframe": "daily",
@@ -2506,7 +3302,7 @@
       "adverse_alignment": false
     },
     {
-      "symbol": "NIKL",
+      "symbol": "PALL",
       "group": "Commodities & Alternatives",
       "region": "Commodities & Alternatives",
       "timeframe": "daily",
@@ -2521,6 +3317,29 @@
         "Daily MA18: Above MA18",
         "Daily signal: Risk On",
         "Daily VSA: Neutral"
+      ],
+      "limitations": [
+        "daily price RRG unavailable"
+      ],
+      "standout": false,
+      "adverse_alignment": false
+    },
+    {
+      "symbol": "PDBC",
+      "group": "Commodities & Alternatives",
+      "region": "Commodities & Alternatives",
+      "timeframe": "daily",
+      "evidence_score": 2,
+      "available_dimensions": 3,
+      "dimensions": {
+        "trend": 1,
+        "technical_signal": 1,
+        "volume_spread": 0
+      },
+      "evidence": [
+        "Daily MA18: Above MA18",
+        "Daily signal: Good Buy",
+        "Daily VSA: Selling Pressure"
       ],
       "limitations": [
         "daily price RRG unavailable"
@@ -2552,9 +3371,55 @@
       "adverse_alignment": false
     },
     {
-      "symbol": "^NSEI",
-      "group": "India Markets",
-      "region": "India",
+      "symbol": "SETM",
+      "group": "Commodities & Alternatives",
+      "region": "Commodities & Alternatives",
+      "timeframe": "daily",
+      "evidence_score": 2,
+      "available_dimensions": 3,
+      "dimensions": {
+        "trend": 1,
+        "technical_signal": 1,
+        "volume_spread": 0
+      },
+      "evidence": [
+        "Daily MA18: Above MA18",
+        "Daily signal: Risk On",
+        "Daily VSA: Neutral"
+      ],
+      "limitations": [
+        "daily price RRG unavailable"
+      ],
+      "standout": false,
+      "adverse_alignment": false
+    },
+    {
+      "symbol": "XIC.TO",
+      "group": "Canada Markets",
+      "region": "Canada",
+      "timeframe": "daily",
+      "evidence_score": 2,
+      "available_dimensions": 3,
+      "dimensions": {
+        "trend": 1,
+        "technical_signal": 1,
+        "volume_spread": 0
+      },
+      "evidence": [
+        "Daily MA18: Above MA18",
+        "Daily signal: Risk On",
+        "Daily VSA: Neutral"
+      ],
+      "limitations": [
+        "daily price RRG unavailable"
+      ],
+      "standout": false,
+      "adverse_alignment": false
+    },
+    {
+      "symbol": "^GSPC",
+      "group": "US Markets",
+      "region": "United States",
       "timeframe": "daily",
       "evidence_score": 2,
       "available_dimensions": 3,
@@ -2624,6 +3489,29 @@
     },
     {
       "symbol": "HERO.TO",
+      "group": "US Markets",
+      "region": "United States",
+      "timeframe": "weekly",
+      "evidence_score": 4,
+      "available_dimensions": 4,
+      "dimensions": {
+        "trend": 1,
+        "technical_signal": 1,
+        "relative_rotation": 1,
+        "volume_spread": 1
+      },
+      "evidence": [
+        "Weekly MA18: Above MA18",
+        "Weekly signal: Better Buy",
+        "Weekly price RRG: leading",
+        "Weekly VSA: Strength Coming In"
+      ],
+      "limitations": [],
+      "standout": true,
+      "adverse_alignment": false
+    },
+    {
+      "symbol": "XMC.TO",
       "group": "US Markets",
       "region": "United States",
       "timeframe": "weekly",
@@ -2821,7 +3709,7 @@
       },
       "evidence": [
         "Weekly MA18: Above MA18",
-        "Weekly signal: Better Buy",
+        "Weekly signal: Good Buy",
         "Weekly price RRG: leading",
         "Weekly VSA: Neutral"
       ],
@@ -2867,7 +3755,7 @@
       },
       "evidence": [
         "Weekly MA18: Above MA18",
-        "Weekly signal: Better Buy",
+        "Weekly signal: Good Buy",
         "Weekly price RRG: leading",
         "Weekly VSA: Neutral"
       ],
@@ -2890,7 +3778,7 @@
       },
       "evidence": [
         "Weekly MA18: Above MA18",
-        "Weekly signal: Better Buy",
+        "Weekly signal: Good Buy",
         "Weekly price RRG: leading",
         "Weekly VSA: Neutral"
       ],
@@ -2913,7 +3801,7 @@
       },
       "evidence": [
         "Weekly MA18: Above MA18",
-        "Weekly signal: Better Buy",
+        "Weekly signal: Good Buy",
         "Weekly price RRG: leading",
         "Weekly VSA: Neutral"
       ],
@@ -2982,7 +3870,7 @@
       },
       "evidence": [
         "Weekly MA18: Above MA18",
-        "Weekly signal: Better Buy",
+        "Weekly signal: Good Buy",
         "Weekly price RRG: leading",
         "Weekly VSA: Neutral"
       ],
@@ -3028,7 +3916,7 @@
       },
       "evidence": [
         "Weekly MA18: Above MA18",
-        "Weekly signal: Better Buy",
+        "Weekly signal: Good Buy",
         "Weekly price RRG: leading",
         "Weekly VSA: Neutral"
       ],
@@ -3129,6 +4017,52 @@
       "adverse_alignment": false
     },
     {
+      "symbol": "XEXP.TO",
+      "group": "US Markets",
+      "region": "United States",
+      "timeframe": "weekly",
+      "evidence_score": 3,
+      "available_dimensions": 4,
+      "dimensions": {
+        "trend": 1,
+        "technical_signal": 1,
+        "relative_rotation": 1,
+        "volume_spread": 0
+      },
+      "evidence": [
+        "Weekly MA18: Above MA18",
+        "Weekly signal: Good Buy",
+        "Weekly price RRG: leading",
+        "Weekly VSA: Neutral"
+      ],
+      "limitations": [],
+      "standout": false,
+      "adverse_alignment": false
+    },
+    {
+      "symbol": "XIT.TO",
+      "group": "Canada Markets",
+      "region": "Canada",
+      "timeframe": "weekly",
+      "evidence_score": 3,
+      "available_dimensions": 4,
+      "dimensions": {
+        "trend": 1,
+        "technical_signal": 1,
+        "relative_rotation": 1,
+        "volume_spread": 0
+      },
+      "evidence": [
+        "Weekly MA18: Above MA18",
+        "Weekly signal: Risk On",
+        "Weekly price RRG: leading",
+        "Weekly VSA: Neutral"
+      ],
+      "limitations": [],
+      "standout": false,
+      "adverse_alignment": false
+    },
+    {
       "symbol": "XLB",
       "group": "US Markets",
       "region": "United States",
@@ -3212,7 +4146,7 @@
       },
       "evidence": [
         "Weekly MA18: Above MA18",
-        "Weekly signal: Better Buy",
+        "Weekly signal: Good Buy",
         "Weekly price RRG: leading",
         "Weekly VSA: Neutral"
       ],
@@ -3235,7 +4169,7 @@
       },
       "evidence": [
         "Weekly MA18: Above MA18",
-        "Weekly signal: Better Buy",
+        "Weekly signal: Good Buy",
         "Weekly price RRG: leading",
         "Weekly VSA: Neutral"
       ],
@@ -3258,7 +4192,7 @@
       },
       "evidence": [
         "Weekly MA18: Above MA18",
-        "Weekly signal: Better Buy",
+        "Weekly signal: Good Buy",
         "Weekly price RRG: improving",
         "Weekly VSA: Neutral"
       ],
@@ -3281,7 +4215,7 @@
       },
       "evidence": [
         "Weekly MA18: Above MA18",
-        "Weekly signal: Better Buy",
+        "Weekly signal: Good Buy",
         "Weekly price RRG: leading",
         "Weekly VSA: Neutral"
       ],
@@ -3304,7 +4238,7 @@
       },
       "evidence": [
         "Weekly MA18: Above MA18",
-        "Weekly signal: Better Buy",
+        "Weekly signal: Good Buy",
         "Weekly price RRG: leading",
         "Weekly VSA: Neutral"
       ],
@@ -3350,7 +4284,7 @@
       },
       "evidence": [
         "Weekly MA18: Above MA18",
-        "Weekly signal: Better Buy",
+        "Weekly signal: Good Buy",
         "Weekly price RRG: leading",
         "Weekly VSA: Neutral"
       ],
@@ -3428,29 +4362,6 @@
       "adverse_alignment": false
     },
     {
-      "symbol": "^INDIAVIX",
-      "group": "India Markets",
-      "region": "India",
-      "timeframe": "weekly",
-      "evidence_score": 3,
-      "available_dimensions": 4,
-      "dimensions": {
-        "trend": 1,
-        "technical_signal": 1,
-        "relative_rotation": 1,
-        "volume_spread": 0
-      },
-      "evidence": [
-        "Weekly MA18: Above MA18",
-        "Weekly signal: Risk On",
-        "Weekly price RRG: leading",
-        "Weekly VSA: Unavailable"
-      ],
-      "limitations": [],
-      "standout": false,
-      "adverse_alignment": false
-    },
-    {
       "symbol": "^NSEBANK",
       "group": "India Markets",
       "region": "India",
@@ -3465,7 +4376,7 @@
       },
       "evidence": [
         "Weekly MA18: Above MA18",
-        "Weekly signal: Good Buy",
+        "Weekly signal: Better Buy",
         "Weekly price RRG: leading",
         "Weekly VSA: Neutral"
       ],
@@ -3511,7 +4422,7 @@
       },
       "evidence": [
         "Weekly MA18: Below MA18",
-        "Weekly signal: Better Buy",
+        "Weekly signal: Good Buy",
         "Weekly price RRG: improving",
         "Weekly VSA: Strength Coming In"
       ],
@@ -3626,7 +4537,7 @@
       },
       "evidence": [
         "Weekly MA18: Below MA18",
-        "Weekly signal: Good Buy",
+        "Weekly signal: Risk On",
         "Weekly price RRG: leading",
         "Weekly VSA: Strength Coming In"
       ],
@@ -3649,31 +4560,8 @@
       },
       "evidence": [
         "Weekly MA18: Below MA18",
-        "Weekly signal: Better Buy",
+        "Weekly signal: Good Buy",
         "Weekly price RRG: improving",
-        "Weekly VSA: Strength Coming In"
-      ],
-      "limitations": [],
-      "standout": false,
-      "adverse_alignment": false
-    },
-    {
-      "symbol": "XMC.TO",
-      "group": "US Markets",
-      "region": "United States",
-      "timeframe": "weekly",
-      "evidence_score": 2,
-      "available_dimensions": 4,
-      "dimensions": {
-        "trend": -1,
-        "technical_signal": 1,
-        "relative_rotation": 1,
-        "volume_spread": 1
-      },
-      "evidence": [
-        "Weekly MA18: Below MA18",
-        "Weekly signal: Better Buy",
-        "Weekly price RRG: leading",
         "Weekly VSA: Strength Coming In"
       ],
       "limitations": [],
@@ -3796,6 +4684,29 @@
       "adverse_alignment": false
     },
     {
+      "symbol": "^CNXENERGY",
+      "group": "India Markets",
+      "region": "India",
+      "timeframe": "weekly",
+      "evidence_score": 2,
+      "available_dimensions": 4,
+      "dimensions": {
+        "trend": 1,
+        "technical_signal": 1,
+        "relative_rotation": -1,
+        "volume_spread": 1
+      },
+      "evidence": [
+        "Weekly MA18: Above MA18",
+        "Weekly signal: Better Buy",
+        "Weekly price RRG: lagging",
+        "Weekly VSA: Stopping Volume"
+      ],
+      "limitations": [],
+      "standout": false,
+      "adverse_alignment": false
+    },
+    {
       "symbol": "^CNXFMCG",
       "group": "India Markets",
       "region": "India",
@@ -3865,6 +4776,29 @@
       "adverse_alignment": false
     },
     {
+      "symbol": "^INDIAVIX",
+      "group": "India Markets",
+      "region": "India",
+      "timeframe": "weekly",
+      "evidence_score": 2,
+      "available_dimensions": 4,
+      "dimensions": {
+        "trend": 1,
+        "technical_signal": 0,
+        "relative_rotation": 1,
+        "volume_spread": 0
+      },
+      "evidence": [
+        "Weekly MA18: Above MA18",
+        "Weekly signal: Watch",
+        "Weekly price RRG: leading",
+        "Weekly VSA: Unavailable"
+      ],
+      "limitations": [],
+      "standout": false,
+      "adverse_alignment": false
+    },
+    {
       "symbol": "NG=F",
       "group": "Commodities & Alternatives",
       "region": "Commodities & Alternatives",
@@ -3924,15 +4858,17 @@
       "group": "Bonds Universe",
       "region": "Bonds",
       "instrument_count": 13,
-      "daily_above_ma18_count": 1,
+      "daily_above_ma18_count": 2,
       "weekly_above_ma18_count": 1,
-      "daily_eligible_count": 2,
+      "daily_eligible_count": 4,
       "weekly_eligible_count": 1,
-      "daily_score_mean": 1.15,
+      "daily_score_mean": 1.08,
       "weekly_score_mean": -0.62,
       "daily_rrg_distribution": {
-        "improving": 3,
-        "leading": 9
+        "leading": 9,
+        "lagging": 1,
+        "improving": 1,
+        "weakening": 1
       },
       "weekly_rrg_distribution": {
         "weakening": 10,
@@ -3940,8 +4876,8 @@
         "lagging": 1
       },
       "daily_vsa_distribution": {
-        "neutral": 12,
-        "no supply": 1
+        "neutral": 11,
+        "no supply": 2
       },
       "weekly_vsa_distribution": {
         "neutral": 11,
@@ -3955,15 +4891,15 @@
       "group": "Canada Markets",
       "region": "Canada",
       "instrument_count": 28,
-      "daily_above_ma18_count": 13,
-      "weekly_above_ma18_count": 5,
-      "daily_eligible_count": 10,
-      "weekly_eligible_count": 7,
-      "daily_score_mean": 0.93,
-      "weekly_score_mean": 0.29,
+      "daily_above_ma18_count": 20,
+      "weekly_above_ma18_count": 6,
+      "daily_eligible_count": 14,
+      "weekly_eligible_count": 8,
+      "daily_score_mean": 1.36,
+      "weekly_score_mean": 0.36,
       "daily_rrg_distribution": {
-        "weakening": 3,
-        "lagging": 10,
+        "weakening": 4,
+        "lagging": 9,
         "improving": 8,
         "leading": 6
       },
@@ -3974,10 +4910,11 @@
         "weakening": 5
       },
       "daily_vsa_distribution": {
-        "no demand": 10,
-        "neutral": 9,
-        "no supply": 7,
-        "buying pressure": 2
+        "neutral": 19,
+        "no demand": 5,
+        "unavailable": 2,
+        "buying pressure": 1,
+        "no supply": 1
       },
       "weekly_vsa_distribution": {
         "strength coming in": 4,
@@ -3985,22 +4922,21 @@
         "upthrust": 2,
         "no supply": 1
       },
-      "daily_adverse_count": 4,
+      "daily_adverse_count": 1,
       "weekly_adverse_count": 0
     },
     {
       "group": "Commodities & Alternatives",
       "region": "Commodities & Alternatives",
       "instrument_count": 26,
-      "daily_above_ma18_count": 7,
+      "daily_above_ma18_count": 13,
       "weekly_above_ma18_count": 1,
-      "daily_eligible_count": 7,
+      "daily_eligible_count": 12,
       "weekly_eligible_count": 2,
-      "daily_score_mean": 0.38,
-      "weekly_score_mean": 0.23,
+      "daily_score_mean": 0.85,
+      "weekly_score_mean": 0.19,
       "daily_rrg_distribution": {
-        "improving": 1,
-        "lagging": 3,
+        "lagging": 4,
         "leading": 1
       },
       "weekly_rrg_distribution": {
@@ -4010,35 +4946,38 @@
         "leading": 1
       },
       "daily_vsa_distribution": {
-        "neutral": 20,
-        "no supply": 1,
-        "no demand": 2,
+        "neutral": 13,
+        "no demand": 5,
+        "buying pressure": 1,
+        "no supply": 3,
         "unavailable": 1,
-        "upthrust": 2
+        "selling pressure": 1,
+        "strength coming in": 1,
+        "upthrust": 1
       },
       "weekly_vsa_distribution": {
         "neutral": 21,
         "buying pressure": 3,
         "strength coming in": 2
       },
-      "daily_adverse_count": 0,
-      "weekly_adverse_count": 0
+      "daily_adverse_count": 1,
+      "weekly_adverse_count": 1
     },
     {
       "group": "Global / International",
       "region": "Global / International",
       "instrument_count": 49,
-      "daily_above_ma18_count": 31,
+      "daily_above_ma18_count": 39,
       "weekly_above_ma18_count": 11,
-      "daily_eligible_count": 22,
+      "daily_eligible_count": 23,
       "weekly_eligible_count": 11,
-      "daily_score_mean": 1.16,
+      "daily_score_mean": 1.33,
       "weekly_score_mean": 0.35,
       "daily_rrg_distribution": {
-        "leading": 10,
-        "lagging": 14,
         "weakening": 8,
-        "improving": 16
+        "leading": 12,
+        "improving": 14,
+        "lagging": 14
       },
       "weekly_rrg_distribution": {
         "leading": 16,
@@ -4047,11 +4986,11 @@
         "improving": 1
       },
       "daily_vsa_distribution": {
-        "no demand": 20,
-        "neutral": 15,
-        "unavailable": 3,
-        "no supply": 10,
-        "strength coming in": 1
+        "no demand": 18,
+        "neutral": 21,
+        "unavailable": 5,
+        "upthrust": 2,
+        "no supply": 3
       },
       "weekly_vsa_distribution": {
         "neutral": 41,
@@ -4067,16 +5006,16 @@
       "region": "India",
       "instrument_count": 42,
       "daily_above_ma18_count": 32,
-      "weekly_above_ma18_count": 35,
-      "daily_eligible_count": 14,
-      "weekly_eligible_count": 12,
-      "daily_score_mean": 1.07,
-      "weekly_score_mean": 1.07,
+      "weekly_above_ma18_count": 37,
+      "daily_eligible_count": 22,
+      "weekly_eligible_count": 13,
+      "daily_score_mean": 1.67,
+      "weekly_score_mean": 1.14,
       "daily_rrg_distribution": {
-        "lagging": 29,
-        "weakening": 4,
-        "improving": 3,
-        "leading": 5
+        "lagging": 25,
+        "improving": 6,
+        "leading": 7,
+        "weakening": 3
       },
       "weekly_rrg_distribution": {
         "lagging": 26,
@@ -4085,12 +5024,9 @@
         "leading": 5
       },
       "daily_vsa_distribution": {
-        "neutral": 28,
-        "selling pressure": 1,
-        "no demand": 1,
-        "no supply": 5,
-        "strength coming in": 2,
-        "unavailable": 5
+        "no supply": 21,
+        "neutral": 15,
+        "unavailable": 6
       },
       "weekly_vsa_distribution": {
         "neutral": 23,
@@ -4108,17 +5044,17 @@
       "group": "US Markets",
       "region": "United States",
       "instrument_count": 48,
-      "daily_above_ma18_count": 32,
-      "weekly_above_ma18_count": 21,
-      "daily_eligible_count": 26,
-      "weekly_eligible_count": 25,
-      "daily_score_mean": 1.73,
-      "weekly_score_mean": 1.4,
+      "daily_above_ma18_count": 42,
+      "weekly_above_ma18_count": 23,
+      "daily_eligible_count": 40,
+      "weekly_eligible_count": 26,
+      "daily_score_mean": 2.38,
+      "weekly_score_mean": 1.48,
       "daily_rrg_distribution": {
-        "lagging": 8,
-        "leading": 26,
-        "weakening": 5,
-        "improving": 8
+        "improving": 16,
+        "leading": 24,
+        "weakening": 6,
+        "lagging": 1
       },
       "weekly_rrg_distribution": {
         "lagging": 13,
@@ -4127,11 +5063,12 @@
         "weakening": 4
       },
       "daily_vsa_distribution": {
-        "neutral": 37,
-        "no supply": 3,
-        "unavailable": 3,
+        "neutral": 33,
+        "no demand": 6,
+        "no supply": 4,
         "upthrust": 1,
-        "no demand": 4
+        "unavailable": 3,
+        "selling pressure": 1
       },
       "weekly_vsa_distribution": {
         "neutral": 36,

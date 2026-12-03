@@ -1,26 +1,26 @@
 {
-  "generated_at": "2026-12-03T04:38:46+00:00",
+  "generated_at": "2026-12-03T13:38:29+00:00",
   "price_source": "close",
   "items": {
     "^NSEI": {
       "symbol": "^NSEI",
       "market_group": "India Markets",
-      "last_close": 25612.8496,
+      "last_close": 25648.5,
       "returns": {
-        "daily": -0.0815,
-        "mtd": -1.0829,
-        "ytd": -2.0412,
-        "r1m": 9.2661,
-        "r3m": 6.3639,
-        "r6m": 9.0672,
-        "r1y": -1.3354,
-        "weekly": -1.0495,
-        "monthly": 9.2661,
-        "annual": -1.3354
+        "daily": -0.0838,
+        "mtd": -0.9452,
+        "ytd": -1.9048,
+        "r1m": 9.4182,
+        "r3m": 6.5119,
+        "r6m": 9.219,
+        "r1y": -1.198,
+        "weekly": -0.9117,
+        "monthly": 9.4182,
+        "annual": -1.198
       },
       "seasonality": {
         "current_month": "Dec",
-        "current_month_avg_return": 1.1929,
+        "current_month_avg_return": 1.1998,
         "current_month_positive_rate": 55.0,
         "monthly_avg_returns": {
           "Jan": -1.7012,
@@ -34,7 +34,7 @@
           "Sep": 1.2994,
           "Oct": 0.6646,
           "Nov": 0.8926,
-          "Dec": 1.1929
+          "Dec": 1.1998
         },
         "monthly_positive_rate": {
           "Jan": 31.5789,
@@ -52,7 +52,7 @@
         }
       },
       "annual_return_stats": {
-        "average": 11.6365,
+        "average": 11.6434,
         "median": 11.4007,
         "best": 70.7081,
         "worst": -51.8395,
@@ -60,7 +60,7 @@
         "years_count": 20
       },
       "annual_returns_by_year": {
-        "2026": -2.0412,
+        "2026": -1.9048,
         "2025": 10.0523,
         "2024": 8.7522,
         "2023": 19.42,
@@ -94,7 +94,7 @@
           "Sep": -5.9668,
           "Oct": 2.8149,
           "Nov": 11.56,
-          "Dec": -1.0829
+          "Dec": -0.9452
         },
         "2025": {
           "Jan": -0.9877,
@@ -356,34 +356,34 @@
         }
       },
       "drawdown": {
-        "current_drawdown_pct": -2.7183,
+        "current_drawdown_pct": -2.5829,
         "max_drawdown_pct": -59.8559,
         "peak_date": "2026-01-02",
         "peak_close": 26328.5508,
         "days_since_peak": 335,
-        "recovery_needed_pct": 2.7943,
+        "recovery_needed_pct": 2.6514,
         "drawdown_bucket": "mild"
       }
     },
     "HDFCBSE500.NS": {
       "symbol": "HDFCBSE500.NS",
       "market_group": "India Markets",
-      "last_close": 38.69,
+      "last_close": 38.51,
       "returns": {
-        "daily": 0.1553,
-        "mtd": -0.8711,
-        "ytd": 1.1503,
-        "r1m": 8.7714,
-        "r3m": 3.036,
-        "r6m": 7.2339,
-        "r1y": 1.0183,
-        "weekly": 0.0776,
-        "monthly": 8.7714,
-        "annual": 1.0183
+        "daily": -0.1038,
+        "mtd": -1.3323,
+        "ytd": 0.6797,
+        "r1m": 8.2654,
+        "r3m": 2.5566,
+        "r6m": 6.735,
+        "r1y": 0.5483,
+        "weekly": -0.388,
+        "monthly": 8.2654,
+        "annual": 0.5483
       },
       "seasonality": {
         "current_month": "Dec",
-        "current_month_avg_return": 1.2959,
+        "current_month_avg_return": 1.1806,
         "current_month_positive_rate": 25.0,
         "monthly_avg_returns": {
           "Jan": -2.801,
@@ -397,7 +397,7 @@
           "Sep": -2.6952,
           "Oct": -0.7452,
           "Nov": 2.7073,
-          "Dec": 1.2959
+          "Dec": 1.1806
         },
         "monthly_positive_rate": {
           "Jan": 33.3333,
@@ -415,15 +415,15 @@
         }
       },
       "annual_return_stats": {
-        "average": 13.2245,
+        "average": 13.1069,
         "median": 10.9713,
         "best": 29.8052,
-        "worst": 1.1503,
+        "worst": 0.6797,
         "positive_rate": 100.0,
         "years_count": 4
       },
       "annual_returns_by_year": {
-        "2026": 1.1503,
+        "2026": 0.6797,
         "2025": 4.3431,
         "2024": 17.5995,
         "2023": 29.8052
@@ -441,7 +441,7 @@
           "Sep": -4.9255,
           "Oct": -0.4518,
           "Nov": 9.6992,
-          "Dec": -0.8711
+          "Dec": -1.3323
         },
         "2025": {
           "Jan": -6.3644,
@@ -486,34 +486,34 @@
         }
       },
       "drawdown": {
-        "current_drawdown_pct": -8.6638,
+        "current_drawdown_pct": -9.0888,
         "max_drawdown_pct": -24.6931,
         "peak_date": "2024-07-18",
         "peak_close": 42.36,
         "days_since_peak": 868,
-        "recovery_needed_pct": 9.4857,
+        "recovery_needed_pct": 9.9974,
         "drawdown_bucket": "moderate"
       }
     },
     "JUNIORBEES.NS": {
       "symbol": "JUNIORBEES.NS",
       "market_group": "India Markets",
-      "last_close": 795.74,
+      "last_close": 792.71,
       "returns": {
-        "daily": 0.2419,
-        "mtd": -0.4765,
-        "ytd": 6.4165,
-        "r1m": 6.9299,
-        "r3m": 0.931,
-        "r6m": 5.0121,
-        "r1y": 6.9098,
-        "weekly": 1.004,
-        "monthly": 6.9299,
-        "annual": 6.9098
+        "daily": -0.126,
+        "mtd": -0.8555,
+        "ytd": 6.0113,
+        "r1m": 6.5227,
+        "r3m": 0.5467,
+        "r6m": 4.6123,
+        "r1y": 6.5027,
+        "weekly": 0.6194,
+        "monthly": 6.5227,
+        "annual": 6.5027
       },
       "seasonality": {
         "current_month": "Dec",
-        "current_month_avg_return": 0.4997,
+        "current_month_avg_return": 0.4787,
         "current_month_positive_rate": 55.5556,
         "monthly_avg_returns": {
           "Jan": -2.2412,
@@ -527,7 +527,7 @@
           "Sep": 1.0345,
           "Oct": 0.7037,
           "Nov": 1.4628,
-          "Dec": 0.4997
+          "Dec": 0.4787
         },
         "monthly_positive_rate": {
           "Jan": 27.7778,
@@ -545,7 +545,7 @@
         }
       },
       "annual_return_stats": {
-        "average": 19.638,
+        "average": 19.6154,
         "median": 10.8871,
         "best": 114.2412,
         "worst": -31.5332,
@@ -553,7 +553,7 @@
         "years_count": 18
       },
       "annual_returns_by_year": {
-        "2026": 6.4165,
+        "2026": 6.0113,
         "2025": 2.1013,
         "2024": 27.9619,
         "2023": 27.3107,
@@ -585,7 +585,7 @@
           "Sep": -4.0423,
           "Oct": -2.2234,
           "Nov": 6.6141,
-          "Dec": -0.4765
+          "Dec": -0.8555
         },
         "2025": {
           "Jan": -7.2154,
@@ -827,34 +827,34 @@
         }
       },
       "drawdown": {
-        "current_drawdown_pct": -3.6471,
+        "current_drawdown_pct": -4.014,
         "max_drawdown_pct": -39.0301,
         "peak_date": "2024-09-27",
         "peak_close": 825.86,
         "days_since_peak": 797,
-        "recovery_needed_pct": 3.7852,
+        "recovery_needed_pct": 4.1819,
         "drawdown_bucket": "mild"
       }
     },
     "NIF100BEES.NS": {
       "symbol": "NIF100BEES.NS",
       "market_group": "India Markets",
-      "last_close": 281.42,
+      "last_close": 281.0,
       "returns": {
-        "daily": -0.0355,
-        "mtd": -0.7827,
-        "ytd": 5.9962,
-        "r1m": 9.4423,
-        "r3m": 4.894,
-        "r6m": 8.9171,
-        "r1y": 5.9962,
-        "weekly": -0.4985,
-        "monthly": 9.4423,
-        "annual": 5.9962
+        "daily": -0.1847,
+        "mtd": -0.9308,
+        "ytd": 5.838,
+        "r1m": 9.279,
+        "r3m": 4.7374,
+        "r6m": 8.7545,
+        "r1y": 5.838,
+        "weekly": -0.647,
+        "monthly": 9.279,
+        "annual": 5.838
       },
       "seasonality": {
         "current_month": "Dec",
-        "current_month_avg_return": 0.4774,
+        "current_month_avg_return": 0.4668,
         "current_month_positive_rate": 42.8571,
         "monthly_avg_returns": {
           "Jan": 0.0996,
@@ -868,7 +868,7 @@
           "Sep": -0.0072,
           "Oct": 1.8276,
           "Nov": 3.0777,
-          "Dec": 0.4774
+          "Dec": 0.4668
         },
         "monthly_positive_rate": {
           "Jan": 38.4615,
@@ -886,7 +886,7 @@
         }
       },
       "annual_return_stats": {
-        "average": 13.2373,
+        "average": 13.226,
         "median": 11.0299,
         "best": 34.6076,
         "worst": -6.9526,
@@ -894,7 +894,7 @@
         "years_count": 14
       },
       "annual_returns_by_year": {
-        "2026": 5.9962,
+        "2026": 5.838,
         "2025": 0.0,
         "2024": 34.6076,
         "2023": 15.2305,
@@ -922,7 +922,7 @@
           "Sep": -5.2219,
           "Oct": 0.9514,
           "Nov": 10.4184,
-          "Dec": -0.7827
+          "Dec": -0.9308
         },
         "2025": {
           "Jan": 0.0,
@@ -1106,12 +1106,12 @@
         }
       },
       "drawdown": {
-        "current_drawdown_pct": -0.884,
+        "current_drawdown_pct": -1.0319,
         "max_drawdown_pct": -31.5863,
         "peak_date": "2026-11-30",
         "peak_close": 283.93,
         "days_since_peak": 3,
-        "recovery_needed_pct": 0.8919,
+        "recovery_needed_pct": 1.0427,
         "drawdown_bucket": "mild"
       }
     },
@@ -1459,22 +1459,22 @@
     "SILVERBEES.NS": {
       "symbol": "SILVERBEES.NS",
       "market_group": "India Markets",
-      "last_close": 150.0,
+      "last_close": 149.36,
       "returns": {
-        "daily": 3.6269,
-        "mtd": 2.8877,
-        "ytd": -30.2163,
-        "r1m": -12.4803,
-        "r3m": -30.3783,
-        "r6m": -38.4186,
-        "r1y": -9.2778,
-        "weekly": 6.0221,
-        "monthly": -12.4803,
-        "annual": -9.2778
+        "daily": 3.2633,
+        "mtd": 2.4487,
+        "ytd": -30.5141,
+        "r1m": -12.8537,
+        "r3m": -30.6753,
+        "r6m": -38.6813,
+        "r1y": -9.6649,
+        "weekly": 5.5697,
+        "monthly": -12.8537,
+        "annual": -9.6649
       },
       "seasonality": {
         "current_month": "Dec",
-        "current_month_avg_return": 6.6607,
+        "current_month_avg_return": 6.5729,
         "current_month_positive_rate": 60.0,
         "monthly_avg_returns": {
           "Jan": 9.446,
@@ -1488,7 +1488,7 @@
           "Sep": 4.6318,
           "Oct": -0.4537,
           "Nov": -0.2491,
-          "Dec": 6.6607
+          "Dec": 6.5729
         },
         "monthly_positive_rate": {
           "Jan": 50.0,
@@ -1506,15 +1506,15 @@
         }
       },
       "annual_return_stats": {
-        "average": 31.8358,
+        "average": 31.7763,
         "median": 10.2862,
         "best": 156.9231,
-        "worst": -30.2163,
+        "worst": -30.5141,
         "positive_rate": 80.0,
         "years_count": 5
       },
       "annual_returns_by_year": {
-        "2026": -30.2163,
+        "2026": -30.5141,
         "2025": 156.9231,
         "2024": 15.5215,
         "2023": 6.6647,
@@ -1533,7 +1533,7 @@
           "Sep": -3.7204,
           "Oct": -16.947,
           "Nov": -15.4793,
-          "Dec": 2.8877
+          "Dec": 2.4487
         },
         "2025": {
           "Jan": 8.1336,
@@ -1592,34 +1592,34 @@
         }
       },
       "drawdown": {
-        "current_drawdown_pct": -57.3755,
+        "current_drawdown_pct": -57.5573,
         "max_drawdown_pct": -60.6718,
         "peak_date": "2026-01-29",
         "peak_close": 351.91,
         "days_since_peak": 308,
-        "recovery_needed_pct": 134.6067,
+        "recovery_needed_pct": 135.6119,
         "drawdown_bucket": "severe"
       }
     },
     "CONSUMBEES.NS": {
       "symbol": "CONSUMBEES.NS",
       "market_group": "India Markets",
-      "last_close": 135.54,
+      "last_close": 136.09,
       "returns": {
-        "daily": -0.1032,
-        "mtd": -1.54,
-        "ytd": -0.2576,
-        "r1m": 8.7277,
-        "r3m": 2.8376,
-        "r6m": 9.0514,
-        "r1y": -1.6472,
-        "weekly": -1.8395,
-        "monthly": 8.7277,
-        "annual": -1.6472
+        "daily": 0.3022,
+        "mtd": -1.1405,
+        "ytd": 0.1472,
+        "r1m": 9.1689,
+        "r3m": 3.2549,
+        "r6m": 9.4939,
+        "r1y": -1.2481,
+        "weekly": -1.4412,
+        "monthly": 9.1689,
+        "annual": -1.2481
       },
       "seasonality": {
         "current_month": "Dec",
-        "current_month_avg_return": 0.7819,
+        "current_month_avg_return": 0.8126,
         "current_month_positive_rate": 38.4615,
         "monthly_avg_returns": {
           "Jan": -0.8267,
@@ -1633,7 +1633,7 @@
           "Sep": -0.3311,
           "Oct": 0.0843,
           "Nov": 3.1983,
-          "Dec": 0.7819
+          "Dec": 0.8126
         },
         "monthly_positive_rate": {
           "Jan": 33.3333,
@@ -1651,15 +1651,15 @@
         }
       },
       "annual_return_stats": {
-        "average": 11.9935,
+        "average": 12.0246,
         "median": 7.8385,
         "best": 45.8515,
         "worst": -2.0833,
-        "positive_rate": 84.6154,
+        "positive_rate": 92.3077,
         "years_count": 13
       },
       "annual_returns_by_year": {
-        "2026": -0.2576,
+        "2026": 0.1472,
         "2025": 7.8385,
         "2024": 19.6796,
         "2023": 27.3765,
@@ -1686,7 +1686,7 @@
           "Sep": -5.911,
           "Oct": 2.7307,
           "Nov": 10.3481,
-          "Dec": -1.54
+          "Dec": -1.1405
         },
         "2025": {
           "Jan": -2.7633,
@@ -1855,34 +1855,34 @@
         }
       },
       "drawdown": {
-        "current_drawdown_pct": -5.8554,
+        "current_drawdown_pct": -5.4734,
         "max_drawdown_pct": -27.2977,
         "peak_date": "2024-09-26",
         "peak_close": 143.97,
         "days_since_peak": 798,
-        "recovery_needed_pct": 6.2196,
+        "recovery_needed_pct": 5.7903,
         "drawdown_bucket": "moderate"
       }
     },
     "PHARMABEES.NS": {
       "symbol": "PHARMABEES.NS",
       "market_group": "India Markets",
-      "last_close": 30.5,
+      "last_close": 30.68,
       "returns": {
-        "daily": 0.296,
-        "mtd": 0.1313,
-        "ytd": 31.4655,
-        "r1m": 9.4367,
-        "r3m": 10.5072,
-        "r6m": 23.6319,
-        "r1y": 32.4359,
-        "weekly": 2.1091,
-        "monthly": 9.4367,
-        "annual": 32.4359
+        "daily": 0.9875,
+        "mtd": 0.7223,
+        "ytd": 32.2414,
+        "r1m": 10.0825,
+        "r3m": 11.1594,
+        "r6m": 24.3616,
+        "r1y": 33.2175,
+        "weekly": 2.7117,
+        "monthly": 10.0825,
+        "annual": 33.2175
       },
       "seasonality": {
         "current_month": "Dec",
-        "current_month_avg_return": 1.3214,
+        "current_month_avg_return": 1.4199,
         "current_month_positive_rate": 66.6667,
         "monthly_avg_returns": {
           "Jan": -2.8428,
@@ -1896,7 +1896,7 @@
           "Sep": 0.9818,
           "Oct": -0.8591,
           "Nov": 2.2076,
-          "Dec": 1.3214
+          "Dec": 1.4199
         },
         "monthly_positive_rate": {
           "Jan": 20.0,
@@ -1914,15 +1914,15 @@
         }
       },
       "annual_return_stats": {
-        "average": 15.1929,
-        "median": 14.8356,
+        "average": 15.3222,
+        "median": 15.2235,
         "best": 39.0899,
         "worst": -10.1623,
         "positive_rate": 50.0,
         "years_count": 6
       },
       "annual_returns_by_year": {
-        "2026": 31.4655,
+        "2026": 32.2414,
         "2025": -2.2204,
         "2024": 39.0899,
         "2023": 34.7792,
@@ -1942,7 +1942,7 @@
           "Sep": -0.7628,
           "Oct": 2.9509,
           "Nov": 7.9656,
-          "Dec": 0.1313
+          "Dec": 0.7223
         },
         "2025": {
           "Jan": -8.2949,
@@ -2013,7 +2013,7 @@
         "current_drawdown_pct": 0.0,
         "max_drawdown_pct": -21.1022,
         "peak_date": "2026-12-03",
-        "peak_close": 30.5,
+        "peak_close": 30.68,
         "days_since_peak": 0,
         "recovery_needed_pct": 0.0,
         "drawdown_bucket": "mild"
@@ -2022,22 +2022,22 @@
     "TNIDETF.NS": {
       "symbol": "TNIDETF.NS",
       "market_group": "India Markets",
-      "last_close": 91.02,
+      "last_close": 90.23,
       "returns": {
-        "daily": -0.1536,
-        "mtd": -1.8864,
-        "ytd": -7.9397,
-        "r1m": 2.006,
-        "r3m": -0.2958,
-        "r6m": 12.2318,
-        "r1y": -7.7718,
-        "weekly": -1.0652,
-        "monthly": 2.006,
-        "annual": -7.7718
+        "daily": -0.6824,
+        "mtd": -2.7379,
+        "ytd": -8.7387,
+        "r1m": 1.1207,
+        "r3m": -1.1611,
+        "r6m": 11.2577,
+        "r1y": -8.5723,
+        "weekly": -1.9239,
+        "monthly": 1.1207,
+        "annual": -8.5723
       },
       "seasonality": {
         "current_month": "Dec",
-        "current_month_avg_return": -0.3172,
+        "current_month_avg_return": -0.4875,
         "current_month_positive_rate": 40.0,
         "monthly_avg_returns": {
           "Jan": -0.8199,
@@ -2051,7 +2051,7 @@
           "Sep": -1.8379,
           "Oct": 1.5196,
           "Nov": 4.3667,
-          "Dec": -0.3172
+          "Dec": -0.4875
         },
         "monthly_positive_rate": {
           "Jan": 50.0,
@@ -2069,7 +2069,7 @@
         }
       },
       "annual_return_stats": {
-        "average": 10.1683,
+        "average": 10.0085,
         "median": -1.7737,
         "best": 42.5613,
         "worst": -14.9538,
@@ -2077,7 +2077,7 @@
         "years_count": 5
       },
       "annual_returns_by_year": {
-        "2026": -7.9397,
+        "2026": -8.7387,
         "2025": -1.7737,
         "2024": 32.9474,
         "2023": 42.5613,
@@ -2096,7 +2096,7 @@
           "Sep": -9.3511,
           "Oct": 9.1902,
           "Nov": 3.3509,
-          "Dec": -1.8864
+          "Dec": -2.7379
         },
         "2025": {
           "Jan": -6.4335,
@@ -2154,34 +2154,34 @@
         }
       },
       "drawdown": {
-        "current_drawdown_pct": -12.3797,
+        "current_drawdown_pct": -13.1402,
         "max_drawdown_pct": -27.8494,
         "peak_date": "2024-12-16",
         "peak_close": 103.88,
         "days_since_peak": 717,
-        "recovery_needed_pct": 14.1288,
+        "recovery_needed_pct": 15.128,
         "drawdown_bucket": "moderate"
       }
     },
     "ALPHA.NS": {
       "symbol": "ALPHA.NS",
       "market_group": "India Markets",
-      "last_close": 52.66,
+      "last_close": 52.53,
       "returns": {
-        "daily": 0.2475,
-        "mtd": -0.019,
-        "ytd": 9.2531,
-        "r1m": 5.5311,
-        "r3m": -2.373,
-        "r6m": 4.9841,
-        "r1y": 5.2358,
-        "weekly": 4.1535,
-        "monthly": 5.5311,
-        "annual": 5.2358
+        "daily": 0.2672,
+        "mtd": -0.2658,
+        "ytd": 8.9834,
+        "r1m": 5.2705,
+        "r3m": -2.614,
+        "r6m": 4.7249,
+        "r1y": 4.976,
+        "weekly": 3.8964,
+        "monthly": 5.2705,
+        "annual": 4.976
       },
       "seasonality": {
         "current_month": "Dec",
-        "current_month_avg_return": -1.3885,
+        "current_month_avg_return": -1.4708,
         "current_month_positive_rate": 0.0,
         "monthly_avg_returns": {
           "Jan": -7.5324,
@@ -2195,7 +2195,7 @@
           "Sep": -2.1018,
           "Oct": -2.4372,
           "Nov": 1.5602,
-          "Dec": -1.3885
+          "Dec": -1.4708
         },
         "monthly_positive_rate": {
           "Jan": 0.0,
@@ -2213,15 +2213,15 @@
         }
       },
       "annual_return_stats": {
-        "average": 6.5756,
-        "median": 9.2531,
+        "average": 6.4857,
+        "median": 8.9834,
         "best": 22.027,
         "worst": -11.5533,
         "positive_rate": 66.6667,
         "years_count": 3
       },
       "annual_returns_by_year": {
-        "2026": 9.2531,
+        "2026": 8.9834,
         "2025": -11.5533,
         "2024": 22.027
       },
@@ -2238,7 +2238,7 @@
           "Sep": -4.6482,
           "Oct": -3.3541,
           "Nov": 3.8677,
-          "Dec": -0.019
+          "Dec": -0.2658
         },
         "2025": {
           "Jan": -11.8283,
@@ -2268,34 +2268,34 @@
         }
       },
       "drawdown": {
-        "current_drawdown_pct": -11.6146,
+        "current_drawdown_pct": -11.8328,
         "max_drawdown_pct": -31.6885,
         "peak_date": "2024-09-24",
         "peak_close": 59.58,
         "days_since_peak": 800,
-        "recovery_needed_pct": 13.1409,
+        "recovery_needed_pct": 13.4209,
         "drawdown_bucket": "moderate"
       }
     },
     "DIVOPPBEES.NS": {
       "symbol": "DIVOPPBEES.NS",
       "market_group": "India Markets",
-      "last_close": 78.1,
+      "last_close": 77.89,
       "returns": {
-        "daily": -0.3445,
-        "mtd": -1.8721,
-        "ytd": -6.2875,
-        "r1m": 4.5655,
-        "r3m": 1.2182,
-        "r6m": 0.0256,
-        "r1y": -3.5802,
-        "weekly": -1.662,
-        "monthly": 4.5655,
-        "annual": -3.5802
+        "daily": -0.6125,
+        "mtd": -2.1359,
+        "ytd": -6.5395,
+        "r1m": 4.2844,
+        "r3m": 0.9461,
+        "r6m": -0.2433,
+        "r1y": -3.8395,
+        "weekly": -1.9265,
+        "monthly": 4.2844,
+        "annual": -3.8395
       },
       "seasonality": {
         "current_month": "Dec",
-        "current_month_avg_return": 2.0837,
+        "current_month_avg_return": 2.0544,
         "current_month_positive_rate": 66.6667,
         "monthly_avg_returns": {
           "Jan": 0.6836,
@@ -2309,7 +2309,7 @@
           "Sep": -0.0941,
           "Oct": 0.1668,
           "Nov": 2.888,
-          "Dec": 2.0837
+          "Dec": 2.0544
         },
         "monthly_positive_rate": {
           "Jan": 50.0,
@@ -2327,15 +2327,15 @@
         }
       },
       "annual_return_stats": {
-        "average": 12.6493,
+        "average": 12.6213,
         "median": 4.246,
         "best": 42.5674,
-        "worst": -6.2875,
+        "worst": -6.5395,
         "positive_rate": 77.7778,
         "years_count": 9
       },
       "annual_returns_by_year": {
-        "2026": -6.2875,
+        "2026": -6.5395,
         "2025": 3.4423,
         "2024": 17.6874,
         "2023": 42.5674,
@@ -2358,7 +2358,7 @@
           "Sep": -5.7789,
           "Oct": 2.9175,
           "Nov": 6.4132,
-          "Dec": -1.8721
+          "Dec": -2.1359
         },
         "2025": {
           "Jan": -2.1174,
@@ -2466,34 +2466,34 @@
         }
       },
       "drawdown": {
-        "current_drawdown_pct": -12.2866,
+        "current_drawdown_pct": -12.5225,
         "max_drawdown_pct": -31.967,
         "peak_date": "2024-09-27",
         "peak_close": 89.04,
         "days_since_peak": 797,
-        "recovery_needed_pct": 14.0077,
+        "recovery_needed_pct": 14.3151,
         "drawdown_bucket": "moderate"
       }
     },
     "ESG.NS": {
       "symbol": "ESG.NS",
       "market_group": "India Markets",
-      "last_close": 43.39,
+      "last_close": 43.3,
       "returns": {
-        "daily": 0.3005,
-        "mtd": -1.0039,
-        "ytd": -2.6038,
-        "r1m": 9.1572,
-        "r3m": 5.2134,
-        "r6m": 7.7745,
-        "r1y": -1.4088,
-        "weekly": -0.9135,
-        "monthly": 9.1572,
-        "annual": -1.4088
+        "daily": 0.0925,
+        "mtd": -1.2092,
+        "ytd": -2.8058,
+        "r1m": 8.9308,
+        "r3m": 4.9951,
+        "r6m": 7.5509,
+        "r1y": -1.6133,
+        "weekly": -1.119,
+        "monthly": 8.9308,
+        "annual": -1.6133
       },
       "seasonality": {
         "current_month": "Dec",
-        "current_month_avg_return": 0.717,
+        "current_month_avg_return": 0.6656,
         "current_month_positive_rate": 25.0,
         "monthly_avg_returns": {
           "Jan": -1.5841,
@@ -2507,7 +2507,7 @@
           "Sep": -0.3984,
           "Oct": -1.2186,
           "Nov": 4.7294,
-          "Dec": 0.717
+          "Dec": 0.6656
         },
         "monthly_positive_rate": {
           "Jan": 33.3333,
@@ -2525,15 +2525,15 @@
         }
       },
       "annual_return_stats": {
-        "average": 8.2151,
+        "average": 8.1646,
         "median": 11.0485,
         "best": 13.3671,
-        "worst": -2.6038,
+        "worst": -2.8058,
         "positive_rate": 75.0,
         "years_count": 4
       },
       "annual_returns_by_year": {
-        "2026": -2.6038,
+        "2026": -2.8058,
         "2025": 10.3586,
         "2024": 11.7384,
         "2023": 13.3671
@@ -2551,7 +2551,7 @@
           "Sep": -5.3619,
           "Oct": 1.6376,
           "Nov": 11.0189,
-          "Dec": -1.0039
+          "Dec": -1.2092
         },
         "2025": {
           "Jan": -1.9671,
@@ -2590,34 +2590,34 @@
         }
       },
       "drawdown": {
-        "current_drawdown_pct": -3.4705,
+        "current_drawdown_pct": -3.6707,
         "max_drawdown_pct": -16.434,
         "peak_date": "2026-01-02",
         "peak_close": 44.95,
         "days_since_peak": 335,
-        "recovery_needed_pct": 3.5953,
+        "recovery_needed_pct": 3.8106,
         "drawdown_bucket": "mild"
       }
     },
     "HDFCQUAL.NS": {
       "symbol": "HDFCQUAL.NS",
       "market_group": "India Markets",
-      "last_close": 61.08,
+      "last_close": 60.81,
       "returns": {
-        "daily": 0.5432,
-        "mtd": -0.5212,
-        "ytd": 1.4449,
-        "r1m": 7.4406,
-        "r3m": 3.8422,
-        "r6m": 7.8009,
-        "r1y": 1.6644,
-        "weekly": 0.9754,
-        "monthly": 7.4406,
-        "annual": 1.6644
+        "daily": 0.3134,
+        "mtd": -0.9609,
+        "ytd": 0.9965,
+        "r1m": 6.9657,
+        "r3m": 3.3832,
+        "r6m": 7.3244,
+        "r1y": 1.215,
+        "weekly": 0.529,
+        "monthly": 6.9657,
+        "annual": 1.215
       },
       "seasonality": {
         "current_month": "Dec",
-        "current_month_avg_return": -1.1966,
+        "current_month_avg_return": -1.3432,
         "current_month_positive_rate": 33.3333,
         "monthly_avg_returns": {
           "Jan": -0.4723,
@@ -2631,7 +2631,7 @@
           "Sep": -1.6663,
           "Oct": -0.9341,
           "Nov": 2.0925,
-          "Dec": -1.1966
+          "Dec": -1.3432
         },
         "monthly_positive_rate": {
           "Jan": 0.0,
@@ -2649,15 +2649,15 @@
         }
       },
       "annual_return_stats": {
-        "average": 2.3604,
-        "median": 1.4449,
+        "average": 2.2109,
+        "median": 0.9965,
         "best": 6.5996,
         "worst": -0.9634,
         "positive_rate": 66.6667,
         "years_count": 3
       },
       "annual_returns_by_year": {
-        "2026": 1.4449,
+        "2026": 0.9965,
         "2025": 6.5996,
         "2024": -0.9634
       },
@@ -2674,7 +2674,7 @@
           "Sep": -6.2056,
           "Oct": 2.7707,
           "Nov": 7.5814,
-          "Dec": -0.5212
+          "Dec": -0.9609
         },
         "2025": {
           "Jan": -0.8117,
@@ -2701,34 +2701,34 @@
         }
       },
       "drawdown": {
-        "current_drawdown_pct": -4.6965,
+        "current_drawdown_pct": -5.1178,
         "max_drawdown_pct": -20.6584,
         "peak_date": "2024-10-03",
         "peak_close": 64.09,
         "days_since_peak": 791,
-        "recovery_needed_pct": 4.928,
-        "drawdown_bucket": "mild"
+        "recovery_needed_pct": 5.3938,
+        "drawdown_bucket": "moderate"
       }
     },
     "LOWVOL.NS": {
       "symbol": "LOWVOL.NS",
       "market_group": "India Markets",
-      "last_close": 212.96,
+      "last_close": 212.4,
       "returns": {
-        "daily": 0.4813,
-        "mtd": -1.2932,
-        "ytd": -1.4257,
-        "r1m": 8.2334,
-        "r3m": 3.2784,
-        "r6m": 7.485,
-        "r1y": -1.1878,
-        "weekly": -0.9488,
-        "monthly": 8.2334,
-        "annual": -1.1878
+        "daily": 0.0942,
+        "mtd": -1.5527,
+        "ytd": -1.6849,
+        "r1m": 7.9488,
+        "r3m": 3.0068,
+        "r6m": 7.2023,
+        "r1y": -1.4477,
+        "weekly": -1.2093,
+        "monthly": 7.9488,
+        "annual": -1.4477
       },
       "seasonality": {
         "current_month": "Dec",
-        "current_month_avg_return": 1.4806,
+        "current_month_avg_return": 1.4157,
         "current_month_positive_rate": 50.0,
         "monthly_avg_returns": {
           "Jan": -0.8695,
@@ -2742,7 +2742,7 @@
           "Sep": -0.973,
           "Oct": -0.7231,
           "Nov": 4.1381,
-          "Dec": 1.4806
+          "Dec": 1.4157
         },
         "monthly_positive_rate": {
           "Jan": 66.6667,
@@ -2760,15 +2760,15 @@
         }
       },
       "annual_return_stats": {
-        "average": 9.5141,
+        "average": 9.4493,
         "median": 11.2204,
         "best": 17.0413,
-        "worst": -1.4257,
+        "worst": -1.6849,
         "positive_rate": 75.0,
         "years_count": 4
       },
       "annual_returns_by_year": {
-        "2026": -1.4257,
+        "2026": -1.6849,
         "2025": 10.4482,
         "2024": 11.9926,
         "2023": 17.0413
@@ -2786,7 +2786,7 @@
           "Sep": -6.8218,
           "Oct": 1.9774,
           "Nov": 9.7733,
-          "Dec": -1.2932
+          "Dec": -1.5527
         },
         "2025": {
           "Jan": 0.1382,
@@ -2824,34 +2824,34 @@
         }
       },
       "drawdown": {
-        "current_drawdown_pct": -3.0502,
+        "current_drawdown_pct": -3.3051,
         "max_drawdown_pct": -18.0779,
         "peak_date": "2024-09-27",
         "peak_close": 219.66,
         "days_since_peak": 797,
-        "recovery_needed_pct": 3.1461,
+        "recovery_needed_pct": 3.4181,
         "drawdown_bucket": "mild"
       }
     },
     "MOM100.NS": {
       "symbol": "MOM100.NS",
       "market_group": "India Markets",
-      "last_close": 67.03,
+      "last_close": 66.99,
       "returns": {
-        "daily": -0.1192,
-        "mtd": -1.2668,
-        "ytd": 2.4924,
-        "r1m": 7.128,
-        "r3m": -1.383,
-        "r6m": 2.2422,
-        "r1y": 2.1487,
-        "weekly": 0.1793,
-        "monthly": 7.128,
-        "annual": 2.1487
+        "daily": -0.1044,
+        "mtd": -1.3257,
+        "ytd": 2.4312,
+        "r1m": 7.0641,
+        "r3m": -1.4418,
+        "r6m": 2.1812,
+        "r1y": 2.0878,
+        "weekly": 0.1196,
+        "monthly": 7.0641,
+        "annual": 2.0878
       },
       "seasonality": {
         "current_month": "Dec",
-        "current_month_avg_return": 0.7673,
+        "current_month_avg_return": 0.7637,
         "current_month_positive_rate": 62.5,
         "monthly_avg_returns": {
           "Jan": 0.4268,
@@ -2865,7 +2865,7 @@
           "Sep": 0.7401,
           "Oct": 1.2597,
           "Nov": 1.6184,
-          "Dec": 0.7673
+          "Dec": 0.7637
         },
         "monthly_positive_rate": {
           "Jan": 43.75,
@@ -2883,7 +2883,7 @@
         }
       },
       "annual_return_stats": {
-        "average": 15.0902,
+        "average": 15.0864,
         "median": 6.1768,
         "best": 55.4217,
         "worst": -39.5,
@@ -2891,7 +2891,7 @@
         "years_count": 16
       },
       "annual_returns_by_year": {
-        "2026": 2.4924,
+        "2026": 2.4312,
         "2025": 5.912,
         "2024": 23.7778,
         "2023": 45.7803,
@@ -2921,7 +2921,7 @@
           "Sep": -5.8849,
           "Oct": -2.5593,
           "Nov": 8.4226,
-          "Dec": -1.2668
+          "Dec": -1.3257
         },
         "2025": {
           "Jan": -6.4967,
@@ -3135,34 +3135,34 @@
         }
       },
       "drawdown": {
-        "current_drawdown_pct": -3.415,
+        "current_drawdown_pct": -3.4726,
         "max_drawdown_pct": -48.4153,
         "peak_date": "2026-08-26",
         "peak_close": 69.4,
         "days_since_peak": 99,
-        "recovery_needed_pct": 3.5357,
+        "recovery_needed_pct": 3.5976,
         "drawdown_bucket": "mild"
       }
     },
     "NV20BEES.NS": {
       "symbol": "NV20BEES.NS",
       "market_group": "India Markets",
-      "last_close": 149.67,
+      "last_close": 148.78,
       "returns": {
-        "daily": 0.1807,
-        "mtd": -1.2536,
-        "ytd": -3.2202,
-        "r1m": 10.1325,
-        "r3m": 7.1674,
-        "r6m": 6.6862,
-        "r1y": -2.6347,
-        "weekly": -0.3794,
-        "monthly": 10.1325,
-        "annual": -2.6347
+        "daily": -0.5681,
+        "mtd": -1.8407,
+        "ytd": -3.7957,
+        "r1m": 9.4776,
+        "r3m": 6.5301,
+        "r6m": 6.0518,
+        "r1y": -3.2136,
+        "weekly": -0.9718,
+        "monthly": 9.4776,
+        "annual": -3.2136
       },
       "seasonality": {
         "current_month": "Dec",
-        "current_month_avg_return": 1.9097,
+        "current_month_avg_return": 1.8445,
         "current_month_positive_rate": 55.5556,
         "monthly_avg_returns": {
           "Jan": -0.1716,
@@ -3176,7 +3176,7 @@
           "Sep": -0.2394,
           "Oct": 0.2909,
           "Nov": 2.9959,
-          "Dec": 1.9097
+          "Dec": 1.8445
         },
         "monthly_positive_rate": {
           "Jan": 50.0,
@@ -3194,15 +3194,15 @@
         }
       },
       "annual_return_stats": {
-        "average": 13.4276,
+        "average": 13.3637,
         "median": 9.6841,
         "best": 36.4054,
-        "worst": -3.2202,
+        "worst": -3.7957,
         "positive_rate": 77.7778,
         "years_count": 9
       },
       "annual_returns_by_year": {
-        "2026": -3.2202,
+        "2026": -3.7957,
         "2025": -0.0837,
         "2024": 17.0259,
         "2023": 28.6578,
@@ -3225,7 +3225,7 @@
           "Sep": -5.54,
           "Oct": 2.2212,
           "Nov": 11.5305,
-          "Dec": -1.2536
+          "Dec": -1.8407
         },
         "2025": {
           "Jan": -1.4867,
@@ -3333,34 +3333,34 @@
         }
       },
       "drawdown": {
-        "current_drawdown_pct": -11.8032,
+        "current_drawdown_pct": -12.3276,
         "max_drawdown_pct": -29.1137,
         "peak_date": "2024-10-04",
         "peak_close": 169.7,
         "days_since_peak": 790,
-        "recovery_needed_pct": 13.3828,
+        "recovery_needed_pct": 14.061,
         "drawdown_bucket": "moderate"
       }
     },
     "HNGSNGBEES.NS": {
       "symbol": "HNGSNGBEES.NS",
       "market_group": "India Markets",
-      "last_close": 447.6,
+      "last_close": 445.12,
       "returns": {
-        "daily": 0.0939,
-        "mtd": -0.4249,
-        "ytd": -9.9777,
-        "r1m": 3.4411,
-        "r3m": -4.4875,
-        "r6m": -10.7887,
-        "r1y": -13.976,
-        "weekly": 4.0325,
-        "monthly": 3.4411,
-        "annual": -13.976
+        "daily": -0.2085,
+        "mtd": -0.9766,
+        "ytd": -10.4765,
+        "r1m": 2.868,
+        "r3m": -5.0168,
+        "r6m": -11.283,
+        "r1y": -14.4526,
+        "weekly": 3.4561,
+        "monthly": 2.868,
+        "annual": -14.4526
       },
       "seasonality": {
         "current_month": "Dec",
-        "current_month_avg_return": 1.0765,
+        "current_month_avg_return": 1.044,
         "current_month_positive_rate": 58.8235,
         "monthly_avg_returns": {
           "Jan": 2.7106,
@@ -3374,7 +3374,7 @@
           "Sep": 0.4831,
           "Oct": -1.587,
           "Nov": 2.1879,
-          "Dec": 1.0765
+          "Dec": 1.044
         },
         "monthly_positive_rate": {
           "Jan": 68.75,
@@ -3392,7 +3392,7 @@
         }
       },
       "annual_return_stats": {
-        "average": 8.2851,
+        "average": 8.2558,
         "median": 2.4854,
         "best": 44.3001,
         "worst": -14.1067,
@@ -3400,7 +3400,7 @@
         "years_count": 17
       },
       "annual_returns_by_year": {
-        "2026": -9.9777,
+        "2026": -10.4765,
         "2025": 44.3001,
         "2024": 35.5713,
         "2023": -12.9363,
@@ -3431,7 +3431,7 @@
           "Sep": -2.527,
           "Oct": -5.5592,
           "Nov": 3.6098,
-          "Dec": -0.4249
+          "Dec": -0.9766
         },
         "2025": {
           "Jan": 2.3185,
@@ -3657,34 +3657,34 @@
         }
       },
       "drawdown": {
-        "current_drawdown_pct": -20.9662,
+        "current_drawdown_pct": -21.4041,
         "max_drawdown_pct": -90.6667,
         "peak_date": "2026-01-30",
         "peak_close": 566.34,
         "days_since_peak": 307,
-        "recovery_needed_pct": 26.5282,
+        "recovery_needed_pct": 27.2331,
         "drawdown_bucket": "deep"
       }
     },
     "USDINR=X": {
       "symbol": "USDINR=X",
       "market_group": "India Markets",
-      "last_close": 93.0625,
+      "last_close": 92.874,
       "returns": {
-        "daily": 0.5807,
-        "mtd": 0.8597,
-        "ytd": 3.4466,
-        "r1m": -1.5372,
-        "r3m": -1.8566,
-        "r6m": -2.817,
-        "r1y": 2.5178,
-        "weekly": 0.8943,
-        "monthly": -1.5372,
-        "annual": 2.5178
+        "daily": 0.377,
+        "mtd": 0.6554,
+        "ytd": 3.237,
+        "r1m": -1.7367,
+        "r3m": -2.0554,
+        "r6m": -3.0139,
+        "r1y": 2.3102,
+        "weekly": 0.69,
+        "monthly": -1.7367,
+        "annual": 2.3102
       },
       "seasonality": {
         "current_month": "Dec",
-        "current_month_avg_return": -0.3547,
+        "current_month_avg_return": -0.3632,
         "current_month_positive_rate": 37.5,
         "monthly_avg_returns": {
           "Jan": 0.0503,
@@ -3698,7 +3698,7 @@
           "Sep": 0.0354,
           "Oct": 0.1415,
           "Nov": 0.5285,
-          "Dec": -0.3547
+          "Dec": -0.3632
         },
         "monthly_positive_rate": {
           "Jan": 47.8261,
@@ -3716,7 +3716,7 @@
         }
       },
       "annual_return_stats": {
-        "average": 3.2063,
+        "average": 3.1975,
         "median": 2.6179,
         "best": 22.4742,
         "worst": -11.2405,
@@ -3724,7 +3724,7 @@
         "years_count": 24
       },
       "annual_returns_by_year": {
-        "2026": 3.4466,
+        "2026": 3.237,
         "2025": 4.6438,
         "2024": 3.0487,
         "2023": -0.5411,
@@ -3762,7 +3762,7 @@
           "Sep": 0.9844,
           "Oct": -1.0186,
           "Nov": -2.0199,
-          "Dec": 0.8597
+          "Dec": 0.6554
         },
         "2025": {
           "Jan": 1.004,
@@ -4077,34 +4077,34 @@
         }
       },
       "drawdown": {
-        "current_drawdown_pct": -3.9374,
+        "current_drawdown_pct": -4.1319,
         "max_drawdown_pct": -16.656,
         "peak_date": "2026-07-24",
         "peak_close": 96.8769,
         "days_since_peak": 132,
-        "recovery_needed_pct": 4.0988,
+        "recovery_needed_pct": 4.31,
         "drawdown_bucket": "mild"
       }
     },
     "^INDIAVIX": {
       "symbol": "^INDIAVIX",
       "market_group": "India Markets",
-      "last_close": 15.415,
+      "last_close": 15.3125,
       "returns": {
-        "daily": -3.7465,
-        "mtd": -2.2511,
-        "ytd": 63.1217,
-        "r1m": -0.5484,
-        "r3m": 37.7569,
-        "r6m": 0.3581,
-        "r1y": 13.0961,
-        "weekly": -8.462,
-        "monthly": -0.5484,
-        "annual": 13.0961
+        "daily": -4.8913,
+        "mtd": -2.9011,
+        "ytd": 62.037,
+        "r1m": -1.2097,
+        "r3m": 36.8409,
+        "r6m": -0.3092,
+        "r1y": 12.3441,
+        "weekly": -9.0707,
+        "monthly": -1.2097,
+        "annual": 12.3441
       },
       "seasonality": {
         "current_month": "Dec",
-        "current_month_avg_return": -6.832,
+        "current_month_avg_return": -6.8662,
         "current_month_positive_rate": 26.3158,
         "monthly_avg_returns": {
           "Jan": 18.6858,
@@ -4118,7 +4118,7 @@
           "Sep": 4.2119,
           "Oct": 4.2612,
           "Nov": -0.3429,
-          "Dec": -6.832
+          "Dec": -6.8662
         },
         "monthly_positive_rate": {
           "Jan": 94.4444,
@@ -4136,7 +4136,7 @@
         }
       },
       "annual_return_stats": {
-        "average": 1.6328,
+        "average": 1.5757,
         "median": -2.9525,
         "best": 83.638,
         "worst": -45.6956,
@@ -4144,7 +4144,7 @@
         "years_count": 19
       },
       "annual_returns_by_year": {
-        "2026": 63.1217,
+        "2026": 62.037,
         "2025": -31.0044,
         "2024": -0.8916,
         "2023": -1.2934,
@@ -4177,7 +4177,7 @@
           "Sep": 17.4064,
           "Oct": 5.8091,
           "Nov": 4.2581,
-          "Dec": -2.2511
+          "Dec": -2.9011
         },
         "2025": {
           "Jan": 18.2678,
@@ -4431,34 +4431,34 @@
         }
       },
       "drawdown": {
-        "current_drawdown_pct": -81.8924,
+        "current_drawdown_pct": -82.0128,
         "max_drawdown_pct": -89.2517,
         "peak_date": "2008-11-17",
         "peak_close": 85.13,
         "days_since_peak": 6590,
-        "recovery_needed_pct": 452.2543,
+        "recovery_needed_pct": 455.951,
         "drawdown_bucket": "severe"
       }
     },
     "ECAPINSURE.NS": {
       "symbol": "ECAPINSURE.NS",
       "market_group": "India Markets",
-      "last_close": 24.9,
+      "last_close": 24.79,
       "returns": {
-        "daily": -0.2004,
-        "mtd": -1.4252,
-        "ytd": 3.5774,
-        "r1m": 11.9604,
-        "r3m": 4.798,
-        "r6m": 5.598,
-        "r1y": 3.3624,
-        "weekly": -0.8758,
-        "monthly": 11.9604,
-        "annual": 3.3624
+        "daily": 0.1212,
+        "mtd": -1.8606,
+        "ytd": 3.1198,
+        "r1m": 11.4658,
+        "r3m": 4.335,
+        "r6m": 5.1315,
+        "r1y": 2.9058,
+        "weekly": -1.3137,
+        "monthly": 11.4658,
+        "annual": 2.9058
       },
       "seasonality": {
         "current_month": "Dec",
-        "current_month_avg_return": 0.8568,
+        "current_month_avg_return": 0.7117,
         "current_month_positive_rate": 33.3333,
         "monthly_avg_returns": {
           "Jan": -4.9152,
@@ -4472,7 +4472,7 @@
           "Sep": -3.2016,
           "Oct": 0.4112,
           "Nov": 7.5404,
-          "Dec": 0.8568
+          "Dec": 0.7117
         },
         "monthly_positive_rate": {
           "Jan": 0.0,
@@ -4490,15 +4490,15 @@
         }
       },
       "annual_return_stats": {
-        "average": 7.7657,
+        "average": 7.6132,
         "median": 4.2425,
         "best": 15.4773,
-        "worst": 3.5774,
+        "worst": 3.1198,
         "positive_rate": 100.0,
         "years_count": 3
       },
       "annual_returns_by_year": {
-        "2026": 3.5774,
+        "2026": 3.1198,
         "2025": 15.4773,
         "2024": 4.2425
       },
@@ -4515,7 +4515,7 @@
           "Sep": -5.5276,
           "Oct": -2.5957,
           "Nov": 13.3993,
-          "Dec": -1.4252
+          "Dec": -1.8606
         },
         "2025": {
           "Jan": -8.4577,
@@ -4536,34 +4536,34 @@
         }
       },
       "drawdown": {
-        "current_drawdown_pct": -1.4252,
+        "current_drawdown_pct": -1.8606,
         "max_drawdown_pct": -17.5363,
         "peak_date": "2026-12-01",
         "peak_close": 25.26,
         "days_since_peak": 2,
-        "recovery_needed_pct": 1.4458,
+        "recovery_needed_pct": 1.8959,
         "drawdown_bucket": "mild"
       }
     },
     "GROWWDEFNC.NS": {
       "symbol": "GROWWDEFNC.NS",
       "market_group": "India Markets",
-      "last_close": 97.26,
+      "last_close": 97.23,
       "returns": {
-        "daily": 1.1124,
-        "mtd": 0.6207,
-        "ytd": 25.8703,
-        "r1m": 10.6233,
-        "r3m": 1.4287,
-        "r6m": 6.9261,
-        "r1y": 21.2567,
-        "weekly": 8.7311,
-        "monthly": 10.6233,
-        "annual": 21.2567
+        "daily": 1.2496,
+        "mtd": 0.5897,
+        "ytd": 25.8315,
+        "r1m": 10.5892,
+        "r3m": 1.3974,
+        "r6m": 6.8931,
+        "r1y": 21.2193,
+        "weekly": 8.6976,
+        "monthly": 10.5892,
+        "annual": 21.2193
       },
       "seasonality": {
         "current_month": "Dec",
-        "current_month_avg_return": -2.101,
+        "current_month_avg_return": -2.1114,
         "current_month_positive_rate": 33.3333,
         "monthly_avg_returns": {
           "Jan": 1.9482,
@@ -4577,7 +4577,7 @@
           "Sep": -0.4373,
           "Oct": -3.1953,
           "Nov": 3.2294,
-          "Dec": -2.101
+          "Dec": -2.1114
         },
         "monthly_positive_rate": {
           "Jan": 50.0,
@@ -4595,15 +4595,15 @@
         }
       },
       "annual_return_stats": {
-        "average": 13.3823,
+        "average": 13.3694,
         "median": 17.9863,
-        "best": 25.8703,
+        "best": 25.8315,
         "worst": -3.7097,
         "positive_rate": 66.6667,
         "years_count": 3
       },
       "annual_returns_by_year": {
-        "2026": 25.8703,
+        "2026": 25.8315,
         "2025": 17.9863,
         "2024": -3.7097
       },
@@ -4620,7 +4620,7 @@
           "Sep": -4.3824,
           "Oct": -5.3464,
           "Nov": 8.0983,
-          "Dec": 0.6207
+          "Dec": 0.5897
         },
         "2025": {
           "Jan": -2.2121,
@@ -4643,34 +4643,34 @@
         }
       },
       "drawdown": {
-        "current_drawdown_pct": -2.7108,
+        "current_drawdown_pct": -2.7408,
         "max_drawdown_pct": -26.9444,
         "peak_date": "2026-09-08",
         "peak_close": 99.97,
         "days_since_peak": 86,
-        "recovery_needed_pct": 2.7863,
+        "recovery_needed_pct": 2.8181,
         "drawdown_bucket": "mild"
       }
     },
     "MAKEINDIA.NS": {
       "symbol": "MAKEINDIA.NS",
       "market_group": "India Markets",
-      "last_close": 164.18,
+      "last_close": 164.28,
       "returns": {
-        "daily": 0.1037,
-        "mtd": -0.4427,
-        "ytd": 4.6266,
-        "r1m": 6.3411,
-        "r3m": -2.0523,
-        "r6m": 2.7474,
-        "r1y": 7.3703,
-        "weekly": 0.656,
-        "monthly": 6.3411,
-        "annual": 7.3703
+        "daily": 0.1646,
+        "mtd": -0.382,
+        "ytd": 4.6903,
+        "r1m": 6.4059,
+        "r3m": -1.9926,
+        "r6m": 2.8099,
+        "r1y": 7.4357,
+        "weekly": 0.7173,
+        "monthly": 6.4059,
+        "annual": 7.4357
       },
       "seasonality": {
         "current_month": "Dec",
-        "current_month_avg_return": 0.9179,
+        "current_month_avg_return": 0.9331,
         "current_month_positive_rate": 50.0,
         "monthly_avg_returns": {
           "Jan": -1.5863,
@@ -4684,7 +4684,7 @@
           "Sep": 0.0449,
           "Oct": -2.9989,
           "Nov": 3.7083,
-          "Dec": 0.9179
+          "Dec": 0.9331
         },
         "monthly_positive_rate": {
           "Jan": 33.3333,
@@ -4702,15 +4702,15 @@
         }
       },
       "annual_return_stats": {
-        "average": 13.7462,
+        "average": 13.7622,
         "median": 12.613,
         "best": 25.1322,
-        "worst": 4.6266,
+        "worst": 4.6903,
         "positive_rate": 100.0,
         "years_count": 4
       },
       "annual_returns_by_year": {
-        "2026": 4.6266,
+        "2026": 4.6903,
         "2025": 11.1679,
         "2024": 25.1322,
         "2023": 14.0582
@@ -4728,7 +4728,7 @@
           "Sep": -5.2625,
           "Oct": -2.1658,
           "Nov": 6.8463,
-          "Dec": -0.4427
+          "Dec": -0.382
         },
         "2025": {
           "Jan": -4.2555,
@@ -4767,34 +4767,34 @@
         }
       },
       "drawdown": {
-        "current_drawdown_pct": -3.2015,
+        "current_drawdown_pct": -3.1425,
         "max_drawdown_pct": -22.9683,
         "peak_date": "2026-08-07",
         "peak_close": 169.61,
         "days_since_peak": 118,
-        "recovery_needed_pct": 3.3074,
+        "recovery_needed_pct": 3.2445,
         "drawdown_bucket": "mild"
       }
     },
     "NIFTY_FIN_SERVICE.NS": {
       "symbol": "NIFTY_FIN_SERVICE.NS",
       "market_group": "India Markets",
-      "last_close": 28610.9492,
+      "last_close": 28613.0,
       "returns": {
-        "daily": -0.085,
-        "mtd": -0.7381,
-        "ytd": 2.5513,
-        "r1m": 14.9078,
-        "r3m": 8.8131,
-        "r6m": 15.0825,
-        "r1y": 3.7902,
-        "weekly": -0.3759,
-        "monthly": 14.9078,
-        "annual": 3.7902
+        "daily": -0.0779,
+        "mtd": -0.731,
+        "ytd": 2.5587,
+        "r1m": 14.916,
+        "r3m": 8.8209,
+        "r6m": 15.0908,
+        "r1y": 3.7976,
+        "weekly": -0.3687,
+        "monthly": 14.916,
+        "annual": 3.7976
       },
       "seasonality": {
         "current_month": "Dec",
-        "current_month_avg_return": 0.1255,
+        "current_month_avg_return": 0.1259,
         "current_month_positive_rate": 50.0,
         "monthly_avg_returns": {
           "Jan": 0.4272,
@@ -4808,7 +4808,7 @@
           "Sep": -0.1534,
           "Oct": 3.4081,
           "Nov": 2.6621,
-          "Dec": 0.1255
+          "Dec": 0.1259
         },
         "monthly_positive_rate": {
           "Jan": 33.3333,
@@ -4826,7 +4826,7 @@
         }
       },
       "annual_return_stats": {
-        "average": 14.335,
+        "average": 14.3355,
         "median": 10.9177,
         "best": 57.5207,
         "worst": -16.0324,
@@ -4834,7 +4834,7 @@
         "years_count": 16
       },
       "annual_returns_by_year": {
-        "2026": 2.5513,
+        "2026": 2.5587,
         "2025": 15.0233,
         "2024": 10.1501,
         "2023": 12.6504,
@@ -4864,7 +4864,7 @@
           "Sep": -5.2085,
           "Oct": 0.6357,
           "Nov": 16.6372,
-          "Dec": -0.7381
+          "Dec": -0.731
         },
         "2025": {
           "Jan": -3.2747,
@@ -5070,34 +5070,34 @@
         }
       },
       "drawdown": {
-        "current_drawdown_pct": -1.4827,
+        "current_drawdown_pct": -1.4756,
         "max_drawdown_pct": -43.538,
         "peak_date": "2026-11-30",
         "peak_close": 29041.5508,
         "days_since_peak": 3,
-        "recovery_needed_pct": 1.505,
+        "recovery_needed_pct": 1.4977,
         "drawdown_bucket": "mild"
       }
     },
     "NIFTY_PVT_BANK.NS": {
       "symbol": "NIFTY_PVT_BANK.NS",
       "market_group": "India Markets",
-      "last_close": 31465.4004,
+      "last_close": 31393.3008,
       "returns": {
-        "daily": -0.1181,
-        "mtd": -0.1181,
-        "ytd": 8.8659,
-        "r1m": 16.3081,
-        "r3m": 13.4412,
-        "r6m": 20.7051,
-        "r1y": 10.0764,
-        "weekly": 0.4067,
-        "monthly": 16.3081,
-        "annual": 10.0764
+        "daily": -0.347,
+        "mtd": -0.347,
+        "ytd": 8.6164,
+        "r1m": 16.0416,
+        "r3m": 13.1812,
+        "r6m": 20.4285,
+        "r1y": 9.8242,
+        "weekly": 0.1766,
+        "monthly": 16.0416,
+        "annual": 9.8242
       },
       "seasonality": {
         "current_month": "Dec",
-        "current_month_avg_return": 0.6476,
+        "current_month_avg_return": 0.6268,
         "current_month_positive_rate": 45.4545,
         "monthly_avg_returns": {
           "Jan": -0.13,
@@ -5111,7 +5111,7 @@
           "Sep": -1.3154,
           "Oct": 2.0286,
           "Nov": 3.742,
-          "Dec": 0.6476
+          "Dec": 0.6268
         },
         "monthly_positive_rate": {
           "Jan": 40.0,
@@ -5129,7 +5129,7 @@
         }
       },
       "annual_return_stats": {
-        "average": 12.6836,
+        "average": 12.6609,
         "median": 13.0737,
         "best": 42.1156,
         "worst": -3.6949,
@@ -5137,7 +5137,7 @@
         "years_count": 11
       },
       "annual_returns_by_year": {
-        "2026": 8.8659,
+        "2026": 8.6164,
         "2025": 13.773,
         "2024": 0.8736,
         "2023": 13.0737,
@@ -5162,7 +5162,7 @@
           "Sep": -3.8416,
           "Oct": 1.3344,
           "Nov": 17.5811,
-          "Dec": -0.1181
+          "Dec": -0.347
         },
         "2025": {
           "Jan": -3.3998,
@@ -5304,34 +5304,34 @@
         }
       },
       "drawdown": {
-        "current_drawdown_pct": -0.945,
+        "current_drawdown_pct": -1.172,
         "max_drawdown_pct": -49.9025,
         "peak_date": "2026-11-30",
         "peak_close": 31765.5996,
         "days_since_peak": 3,
-        "recovery_needed_pct": 0.9541,
+        "recovery_needed_pct": 1.1859,
         "drawdown_bucket": "mild"
       }
     },
     "^CNXAUTO": {
       "symbol": "^CNXAUTO",
       "market_group": "India Markets",
-      "last_close": 28032.0,
+      "last_close": 28128.9004,
       "returns": {
-        "daily": -0.5936,
-        "mtd": -0.5185,
-        "ytd": -2.679,
-        "r1m": 8.8157,
-        "r3m": -2.8067,
-        "r6m": 7.4869,
-        "r1y": 1.7944,
-        "weekly": -2.0663,
-        "monthly": 8.8157,
-        "annual": 1.7944
+        "daily": -0.25,
+        "mtd": -0.1746,
+        "ytd": -2.3426,
+        "r1m": 9.1918,
+        "r3m": -2.4707,
+        "r6m": 7.8585,
+        "r1y": 2.1463,
+        "weekly": -1.7278,
+        "monthly": 9.1918,
+        "annual": 2.1463
       },
       "seasonality": {
         "current_month": "Dec",
-        "current_month_avg_return": 0.5138,
+        "current_month_avg_return": 0.5353,
         "current_month_positive_rate": 50.0,
         "monthly_avg_returns": {
           "Jan": 0.1246,
@@ -5345,7 +5345,7 @@
           "Sep": 1.3552,
           "Oct": 2.0765,
           "Nov": 1.6231,
-          "Dec": 0.5138
+          "Dec": 0.5353
         },
         "monthly_positive_rate": {
           "Jan": 46.6667,
@@ -5363,7 +5363,7 @@
         }
       },
       "annual_return_stats": {
-        "average": 14.569,
+        "average": 14.59,
         "median": 12.7241,
         "best": 56.466,
         "worst": -22.3283,
@@ -5371,7 +5371,7 @@
         "years_count": 16
       },
       "annual_returns_by_year": {
-        "2026": -2.679,
+        "2026": -2.3426,
         "2025": 17.3774,
         "2024": 24.5082,
         "2023": 46.9732,
@@ -5401,7 +5401,7 @@
           "Sep": -7.7115,
           "Oct": 0.1487,
           "Nov": 11.5679,
-          "Dec": -0.5185
+          "Dec": -0.1746
         },
         "2025": {
           "Jan": -4.7826,
@@ -5609,34 +5609,34 @@
         }
       },
       "drawdown": {
-        "current_drawdown_pct": -5.4503,
+        "current_drawdown_pct": -5.1235,
         "max_drawdown_pct": -62.3825,
         "peak_date": "2026-08-07",
         "peak_close": 29647.9004,
         "days_since_peak": 118,
-        "recovery_needed_pct": 5.7645,
+        "recovery_needed_pct": 5.4001,
         "drawdown_bucket": "moderate"
       }
     },
     "^CNXENERGY": {
       "symbol": "^CNXENERGY",
       "market_group": "India Markets",
-      "last_close": 37163.9492,
+      "last_close": 37256.9492,
       "returns": {
-        "daily": 0.0789,
-        "mtd": -0.7812,
-        "ytd": 2.4488,
-        "r1m": 2.2959,
-        "r3m": -2.0693,
-        "r6m": -7.5286,
-        "r1y": 3.6582,
-        "weekly": 0.7691,
-        "monthly": 2.2959,
-        "annual": 3.6582
+        "daily": 0.3293,
+        "mtd": -0.5329,
+        "ytd": 2.7051,
+        "r1m": 2.5519,
+        "r3m": -1.8243,
+        "r6m": -7.2972,
+        "r1y": 3.9176,
+        "weekly": 1.0213,
+        "monthly": 2.5519,
+        "annual": 3.9176
       },
       "seasonality": {
         "current_month": "Dec",
-        "current_month_avg_return": -0.0871,
+        "current_month_avg_return": -0.0716,
         "current_month_positive_rate": 50.0,
         "monthly_avg_returns": {
           "Jan": 0.8305,
@@ -5650,7 +5650,7 @@
           "Sep": 1.0629,
           "Oct": 1.8954,
           "Nov": 0.0196,
-          "Dec": -0.0871
+          "Dec": -0.0716
         },
         "monthly_positive_rate": {
           "Jan": 50.0,
@@ -5668,7 +5668,7 @@
         }
       },
       "annual_return_stats": {
-        "average": 9.7422,
+        "average": 9.7582,
         "median": 7.3938,
         "best": 38.24,
         "worst": -20.7089,
@@ -5676,7 +5676,7 @@
         "years_count": 16
       },
       "annual_returns_by_year": {
-        "2026": 2.4488,
+        "2026": 2.7051,
         "2025": -1.0927,
         "2024": 4.4047,
         "2023": 28.57,
@@ -5706,7 +5706,7 @@
           "Sep": -3.095,
           "Oct": -3.9305,
           "Nov": 3.2623,
-          "Dec": -0.7812
+          "Dec": -0.5329
         },
         "2025": {
           "Jan": -5.0966,
@@ -5920,34 +5920,34 @@
         }
       },
       "drawdown": {
-        "current_drawdown_pct": -17.3298,
+        "current_drawdown_pct": -17.1229,
         "max_drawdown_pct": -41.2267,
         "peak_date": "2024-08-01",
         "peak_close": 44954.4492,
         "days_since_peak": 854,
-        "recovery_needed_pct": 20.9625,
+        "recovery_needed_pct": 20.6606,
         "drawdown_bucket": "deep"
       }
     },
     "^CNXFMCG": {
       "symbol": "^CNXFMCG",
       "market_group": "India Markets",
-      "last_close": 48555.6016,
+      "last_close": 48801.1484,
       "returns": {
-        "daily": -0.7178,
-        "mtd": -2.1615,
-        "ytd": -8.5217,
-        "r1m": 10.4173,
-        "r3m": 5.4971,
-        "r6m": -0.1177,
-        "r1y": -12.5198,
-        "weekly": -2.2506,
-        "monthly": 10.4173,
-        "annual": -12.5198
+        "daily": -0.2157,
+        "mtd": -1.6667,
+        "ytd": -8.0591,
+        "r1m": 10.9756,
+        "r3m": 6.0306,
+        "r6m": 0.3874,
+        "r1y": -12.0774,
+        "weekly": -1.7563,
+        "monthly": 10.9756,
+        "annual": -12.0774
       },
       "seasonality": {
         "current_month": "Dec",
-        "current_month_avg_return": 0.3318,
+        "current_month_avg_return": 0.3628,
         "current_month_positive_rate": 43.75,
         "monthly_avg_returns": {
           "Jan": -0.4664,
@@ -5961,7 +5961,7 @@
           "Sep": -0.0957,
           "Oct": 0.0339,
           "Nov": 1.4121,
-          "Dec": 0.3318
+          "Dec": 0.3628
         },
         "monthly_positive_rate": {
           "Jan": 43.75,
@@ -5979,15 +5979,15 @@
         }
       },
       "annual_return_stats": {
-        "average": 12.5053,
+        "average": 12.5342,
         "median": 12.2439,
         "best": 50.1913,
-        "worst": -8.5217,
+        "worst": -8.0591,
         "positive_rate": 75.0,
         "years_count": 16
       },
       "annual_returns_by_year": {
-        "2026": -8.5217,
+        "2026": -8.0591,
         "2025": -3.8073,
         "2024": -0.7164,
         "2023": 28.9512,
@@ -6017,7 +6017,7 @@
           "Sep": -4.1946,
           "Oct": -0.4125,
           "Nov": 12.8653,
-          "Dec": -2.1615
+          "Dec": -1.6667
         },
         "2025": {
           "Jan": -1.6982,
@@ -6231,34 +6231,34 @@
         }
       },
       "drawdown": {
-        "current_drawdown_pct": -26.7695,
+        "current_drawdown_pct": -26.3992,
         "max_drawdown_pct": -35.6299,
         "peak_date": "2024-09-23",
         "peak_close": 66305.2031,
         "days_since_peak": 801,
-        "recovery_needed_pct": 36.5552,
+        "recovery_needed_pct": 35.8681,
         "drawdown_bucket": "deep"
       }
     },
     "^CNXINFRA": {
       "symbol": "^CNXINFRA",
       "market_group": "India Markets",
-      "last_close": 9428.4004,
+      "last_close": 9465.9502,
       "returns": {
-        "daily": -0.2148,
-        "mtd": -1.4106,
-        "ytd": -3.4544,
-        "r1m": 3.3255,
-        "r3m": 2.7126,
-        "r6m": 2.1866,
-        "r1y": -2.4122,
-        "weekly": -1.8279,
-        "monthly": 3.3255,
-        "annual": -2.4122
+        "daily": 0.1826,
+        "mtd": -1.0179,
+        "ytd": -3.0699,
+        "r1m": 3.737,
+        "r3m": 3.1217,
+        "r6m": 2.5936,
+        "r1y": -2.0235,
+        "weekly": -1.4369,
+        "monthly": 3.737,
+        "annual": -2.0235
       },
       "seasonality": {
         "current_month": "Dec",
-        "current_month_avg_return": -0.6783,
+        "current_month_avg_return": -0.6552,
         "current_month_positive_rate": 35.2941,
         "monthly_avg_returns": {
           "Jan": -1.0623,
@@ -6272,7 +6272,7 @@
           "Sep": 0.6082,
           "Oct": 2.445,
           "Nov": 0.5188,
-          "Dec": -0.6783
+          "Dec": -0.6552
         },
         "monthly_positive_rate": {
           "Jan": 31.25,
@@ -6290,7 +6290,7 @@
         }
       },
       "annual_return_stats": {
-        "average": 7.0598,
+        "average": 7.0824,
         "median": 4.8261,
         "best": 37.9666,
         "worst": -38.9318,
@@ -6298,7 +6298,7 @@
         "years_count": 17
       },
       "annual_returns_by_year": {
-        "2026": -3.4544,
+        "2026": -3.0699,
         "2025": 11.5262,
         "2024": 16.2792,
         "2023": 37.9666,
@@ -6329,7 +6329,7 @@
           "Sep": -5.1617,
           "Oct": 2.2527,
           "Nov": 6.1156,
-          "Dec": -1.4106
+          "Dec": -1.0179
         },
         "2025": {
           "Jan": -3.1777,
@@ -6551,34 +6551,34 @@
         }
       },
       "drawdown": {
-        "current_drawdown_pct": -3.4544,
+        "current_drawdown_pct": -3.0699,
         "max_drawdown_pct": -50.4501,
         "peak_date": "2026-01-02",
         "peak_close": 9765.75,
         "days_since_peak": 335,
-        "recovery_needed_pct": 3.578,
+        "recovery_needed_pct": 3.1671,
         "drawdown_bucket": "mild"
       }
     },
     "^CNXIT": {
       "symbol": "^CNXIT",
       "market_group": "India Markets",
-      "last_close": 32488.9492,
+      "last_close": 32296.9492,
       "returns": {
-        "daily": -0.1428,
-        "mtd": -2.4173,
-        "ytd": -14.8869,
-        "r1m": 0.1432,
-        "r3m": 4.1598,
-        "r6m": 4.4105,
-        "r1y": -12.282,
-        "weekly": -2.6897,
-        "monthly": 0.1432,
-        "annual": -12.282
+        "daily": -0.769,
+        "mtd": -2.994,
+        "ytd": -15.3899,
+        "r1m": -0.4486,
+        "r3m": 3.5442,
+        "r6m": 3.7935,
+        "r1y": -12.8004,
+        "weekly": -3.2647,
+        "monthly": -0.4486,
+        "annual": -12.8004
       },
       "seasonality": {
         "current_month": "Dec",
-        "current_month_avg_return": 2.2879,
+        "current_month_avg_return": 2.2591,
         "current_month_positive_rate": 60.0,
         "monthly_avg_returns": {
           "Jan": 0.0913,
@@ -6592,7 +6592,7 @@
           "Sep": 0.3685,
           "Oct": 0.3598,
           "Nov": 1.2637,
-          "Dec": 2.2879
+          "Dec": 2.2591
         },
         "monthly_positive_rate": {
           "Jan": 52.6316,
@@ -6610,7 +6610,7 @@
         }
       },
       "annual_return_stats": {
-        "average": 16.6416,
+        "average": 16.6164,
         "median": 10.4208,
         "best": 157.1327,
         "worst": -53.9404,
@@ -6618,7 +6618,7 @@
         "years_count": 20
       },
       "annual_returns_by_year": {
-        "2026": -14.8869,
+        "2026": -15.3899,
         "2025": -12.6554,
         "2024": 21.4083,
         "2023": 23.585,
@@ -6652,7 +6652,7 @@
           "Sep": -12.039,
           "Oct": 15.1996,
           "Nov": 3.0862,
-          "Dec": -2.4173
+          "Dec": -2.994
         },
         "2025": {
           "Jan": -1.6378,
@@ -6914,34 +6914,34 @@
         }
       },
       "drawdown": {
-        "current_drawdown_pct": -29.3654,
+        "current_drawdown_pct": -29.7828,
         "max_drawdown_pct": -61.2886,
         "peak_date": "2024-12-13",
         "peak_close": 45995.8008,
         "days_since_peak": 720,
-        "recovery_needed_pct": 41.5737,
+        "recovery_needed_pct": 42.4153,
         "drawdown_bucket": "deep"
       }
     },
     "^CNXMEDIA": {
       "symbol": "^CNXMEDIA",
       "market_group": "India Markets",
-      "last_close": 1682.5,
+      "last_close": 1690.95,
       "returns": {
-        "daily": 0.4598,
-        "mtd": 0.4598,
-        "ytd": 15.0113,
-        "r1m": 3.1418,
-        "r3m": 4.966,
-        "r6m": 17.8593,
-        "r1y": 15.592,
-        "weekly": 0.6581,
-        "monthly": 3.1418,
-        "annual": 15.592
+        "daily": 0.9643,
+        "mtd": 0.9643,
+        "ytd": 15.5889,
+        "r1m": 3.6598,
+        "r3m": 5.4932,
+        "r6m": 18.4512,
+        "r1y": 16.1726,
+        "weekly": 1.1636,
+        "monthly": 3.6598,
+        "annual": 16.1726
       },
       "seasonality": {
         "current_month": "Dec",
-        "current_month_avg_return": 0.6281,
+        "current_month_avg_return": 0.6596,
         "current_month_positive_rate": 62.5,
         "monthly_avg_returns": {
           "Jan": -3.0349,
@@ -6955,7 +6955,7 @@
           "Sep": 2.3197,
           "Oct": 0.4773,
           "Nov": 0.2835,
-          "Dec": 0.6281
+          "Dec": 0.6596
         },
         "monthly_positive_rate": {
           "Jan": 33.3333,
@@ -6973,7 +6973,7 @@
         }
       },
       "annual_return_stats": {
-        "average": 3.8613,
+        "average": 3.8974,
         "median": -0.0981,
         "best": 59.3771,
         "worst": -29.9342,
@@ -6981,7 +6981,7 @@
         "years_count": 16
       },
       "annual_returns_by_year": {
-        "2026": 15.0113,
+        "2026": 15.5889,
         "2025": -21.0805,
         "2024": -25.5742,
         "2023": 18.498,
@@ -7011,7 +7011,7 @@
           "Sep": 1.3929,
           "Oct": 5.4938,
           "Nov": 2.9526,
-          "Dec": 0.4598
+          "Dec": 0.9643
         },
         "2025": {
           "Jan": -13.6758,
@@ -7218,34 +7218,34 @@
         }
       },
       "drawdown": {
-        "current_drawdown_pct": -53.8117,
+        "current_drawdown_pct": -53.5798,
         "max_drawdown_pct": -72.8992,
         "peak_date": "2018-01-15",
         "peak_close": 3642.7,
         "days_since_peak": 3244,
-        "recovery_needed_pct": 116.5052,
+        "recovery_needed_pct": 115.4233,
         "drawdown_bucket": "severe"
       }
     },
     "^CNXMETAL": {
       "symbol": "^CNXMETAL",
       "market_group": "India Markets",
-      "last_close": 11901.6504,
+      "last_close": 11823.7998,
       "returns": {
-        "daily": 0.0429,
-        "mtd": -0.115,
-        "ytd": 4.2007,
-        "r1m": -2.1463,
-        "r3m": -9.7943,
-        "r6m": -12.2145,
-        "r1y": 17.3438,
-        "weekly": 1.6063,
-        "monthly": -2.1463,
-        "annual": 17.3438
+        "daily": -0.6115,
+        "mtd": -0.7683,
+        "ytd": 3.5191,
+        "r1m": -2.7864,
+        "r3m": -10.3843,
+        "r6m": -12.7887,
+        "r1y": 16.5762,
+        "weekly": 0.9416,
+        "monthly": -2.7864,
+        "annual": 16.5762
       },
       "seasonality": {
         "current_month": "Dec",
-        "current_month_avg_return": 2.1957,
+        "current_month_avg_return": 2.1549,
         "current_month_positive_rate": 62.5,
         "monthly_avg_returns": {
           "Jan": -1.6879,
@@ -7259,7 +7259,7 @@
           "Sep": -0.4666,
           "Oct": 2.2106,
           "Nov": 0.031,
-          "Dec": 2.1957
+          "Dec": 2.1549
         },
         "monthly_positive_rate": {
           "Jan": 26.6667,
@@ -7277,7 +7277,7 @@
         }
       },
       "annual_return_stats": {
-        "average": 9.5693,
+        "average": 9.5267,
         "median": 11.8245,
         "best": 61.2378,
         "worst": -35.072,
@@ -7285,7 +7285,7 @@
         "years_count": 16
       },
       "annual_returns_by_year": {
-        "2026": 4.2007,
+        "2026": 3.5191,
         "2025": 28.0202,
         "2024": 7.8017,
         "2023": 15.8473,
@@ -7315,7 +7315,7 @@
           "Sep": -3.2552,
           "Oct": -5.4234,
           "Nov": -1.417,
-          "Dec": -0.115
+          "Dec": -0.7683
         },
         "2025": {
           "Jan": -3.7102,
@@ -7523,34 +7523,34 @@
         }
       },
       "drawdown": {
-        "current_drawdown_pct": -13.2425,
+        "current_drawdown_pct": -13.81,
         "max_drawdown_pct": -64.3341,
         "peak_date": "2026-05-27",
         "peak_close": 13718.2998,
         "days_since_peak": 190,
-        "recovery_needed_pct": 15.2638,
+        "recovery_needed_pct": 16.0228,
         "drawdown_bucket": "moderate"
       }
     },
     "^CNXMNC": {
       "symbol": "^CNXMNC",
       "market_group": "India Markets",
-      "last_close": 31160.8496,
+      "last_close": 31193.6992,
       "returns": {
-        "daily": -0.1068,
-        "mtd": -0.7477,
-        "ytd": 0.9253,
-        "r1m": 7.6472,
-        "r3m": -5.6691,
-        "r6m": -1.861,
-        "r1y": 3.6496,
-        "weekly": 0.7923,
-        "monthly": 7.6472,
-        "annual": 3.6496
+        "daily": -0.0014,
+        "mtd": -0.6431,
+        "ytd": 1.0317,
+        "r1m": 7.7607,
+        "r3m": -5.5696,
+        "r6m": -1.7575,
+        "r1y": 3.7589,
+        "weekly": 0.8986,
+        "monthly": 7.7607,
+        "annual": 3.7589
       },
       "seasonality": {
         "current_month": "Dec",
-        "current_month_avg_return": 0.9884,
+        "current_month_avg_return": 0.995,
         "current_month_positive_rate": 56.25,
         "monthly_avg_returns": {
           "Jan": -0.7566,
@@ -7564,7 +7564,7 @@
           "Sep": 0.5614,
           "Oct": 0.5406,
           "Nov": 0.2911,
-          "Dec": 0.9884
+          "Dec": 0.995
         },
         "monthly_positive_rate": {
           "Jan": 31.25,
@@ -7582,7 +7582,7 @@
         }
       },
       "annual_return_stats": {
-        "average": 12.9261,
+        "average": 12.9327,
         "median": 7.1404,
         "best": 51.225,
         "worst": -7.2526,
@@ -7590,7 +7590,7 @@
         "years_count": 16
       },
       "annual_returns_by_year": {
-        "2026": 0.9253,
+        "2026": 1.0317,
         "2025": 6.9875,
         "2024": 15.6419,
         "2023": 22.757,
@@ -7620,7 +7620,7 @@
           "Sep": -6.6993,
           "Oct": -5.1924,
           "Nov": 8.3321,
-          "Dec": -0.7477
+          "Dec": -0.6431
         },
         "2025": {
           "Jan": -3.8788,
@@ -7834,34 +7834,34 @@
         }
       },
       "drawdown": {
-        "current_drawdown_pct": -8.0131,
+        "current_drawdown_pct": -7.9161,
         "max_drawdown_pct": -35.9773,
         "peak_date": "2026-08-10",
         "peak_close": 33875.3008,
         "days_since_peak": 115,
-        "recovery_needed_pct": 8.7111,
+        "recovery_needed_pct": 8.5966,
         "drawdown_bucket": "moderate"
       }
     },
     "^CNXPHARMA": {
       "symbol": "^CNXPHARMA",
       "market_group": "India Markets",
-      "last_close": 29633.8496,
+      "last_close": 29890.8008,
       "returns": {
-        "daily": 0.0718,
-        "mtd": 0.1023,
-        "ytd": 30.0249,
-        "r1m": 9.3298,
-        "r3m": 9.0023,
-        "r6m": 23.442,
-        "r1y": 31.2339,
-        "weekly": 1.8666,
-        "monthly": 9.3298,
-        "annual": 31.2339
+        "daily": 0.9395,
+        "mtd": 0.9703,
+        "ytd": 31.1523,
+        "r1m": 10.2778,
+        "r3m": 9.9474,
+        "r6m": 24.5123,
+        "r1y": 32.3718,
+        "weekly": 2.7498,
+        "monthly": 10.2778,
+        "annual": 32.3718
       },
       "seasonality": {
         "current_month": "Dec",
-        "current_month_avg_return": 0.8829,
+        "current_month_avg_return": 0.9371,
         "current_month_positive_rate": 56.25,
         "monthly_avg_returns": {
           "Jan": -0.8565,
@@ -7875,7 +7875,7 @@
           "Sep": 0.6684,
           "Oct": 0.3815,
           "Nov": 0.2414,
-          "Dec": 0.8829
+          "Dec": 0.9371
         },
         "monthly_positive_rate": {
           "Jan": 31.25,
@@ -7893,7 +7893,7 @@
         }
       },
       "annual_return_stats": {
-        "average": 14.2866,
+        "average": 14.3571,
         "median": 9.4573,
         "best": 60.5038,
         "worst": -14.2978,
@@ -7901,7 +7901,7 @@
         "years_count": 16
       },
       "annual_returns_by_year": {
-        "2026": 30.0249,
+        "2026": 31.1523,
         "2025": -3.1377,
         "2024": 38.873,
         "2023": 34.103,
@@ -7931,7 +7931,7 @@
           "Sep": -1.3237,
           "Oct": 3.091,
           "Nov": 9.6252,
-          "Dec": 0.1023
+          "Dec": 0.9703
         },
         "2025": {
           "Jan": -8.6154,
@@ -8145,34 +8145,34 @@
         }
       },
       "drawdown": {
-        "current_drawdown_pct": -0.2694,
+        "current_drawdown_pct": 0.0,
         "max_drawdown_pct": -53.4941,
-        "peak_date": "2026-11-30",
-        "peak_close": 29713.9004,
-        "days_since_peak": 3,
-        "recovery_needed_pct": 0.2701,
+        "peak_date": "2026-12-03",
+        "peak_close": 29890.8008,
+        "days_since_peak": 0,
+        "recovery_needed_pct": 0.0,
         "drawdown_bucket": "mild"
       }
     },
     "^CNXPSUBANK": {
       "symbol": "^CNXPSUBANK",
       "market_group": "India Markets",
-      "last_close": 9452.0,
+      "last_close": 9413.7998,
       "returns": {
-        "daily": -1.3598,
-        "mtd": -1.7928,
-        "ytd": 8.6449,
-        "r1m": 13.239,
-        "r3m": 9.7851,
-        "r6m": 17.4285,
-        "r1y": 12.8099,
-        "weekly": -0.8174,
-        "monthly": 13.239,
-        "annual": 12.8099
+        "daily": -1.7585,
+        "mtd": -2.1897,
+        "ytd": 8.2058,
+        "r1m": 12.7813,
+        "r3m": 9.3414,
+        "r6m": 16.954,
+        "r1y": 12.3539,
+        "weekly": -1.2183,
+        "monthly": 12.7813,
+        "annual": 12.3539
       },
       "seasonality": {
         "current_month": "Dec",
-        "current_month_avg_return": -0.2182,
+        "current_month_avg_return": -0.243,
         "current_month_positive_rate": 43.75,
         "monthly_avg_returns": {
           "Jan": -0.2648,
@@ -8186,7 +8186,7 @@
           "Sep": 0.1476,
           "Oct": 5.9912,
           "Nov": 3.8422,
-          "Dec": -0.2182
+          "Dec": -0.243
         },
         "monthly_positive_rate": {
           "Jan": 37.5,
@@ -8204,15 +8204,15 @@
         }
       },
       "annual_return_stats": {
-        "average": 9.7004,
-        "median": 11.3468,
+        "average": 9.673,
+        "median": 11.1273,
         "best": 67.0813,
         "worst": -37.3474,
         "positive_rate": 62.5,
         "years_count": 16
       },
       "annual_returns_by_year": {
-        "2026": 8.6449,
+        "2026": 8.2058,
         "2025": 29.3195,
         "2024": 14.0488,
         "2023": 31.3784,
@@ -8242,7 +8242,7 @@
           "Sep": -5.7573,
           "Oct": 3.7422,
           "Nov": 16.7828,
-          "Dec": -1.7928
+          "Dec": -2.1897
         },
         "2025": {
           "Jan": -4.2616,
@@ -8456,34 +8456,34 @@
         }
       },
       "drawdown": {
-        "current_drawdown_pct": -4.3421,
+        "current_drawdown_pct": -4.7287,
         "max_drawdown_pct": -76.428,
         "peak_date": "2026-11-20",
         "peak_close": 9881.0498,
         "days_since_peak": 13,
-        "recovery_needed_pct": 4.5392,
+        "recovery_needed_pct": 4.9635,
         "drawdown_bucket": "mild"
       }
     },
     "^CNXREALTY": {
       "symbol": "^CNXREALTY",
       "market_group": "India Markets",
-      "last_close": 953.9,
+      "last_close": 953.85,
       "returns": {
-        "daily": -0.5007,
-        "mtd": -1.5176,
-        "ytd": 6.1304,
-        "r1m": 16.0109,
-        "r3m": 5.5024,
-        "r6m": 23.3465,
-        "r1y": 5.3335,
-        "weekly": -1.9479,
-        "monthly": 16.0109,
-        "annual": 5.3335
+        "daily": -0.5059,
+        "mtd": -1.5228,
+        "ytd": 6.1248,
+        "r1m": 16.0049,
+        "r3m": 5.4969,
+        "r6m": 23.34,
+        "r1y": 5.328,
+        "weekly": -1.953,
+        "monthly": 16.0049,
+        "annual": 5.328
       },
       "seasonality": {
         "current_month": "Dec",
-        "current_month_avg_return": 0.4699,
+        "current_month_avg_return": 0.4696,
         "current_month_positive_rate": 41.1765,
         "monthly_avg_returns": {
           "Jan": -1.5674,
@@ -8497,7 +8497,7 @@
           "Sep": 1.2516,
           "Oct": 2.724,
           "Nov": 0.2361,
-          "Dec": 0.4699
+          "Dec": 0.4696
         },
         "monthly_positive_rate": {
           "Jan": 37.5,
@@ -8515,7 +8515,7 @@
         }
       },
       "annual_return_stats": {
-        "average": 10.6117,
+        "average": 10.6113,
         "median": 5.3718,
         "best": 100.9849,
         "worst": -51.6979,
@@ -8523,7 +8523,7 @@
         "years_count": 17
       },
       "annual_returns_by_year": {
-        "2026": 6.1304,
+        "2026": 6.1248,
         "2025": -16.5169,
         "2024": 35.1853,
         "2023": 79.5574,
@@ -8554,7 +8554,7 @@
           "Sep": -4.931,
           "Oct": -2.5269,
           "Nov": 19.8054,
-          "Dec": -1.5176
+          "Dec": -1.5228
         },
         "2025": {
           "Jan": -12.3901,
@@ -8776,34 +8776,34 @@
         }
       },
       "drawdown": {
-        "current_drawdown_pct": -17.0738,
+        "current_drawdown_pct": -17.0782,
         "max_drawdown_pct": -75.8724,
         "peak_date": "2024-06-18",
         "peak_close": 1150.3,
         "days_since_peak": 898,
-        "recovery_needed_pct": 20.5892,
+        "recovery_needed_pct": 20.5955,
         "drawdown_bucket": "deep"
       }
     },
     "^NSEBANK": {
       "symbol": "^NSEBANK",
       "market_group": "India Markets",
-      "last_close": 63485.6016,
+      "last_close": 63275.6992,
       "returns": {
-        "daily": -0.3635,
-        "mtd": -1.0635,
-        "ytd": 6.3205,
-        "r1m": 15.4238,
-        "r3m": 9.4109,
-        "r6m": 18.1905,
-        "r1y": 7.9038,
-        "weekly": -0.0782,
-        "monthly": 15.4238,
-        "annual": 7.9038
+        "daily": -0.7993,
+        "mtd": -1.3906,
+        "ytd": 5.9689,
+        "r1m": 15.0421,
+        "r3m": 9.0491,
+        "r6m": 17.7997,
+        "r1y": 7.5471,
+        "weekly": -0.4086,
+        "monthly": 15.0421,
+        "annual": 7.5471
       },
       "seasonality": {
         "current_month": "Dec",
-        "current_month_avg_return": 0.9765,
+        "current_month_avg_return": 0.9602,
         "current_month_positive_rate": 50.0,
         "monthly_avg_returns": {
           "Jan": -1.2645,
@@ -8817,7 +8817,7 @@
           "Sep": 2.4399,
           "Oct": 2.2512,
           "Nov": 1.8994,
-          "Dec": 0.9765
+          "Dec": 0.9602
         },
         "monthly_positive_rate": {
           "Jan": 31.5789,
@@ -8835,7 +8835,7 @@
         }
       },
       "annual_return_stats": {
-        "average": 15.375,
+        "average": 15.3574,
         "median": 12.7045,
         "best": 73.808,
         "worst": -49.5061,
@@ -8843,7 +8843,7 @@
         "years_count": 20
       },
       "annual_returns_by_year": {
-        "2026": 6.3205,
+        "2026": 5.9689,
         "2025": 16.6885,
         "2024": 5.444,
         "2023": 11.7796,
@@ -8877,7 +8877,7 @@
           "Sep": -4.8364,
           "Oct": 0.4338,
           "Nov": 17.7901,
-          "Dec": -1.0635
+          "Dec": -1.3906
         },
         "2025": {
           "Jan": -2.8856,
@@ -9139,34 +9139,34 @@
         }
       },
       "drawdown": {
-        "current_drawdown_pct": -2.009,
+        "current_drawdown_pct": -2.3329,
         "max_drawdown_pct": -68.783,
         "peak_date": "2026-11-30",
         "peak_close": 64787.1484,
         "days_since_peak": 3,
-        "recovery_needed_pct": 2.0501,
+        "recovery_needed_pct": 2.3887,
         "drawdown_bucket": "mild"
       }
     },
     "HDFCSML250.NS": {
       "symbol": "HDFCSML250.NS",
       "market_group": "India Markets",
-      "last_close": 182.15,
+      "last_close": 182.14,
       "returns": {
-        "daily": 0.209,
-        "mtd": -0.3338,
-        "ytd": 8.7268,
-        "r1m": 6.3588,
-        "r3m": -1.0753,
-        "r6m": 6.3836,
-        "r1y": 7.9599,
-        "weekly": 1.7314,
-        "monthly": 6.3588,
-        "annual": 7.9599
+        "daily": 0.1264,
+        "mtd": -0.3392,
+        "ytd": 8.7208,
+        "r1m": 6.3529,
+        "r3m": -1.0808,
+        "r6m": 6.3778,
+        "r1y": 7.954,
+        "weekly": 1.7258,
+        "monthly": 6.3529,
+        "annual": 7.954
       },
       "seasonality": {
         "current_month": "Dec",
-        "current_month_avg_return": 0.9586,
+        "current_month_avg_return": 0.9572,
         "current_month_positive_rate": 25.0,
         "monthly_avg_returns": {
           "Jan": -3.3764,
@@ -9180,7 +9180,7 @@
           "Sep": -0.29,
           "Oct": -2.2653,
           "Nov": 2.9555,
-          "Dec": 0.9586
+          "Dec": 0.9572
         },
         "monthly_positive_rate": {
           "Jan": 33.3333,
@@ -9198,15 +9198,15 @@
         }
       },
       "annual_return_stats": {
-        "average": 19.4879,
-        "median": 17.2852,
+        "average": 19.4864,
+        "median": 17.2822,
         "best": 50.3744,
         "worst": -6.9931,
         "positive_rate": 75.0,
         "years_count": 4
       },
       "annual_returns_by_year": {
-        "2026": 8.7268,
+        "2026": 8.7208,
         "2025": -6.9931,
         "2024": 25.8435,
         "2023": 50.3744
@@ -9224,7 +9224,7 @@
           "Sep": -3.2857,
           "Oct": -5.1234,
           "Nov": 5.7457,
-          "Dec": -0.3338
+          "Dec": -0.3392
         },
         "2025": {
           "Jan": -11.3299,
@@ -9269,35 +9269,35 @@
         }
       },
       "drawdown": {
-        "current_drawdown_pct": -2.505,
+        "current_drawdown_pct": -2.5103,
         "max_drawdown_pct": -25.9006,
         "peak_date": "2024-09-16",
         "peak_close": 186.83,
         "days_since_peak": 808,
-        "recovery_needed_pct": 2.5693,
+        "recovery_needed_pct": 2.5749,
         "drawdown_bucket": "mild"
       }
     },
     "NIFTY_MIDCAP_100.NS": {
       "symbol": "NIFTY_MIDCAP_100.NS",
       "market_group": "India Markets",
-      "last_close": 61975.75,
+      "last_close": 62048.8008,
       "returns": {
-        "daily": -0.0456,
-        "mtd": -0.0456,
-        "ytd": 0.9938,
-        "r1m": 8.1578,
-        "r3m": -3.2679,
-        "r6m": 1.887,
-        "r1y": 1.6603,
-        "weekly": 0.6349,
-        "monthly": 8.1578,
-        "annual": 1.6603
+        "daily": 0.0723,
+        "mtd": 0.0723,
+        "ytd": 1.1128,
+        "r1m": 8.2852,
+        "r3m": -3.1539,
+        "r6m": 2.0071,
+        "r1y": 1.7802,
+        "weekly": 0.7535,
+        "monthly": 8.2852,
+        "annual": 1.7802
       },
       "seasonality": {
         "current_month": "Dec",
-        "current_month_avg_return": 2.1819,
-        "current_month_positive_rate": 68.1818,
+        "current_month_avg_return": 2.1872,
+        "current_month_positive_rate": 72.7273,
         "monthly_avg_returns": {
           "Jan": -2.5083,
           "Feb": -1.8604,
@@ -9310,7 +9310,7 @@
           "Sep": 1.2118,
           "Oct": -0.2674,
           "Nov": 2.1681,
-          "Dec": 2.1819
+          "Dec": 2.1872
         },
         "monthly_positive_rate": {
           "Jan": 33.3333,
@@ -9324,11 +9324,11 @@
           "Sep": 68.1818,
           "Oct": 54.5455,
           "Nov": 72.7273,
-          "Dec": 68.1818
+          "Dec": 72.7273
         }
       },
       "annual_return_stats": {
-        "average": 17.9326,
+        "average": 17.938,
         "median": 12.2136,
         "best": 90.8832,
         "worst": -60.2329,
@@ -9336,7 +9336,7 @@
         "years_count": 22
       },
       "annual_returns_by_year": {
-        "2026": 0.9938,
+        "2026": 1.1128,
         "2025": 4.0894,
         "2024": 23.3022,
         "2023": 45.2872,
@@ -9372,7 +9372,7 @@
           "Sep": -6.3195,
           "Oct": -2.4361,
           "Nov": 8.6116,
-          "Dec": -0.0456
+          "Dec": 0.0723
         },
         "2025": {
           "Jan": -7.5652,
@@ -9662,34 +9662,34 @@
         }
       },
       "drawdown": {
-        "current_drawdown_pct": -3.5018,
+        "current_drawdown_pct": -3.388,
         "max_drawdown_pct": -69.5768,
         "peak_date": "2026-08-31",
         "peak_close": 64224.75,
         "days_since_peak": 94,
-        "recovery_needed_pct": 3.6288,
+        "recovery_needed_pct": 3.5068,
         "drawdown_bucket": "mild"
       }
     },
     "CPSEETF.NS": {
       "symbol": "CPSEETF.NS",
       "market_group": "India Markets",
-      "last_close": 92.86,
+      "last_close": 92.55,
       "returns": {
-        "daily": 0.5849,
-        "mtd": -0.7376,
-        "ytd": 1.0007,
-        "r1m": 2.7895,
-        "r3m": -0.833,
-        "r6m": -7.2976,
-        "r1y": 1.442,
-        "weekly": 1.5529,
-        "monthly": 2.7895,
-        "annual": 1.442
+        "daily": 0.2491,
+        "mtd": -1.0689,
+        "ytd": 0.6635,
+        "r1m": 2.4463,
+        "r3m": -1.164,
+        "r6m": -7.6071,
+        "r1y": 1.1033,
+        "weekly": 1.2139,
+        "monthly": 2.4463,
+        "annual": 1.1033
       },
       "seasonality": {
         "current_month": "Dec",
-        "current_month_avg_return": 1.3751,
+        "current_month_avg_return": 1.3496,
         "current_month_positive_rate": 46.1538,
         "monthly_avg_returns": {
           "Jan": 0.6519,
@@ -9703,7 +9703,7 @@
           "Sep": 0.8404,
           "Oct": 1.2933,
           "Nov": 0.1968,
-          "Dec": 1.3751
+          "Dec": 1.3496
         },
         "monthly_positive_rate": {
           "Jan": 50.0,
@@ -9721,7 +9721,7 @@
         }
       },
       "annual_return_stats": {
-        "average": 16.0385,
+        "average": 16.0126,
         "median": 16.3594,
         "best": 73.8046,
         "worst": -19.0381,
@@ -9729,7 +9729,7 @@
         "years_count": 13
       },
       "annual_returns_by_year": {
-        "2026": 1.0007,
+        "2026": 0.6635,
         "2025": 7.1345,
         "2024": 26.9763,
         "2023": 73.8046,
@@ -9756,7 +9756,7 @@
           "Sep": -2.1398,
           "Oct": -1.9047,
           "Nov": 2.5902,
-          "Dec": -0.7376
+          "Dec": -1.0689
         },
         "2025": {
           "Jan": 0.9925,
@@ -9926,34 +9926,34 @@
         }
       },
       "drawdown": {
-        "current_drawdown_pct": -14.6586,
+        "current_drawdown_pct": -14.9435,
         "max_drawdown_pct": -56.4537,
         "peak_date": "2026-04-29",
         "peak_close": 108.81,
         "days_since_peak": 218,
-        "recovery_needed_pct": 17.1764,
+        "recovery_needed_pct": 17.5689,
         "drawdown_bucket": "moderate"
       }
     },
     "GROWWRAIL.NS": {
       "symbol": "GROWWRAIL.NS",
       "market_group": "India Markets",
-      "last_close": 25.84,
+      "last_close": 25.86,
       "returns": {
-        "daily": -0.2317,
-        "mtd": -2.6375,
-        "ytd": -27.0263,
-        "r1m": 2.094,
-        "r3m": -7.3835,
-        "r6m": -12.8499,
-        "r1y": -23.2551,
-        "weekly": -1.2232,
-        "monthly": 2.094,
-        "annual": -23.2551
+        "daily": -0.0773,
+        "mtd": -2.5622,
+        "ytd": -26.9698,
+        "r1m": 2.1731,
+        "r3m": -7.3118,
+        "r6m": -12.7825,
+        "r1y": -23.1957,
+        "weekly": -1.1468,
+        "monthly": 2.1731,
+        "annual": -23.1957
       },
       "seasonality": {
         "current_month": "Dec",
-        "current_month_avg_return": 0.8192,
+        "current_month_avg_return": 0.8569,
         "current_month_positive_rate": 50.0,
         "monthly_avg_returns": {
           "Jan": -2.7958,
@@ -9967,7 +9967,7 @@
           "Sep": -1.443,
           "Oct": -1.993,
           "Nov": 0.2794,
-          "Dec": 0.8192
+          "Dec": 0.8569
         },
         "monthly_positive_rate": {
           "Jan": 0.0,
@@ -9985,15 +9985,15 @@
         }
       },
       "annual_return_stats": {
-        "average": -13.7015,
-        "median": -13.7015,
+        "average": -13.6732,
+        "median": -13.6732,
         "best": -0.3767,
-        "worst": -27.0263,
+        "worst": -26.9698,
         "positive_rate": 0.0,
         "years_count": 2
       },
       "annual_returns_by_year": {
-        "2026": -27.0263,
+        "2026": -26.9698,
         "2025": -0.3767
       },
       "monthly_returns_by_year": {
@@ -10009,7 +10009,7 @@
           "Sep": -5.7508,
           "Oct": -5.1341,
           "Nov": 3.9905,
-          "Dec": -2.6375
+          "Dec": -2.5622
         },
         "2025": {
           "Feb": -12.2548,
@@ -10026,34 +10026,34 @@
         }
       },
       "drawdown": {
-        "current_drawdown_pct": -35.865,
+        "current_drawdown_pct": -35.8153,
         "max_drawdown_pct": -39.0171,
         "peak_date": "2025-06-09",
         "peak_close": 40.29,
         "days_since_peak": 542,
-        "recovery_needed_pct": 55.9211,
+        "recovery_needed_pct": 55.8005,
         "drawdown_bucket": "severe"
       }
     },
     "ICICIB22.NS": {
       "symbol": "ICICIB22.NS",
       "market_group": "India Markets",
-      "last_close": 117.83,
+      "last_close": 117.4,
       "returns": {
-        "daily": -0.017,
-        "mtd": -1.2487,
-        "ytd": 0.315,
-        "r1m": 6.4889,
-        "r3m": 3.5322,
-        "r6m": -0.3383,
-        "r1y": 1.1937,
-        "weekly": 0.0679,
-        "monthly": 6.4889,
-        "annual": 1.1937
+        "daily": -0.1191,
+        "mtd": -1.6091,
+        "ytd": -0.0511,
+        "r1m": 6.1003,
+        "r3m": 3.1544,
+        "r6m": -0.702,
+        "r1y": 0.8245,
+        "weekly": -0.2972,
+        "monthly": 6.1003,
+        "annual": 0.8245
       },
       "seasonality": {
         "current_month": "Dec",
-        "current_month_avg_return": 2.0181,
+        "current_month_avg_return": 1.973,
         "current_month_positive_rate": 62.5,
         "monthly_avg_returns": {
           "Jan": 1.0759,
@@ -10067,7 +10067,7 @@
           "Sep": 0.6382,
           "Oct": 1.0013,
           "Nov": 4.228,
-          "Dec": 2.0181
+          "Dec": 1.973
         },
         "monthly_positive_rate": {
           "Jan": 57.1429,
@@ -10085,15 +10085,15 @@
         }
       },
       "annual_return_stats": {
-        "average": 17.8753,
+        "average": 17.8295,
         "median": 13.4203,
         "best": 57.9924,
         "worst": -8.2271,
-        "positive_rate": 87.5,
+        "positive_rate": 75.0,
         "years_count": 8
       },
       "annual_returns_by_year": {
-        "2026": 0.315,
+        "2026": -0.0511,
         "2025": 9.4991,
         "2024": 17.3415,
         "2023": 57.9924,
@@ -10115,7 +10115,7 @@
           "Sep": -3.2383,
           "Oct": -0.1745,
           "Nov": 7.4469,
-          "Dec": -1.2487
+          "Dec": -1.6091
         },
         "2025": {
           "Jan": -2.9812,
@@ -10206,34 +10206,34 @@
         }
       },
       "drawdown": {
-        "current_drawdown_pct": -7.9597,
+        "current_drawdown_pct": -8.2956,
         "max_drawdown_pct": -37.111,
         "peak_date": "2026-02-26",
         "peak_close": 128.02,
         "days_since_peak": 280,
-        "recovery_needed_pct": 8.6481,
+        "recovery_needed_pct": 9.046,
         "drawdown_bucket": "moderate"
       }
     },
     "INFRA.NS": {
       "symbol": "INFRA.NS",
       "market_group": "India Markets",
-      "last_close": 11.92,
+      "last_close": 11.89,
       "returns": {
-        "daily": 0.1681,
-        "mtd": -0.8319,
-        "ytd": 3.5531,
-        "r1m": 5.3004,
-        "r3m": 0.1681,
-        "r6m": -0.6667,
+        "daily": 0.0842,
+        "mtd": -1.0815,
+        "ytd": 3.2925,
+        "r1m": 5.0353,
+        "r3m": -0.084,
+        "r6m": -0.9167,
         "r1y": null,
-        "weekly": 0.5059,
-        "monthly": 5.3004,
+        "weekly": 0.253,
+        "monthly": 5.0353,
         "annual": null
       },
       "seasonality": {
         "current_month": "Dec",
-        "current_month_avg_return": -0.8319,
+        "current_month_avg_return": -1.0815,
         "current_month_positive_rate": 0.0,
         "monthly_avg_returns": {
           "Jan": null,
@@ -10247,7 +10247,7 @@
           "Sep": -3.6044,
           "Oct": -2.4561,
           "Nov": 5.7421,
-          "Dec": -0.8319
+          "Dec": -1.0815
         },
         "monthly_positive_rate": {
           "Jan": null,
@@ -10265,15 +10265,15 @@
         }
       },
       "annual_return_stats": {
-        "average": 3.5531,
-        "median": 3.5531,
-        "best": 3.5531,
-        "worst": 3.5531,
+        "average": 3.2925,
+        "median": 3.2925,
+        "best": 3.2925,
+        "worst": 3.2925,
         "positive_rate": 100.0,
         "years_count": 1
       },
       "annual_returns_by_year": {
-        "2026": 3.5531
+        "2026": 3.2925
       },
       "monthly_returns_by_year": {
         "2026": {
@@ -10287,17 +10287,17 @@
           "Sep": -3.6044,
           "Oct": -2.4561,
           "Nov": 5.7421,
-          "Dec": -0.8319
+          "Dec": -1.0815
         }
       },
       "drawdown": {
-        "current_drawdown_pct": -4.8683,
+        "current_drawdown_pct": -5.1077,
         "max_drawdown_pct": -13.9665,
         "peak_date": "2026-06-22",
         "peak_close": 12.53,
         "days_since_peak": 164,
-        "recovery_needed_pct": 5.1174,
-        "drawdown_bucket": "mild"
+        "recovery_needed_pct": 5.3827,
+        "drawdown_bucket": "moderate"
       }
     },
     "^GSPC": {

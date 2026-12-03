@@ -1,12 +1,12 @@
 {
   "schema_version": "1.0",
   "prompt_version": "ai-pulse-v2.0-independent-batches-executive",
-  "generated_at": "2026-12-03T04:52:27+00:00",
-  "data_generated_at": "2026-12-03T04:38:46+00:00",
+  "generated_at": "2026-12-03T21:52:41+00:00",
+  "data_generated_at": "2026-12-03T13:38:29+00:00",
   "asof": "2026-12-03",
   "model": "openai/gpt-oss-120b,fallback",
   "meta": {
-    "data_generated_at": "2026-12-03T04:38:46+00:00",
+    "data_generated_at": "2026-12-03T13:38:29+00:00",
     "asof": "2026-12-03",
     "universe_count": 206,
     "full_data_count": 180,
@@ -24,484 +24,388 @@
   "group_analysis": [],
   "full_data_analysis": [
     {
-      "symbol": "NV20BEES.NS",
-      "priority": "High Conviction",
-      "view": "Strong bullish setup",
-      "evidence": "Weekly Good Buy, above MA18 (6.73% distance), improving RRG quadrant with RS momentum 101.21, VSA daily No Supply (vol ratio 0.051)"
+      "symbol": "HDFCBSE500.NS",
+      "priority": "High",
+      "view": "Strong bullish bias.",
+      "evidence": "Weekly Good Buy, price 0.52% above MA18, lagging RRG quadrant with rs_momentum 94.9, VSA daily No Supply."
     },
     {
       "symbol": "NIFTY_FIN_SERVICE.NS",
-      "priority": "High Conviction",
-      "view": "Leading momentum",
-      "evidence": "Weekly Better Buy, above MA18 (8.27% distance), leading RRG quadrant, RS momentum 100.92, VSA daily No Supply (vol ratio 0.0)"
+      "priority": "High",
+      "view": "Sector strength with leading RRG.",
+      "evidence": "Weekly Better Buy, 8.27% above MA18, leading quadrant rs_momentum 100.9, VSA daily No Supply, weekly Supply Coming In."
     },
     {
       "symbol": "NIFTY_PVT_BANK.NS",
-      "priority": "High Conviction",
-      "view": "Leading momentum",
-      "evidence": "Weekly Better Buy, above MA18 (10.26% distance), leading RRG quadrant, RS momentum 102.96, VSA data unavailable but weekly signal strong"
+      "priority": "High",
+      "view": "Broad market driver, leading momentum.",
+      "evidence": "Weekly Better Buy, 10.06% above MA18, leading quadrant rs_momentum 102.96, VSA data unavailable."
     },
     {
-      "symbol": "HDFCBSE500.NS",
-      "priority": "Medium Conviction",
-      "view": "Consistently bullish",
-      "evidence": "Weekly Good Buy, above MA18 (4.17% distance), lagging RRG quadrant with high RS momentum 94.89, VSA daily No Supply (vol ratio 0.003)"
-    },
-    {
-      "symbol": "JUNIORBEES.NS",
-      "priority": "Medium Conviction",
-      "view": "Solid buy signal",
-      "evidence": "Weekly Better Buy, above MA18 (2.53% distance), lagging RRG quadrant, RS momentum 90.34, VSA daily Neutral"
-    },
-    {
-      "symbol": "ALPHA.NS",
-      "priority": "Medium Conviction",
-      "view": "Positive bias",
-      "evidence": "Weekly Good Buy, above MA18 (0.81% distance), lagging RRG quadrant, RS momentum 84.25, VSA daily Neutral"
-    },
-    {
-      "symbol": "LOWVOL.NS",
-      "priority": "Medium Conviction",
-      "view": "Stable bullish trend",
-      "evidence": "Weekly Better Buy, above MA18 (4.54% distance), lagging RRG quadrant, RS momentum 96.32, VSA weekly Neutral"
-    },
-    {
-      "symbol": "MAKEINDIA.NS",
-      "priority": "Medium Conviction",
-      "view": "Bullish with strong volume",
-      "evidence": "Weekly Better Buy, above MA18 (1.84% distance), lagging RRG quadrant, RS momentum 89.01, VSA weekly Stopping Volume (vol ratio 4.681)"
+      "symbol": "NV20BEES.NS",
+      "priority": "High",
+      "view": "Improving momentum.",
+      "evidence": "Weekly Good Buy, 6.21% above MA18, improving quadrant rs_momentum 101.21, VSA daily No Supply."
     },
     {
       "symbol": "SILVERBEES.NS",
-      "priority": "Caution",
-      "view": "Weakness evident",
-      "evidence": "Daily below MA18 (-3.85%), weekly Risk On, lagging RRG quadrant, RS momentum 56.11, VSA weekly Buying Pressure (vol ratio 2.636)"
+      "priority": "Medium",
+      "view": "Weakness; price well below MA18.",
+      "evidence": "Weekly Risk On, -32.04% below MA18, lagging quadrant rs_momentum 56.11, VSA weekly Buying Pressure."
     },
     {
       "symbol": "^INDIAVIX",
-      "priority": "Caution",
-      "view": "Elevated volatility risk",
-      "evidence": "Daily below MA18 (-7.0%), weekly Watch, leading RRG quadrant with RS momentum 136.52, no VSA data"
-    },
-    {
-      "symbol": "USDINR=X",
-      "priority": "Caution",
-      "view": "Currency under pressure",
-      "evidence": "Daily below MA18 (-0.09%), weekly Good Buy but below MA18, lagging RRG quadrant, RS momentum 88.33, VSA unavailable"
+      "priority": "Medium",
+      "view": "Volatility watch.",
+      "evidence": "Weekly Watch, MA18 7.71% below, leading quadrant rs_momentum 136.52, VSA data unavailable."
     },
     {
       "symbol": "HNGSNGBEES.NS",
-      "priority": "Caution",
-      "view": "Mixed signals, risk off bias",
-      "evidence": "Weekly Good Buy but MA18 below on weekly chart, lagging RRG quadrant, RS momentum 91.74, annual signal Risk Off"
+      "priority": "Medium",
+      "view": "Mixed signals; weekly Good Buy but MA18 below.",
+      "evidence": "Weekly Good Buy, price 2.67% below MA18, lagging quadrant rs_momentum 91.74, annual Risk Off."
     },
     {
-      "symbol": "^CNXFMCG",
-      "priority": "High",
-      "view": "Strong bullish bias; weekly and monthly signals are \"Better Buy\" and the RRG quadrant is \"improving\" with RS momentum >100.",
-      "evidence": "Above MA18 daily (+0.65%); weekly distance to MA18 +4.55%; RRG improving; VSA weekly Upthrust."
+      "symbol": "^CNXENERGY",
+      "priority": "Medium",
+      "view": "Sector caution; stopping volume.",
+      "evidence": "Weekly Better Buy, 0.33% above MA18, lagging quadrant rs_momentum 89.47, VSA daily No Supply, weekly Stopping Volume."
     },
     {
-      "symbol": "^CNXIT",
-      "priority": "High",
-      "view": "Consistently bullish; weekly \"Good Buy\" and RRG improving with RS momentum ~101.",
-      "evidence": "Above MA18 daily (+0.67%); weekly distance to MA18 +4.88%; RRG improving; VSA daily No Supply."
+      "symbol": "MAKEINDIA.NS",
+      "priority": "Low",
+      "view": "Potential reversal; stopping volume.",
+      "evidence": "Weekly Better Buy, 1.89% above MA18, lagging quadrant rs_momentum 89.01, VSA weekly Stopping Volume (4.68)."
+    },
+    {
+      "symbol": "USDINR=X",
+      "priority": "Low",
+      "view": "Currency modestly bullish.",
+      "evidence": "Weekly Good Buy, 2.21% below MA18, lagging quadrant rs_momentum 88.33, VSA data unavailable."
     },
     {
       "symbol": "^CNXPSUBANK",
       "priority": "High",
-      "view": "Leading sector strength; weekly \"Good Buy\", RRG leading and RS momentum just above 100.",
-      "evidence": "Above MA18 daily (+0.19%); weekly distance to MA18 +8.67%; RRG leading; VSA weekly Supply Coming In."
-    },
-    {
-      "symbol": "^NSEBANK",
-      "priority": "High",
-      "view": "Banking index shows leading momentum and strong weekly buy signal.",
-      "evidence": "Above MA18 daily (+1.57%); weekly distance to MA18 +8.80%; RRG leading; VSA daily No Supply."
+      "view": "Strong bullish bias with weekly Good Buy, price well above MA18, leading RRG quadrant and VSA weekly Supply Coming In.",
+      "evidence": "weekly signal Good Buy; ma18_position Above MA18 (+8.32%); rrg quadrant leading (rs_momentum 100.17); vsa_weekly Supply Coming In (vol_ratio 2.13)."
     },
     {
       "symbol": "XUU.TO",
       "priority": "High",
-      "view": "US equity with leading RRG, weekly \"Better Buy\" despite being below MA18, and volume indicating strength coming in.",
-      "evidence": "Above MA18 daily (+0.55%); weekly distance to MA18 -1.24%; RRG leading (RS 103.22); VSA weekly Strength Coming In."
+      "view": "Robust upside potential; weekly Better Buy, leading RRG and VSA Strength Coming In.",
+      "evidence": "weekly signal Better Buy; ma18_position Below MA18 (-1.24%); rrg quadrant leading (rs_momentum 103.22); vsa_weekly Strength Coming In (vol_ratio 1.75)."
     },
     {
-      "symbol": "EQL.TO",
+      "symbol": "ZUE.TO",
       "priority": "High",
-      "view": "Strong bullish case; leading RRG, weekly above MA18, and volume strength.",
-      "evidence": "Above MA18 daily (+0.84%); weekly distance to MA18 +2.59%; RRG leading (RS 106.94); VSA weekly Strength Coming In."
+      "view": "Positive outlook with weekly Better Buy, improving RRG and VSA Strength Coming In.",
+      "evidence": "weekly signal Better Buy; ma18_position Below MA18 (-2.76%); rrg quadrant improving (rs_momentum 100.33); vsa_weekly Strength Coming In (vol_ratio 1.78)."
     },
     {
-      "symbol": "FCUQ.TO",
+      "symbol": "^NSEBANK",
       "priority": "Medium",
-      "view": "Leading RRG with weekly \"Better Buy\"; volume shows stopping volume, suggesting possible short‑term consolidation.",
-      "evidence": "Below MA18 daily (-0.17%); weekly distance to MA18 -1.34%; RRG leading (RS 102.74); VSA weekly Stopping Volume."
+      "view": "Bullish weekly Good Buy, price above MA18 and leading RRG, but VSA neutral.",
+      "evidence": "weekly Good Buy; ma18_position Above MA18 (+8.51%); rrg quadrant leading (rs_momentum 101.46); vsa_weekly Neutral (vol_ratio 1.01)."
+    },
+    {
+      "symbol": "^CNXFMCG",
+      "priority": "Medium",
+      "view": "Weekly Good Buy and improving RRG, yet annual Risk Off and VSA weekly Upthrust suggest caution.",
+      "evidence": "weekly Good Buy; ma18_position Above MA18 (+5.00%); rrg quadrant improving (rs_momentum 102.59); annual_signal Risk Off; vsa_weekly Upthrust (vol_ratio 2.585)."
     },
     {
       "symbol": "^CNXMETAL",
-      "priority": "Low",
-      "view": "Lagging sector; weekly signal \"Better Buy\" but MA18 below and RRG lagging with low RS momentum.",
-      "evidence": "Below MA18 daily (-2.70%); weekly distance to MA18 -5.74%; RRG lagging (RS 77.83); VSA weekly Stopping Volume."
-    },
-    {
-      "symbol": "COWZ",
-      "priority": "Low",
-      "view": "Weakening RRG and neutral volume; weekly \"Better Buy\" but below MA18.",
-      "evidence": "Above MA18 daily (+0.58%); weekly distance to MA18 -0.34%; RRG weakening (RS 99.64); VSA daily Neutral."
-    },
-    {
-      "symbol": "QMOM",
       "priority": "Medium",
-      "view": "Good weekly buy signal with strong distance to MA18, but RRG lagging and volume neutral.",
-      "evidence": "Above MA18 daily (+2.36%); weekly distance to MA18 -5.37%; RRG lagging (RS 95.06); VSA weekly Neutral."
+      "view": "Better Buy weekly despite price below MA18; lagging RRG and VSA Stopping Volume hint at possible accumulation.",
+      "evidence": "weekly Better Buy; ma18_position Below MA18 (-6.40%); rrg quadrant lagging (rs_momentum 77.83); vsa_weekly Stopping Volume (vol_ratio 4.219)."
     },
     {
-      "symbol": "IHI",
-      "priority": "High",
-      "view": "Strong leading momentum despite daily price below MA18.",
-      "evidence": "RRG leading, rs_momentum 118.19, weekly Good Buy, weekly ma18 above (+4.33%), annual Risk Off."
+      "symbol": "^CNXREALTY",
+      "priority": "Medium",
+      "view": "Weekly Good Buy with price above MA18, but weakening RRG and VSA Upthrust raise downside risk.",
+      "evidence": "weekly Good Buy; ma18_position Above MA18 (+7.95%); rrg quadrant weakening (rs_momentum 99.17); vsa_weekly Upthrust (vol_ratio 3.097)."
+    },
+    {
+      "symbol": "USMV",
+      "priority": "high",
+      "view": "Strong bullish bias.",
+      "evidence": "Daily Above MA18 (+0.85%); Weekly Above MA18 (+1.94%); Monthly/Annual Better Buy/Risk On; RRG leading with rs_momentum 108; VSA Daily No Demand (vol ratio 0.68)."
     },
     {
       "symbol": "XLP",
-      "priority": "High",
-      "view": "Top‑tier momentum with leading RRG and rs_momentum >115.",
-      "evidence": "RRG leading, rs_momentum 115.27, weekly Good Buy, daily ma18 above (+0.42%)."
+      "priority": "high",
+      "view": "Robust upside potential.",
+      "evidence": "Daily Above MA18 (+0.42%); Weekly Above MA18 (+5.34%); Monthly/Annual Good/Buy; RRG leading rs_momentum 115; VSA Daily Neutral (vol ratio 0.84)."
+    },
+    {
+      "symbol": "XLU",
+      "priority": "high",
+      "view": "Improving sector with solid momentum.",
+      "evidence": "Daily Above MA18 (+1.98%); Weekly Above MA18 (+4.24%); Monthly/Annual Good/Buy; RRG improving rs_momentum 112.7; VSA Daily Neutral (vol ratio 0.995)."
+    },
+    {
+      "symbol": "XLRE",
+      "priority": "high",
+      "view": "Leading momentum despite low daily distance.",
+      "evidence": "Daily Below MA18 (-0.07%); Weekly Above MA18 (+1.00%); Monthly Better Buy; RRG leading rs_momentum 107.4; VSA Daily No Demand (vol ratio 0.714)."
+    },
+    {
+      "symbol": "IHI",
+      "priority": "high",
+      "view": "Leading with strong weekly upside but annual Risk Off.",
+      "evidence": "Daily Below MA18 (-0.58%); Weekly Above MA18 (+4.33%); Monthly Better Buy; Annual Risk Off; RRG leading rs_momentum 118.2; VSA Daily Neutral (vol ratio 0.955)."
+    },
+    {
+      "symbol": "SPHB",
+      "priority": "medium",
+      "view": "Mixed signals; lagging RRG but weekly Risk On.",
+      "evidence": "Daily Above MA18 (+3.65%); Weekly Below MA18 (-5.77%); Monthly Good Buy; Annual Watch; RRG lagging rs_momentum 88.7; VSA Daily Neutral (vol ratio 0.829)."
+    },
+    {
+      "symbol": "XBI",
+      "priority": "medium",
+      "view": "Sector weakening despite strong weekly distance.",
+      "evidence": "Daily Above MA18 (+7.12%); Weekly Above MA18 (+5.37%); Monthly/Annual Good/Buy; RRG weakening rs_momentum 97.3; VSA Daily Neutral (vol ratio 0.78)."
+    },
+    {
+      "symbol": "XLK",
+      "priority": "medium",
+      "view": "Lagging momentum, potential pull‑back.",
+      "evidence": "Daily Above MA18 (+0.07%); Weekly Below MA18 (-10.42%); Monthly Good Buy; Annual Watch; RRG lagging rs_momentum 88.4; VSA Daily Neutral (vol ratio 0.763)."
+    },
+    {
+      "symbol": "SOXX",
+      "priority": "low",
+      "view": "Weak technical stance; lagging RRG and Risk Off annual.",
+      "evidence": "Daily Above MA18 (+0.42%); Weekly Below MA18 (‑184.8% likely anomaly); Monthly Good Buy; Annual Risk Off; RRG lagging rs_momentum 26.9; VSA Weekly Stopping Volume (vol ratio 2.628)."
+    },
+    {
+      "symbol": "PEJ",
+      "priority": "low",
+      "view": "Demand side weakness.",
+      "evidence": "Daily Above MA18 (+2.19%); Weekly Above MA18 (+4.73%); Monthly Better Buy; Annual Risk On; RRG leading rs_momentum 108.6; VSA Daily No Demand (vol ratio 0.451)."
     },
     {
       "symbol": "HERO.TO",
-      "priority": "high",
-      "view": "Strong bullish bias with leading RRG, highest weekly distance above MA18 (+7.20%) and VSA weekly strength coming in.",
-      "evidence": "RRG quadrant leading, rs_momentum 126.10; weekly ma18_position Above, distance_to_ma18_pct 7.20%; VSA weekly signal Strength Coming In, volume_ratio_20 1.505."
-    },
-    {
-      "symbol": "CIBR.TO",
-      "priority": "high",
-      "view": "Leading RRG, above MA18 on both daily and weekly, and VSA weekly buying pressure with high volume.",
-      "evidence": "RRG quadrant leading, rs_momentum 103.20; daily & weekly ma18_position Above, distance_to_ma18_pct 5.69% & 4.35%; VSA weekly Buying Pressure, volume_ratio_20 3.443."
-    },
-    {
-      "symbol": "XMC.TO",
-      "priority": "high",
-      "view": "Leading RRG, above MA18 daily & weekly, VSA weekly strength coming in.",
-      "evidence": "RRG quadrant leading, rs_momentum 104.64; weekly ma18_position Above, distance_to_ma18_pct 0.66%; VSA weekly Strength Coming In, volume_ratio_20 1.997."
+      "priority": "High",
+      "view": "Leading quadrant with the highest RS momentum (126.1) and weekly \"Better Buy\" while daily MA18 is above price, suggesting strong upside potential.",
+      "evidence": "RRG quadrant: leading; rs_momentum: 126.1043; weekly signal: Better Buy; daily_ma18: Above MA18"
     },
     {
       "symbol": "ZLB.TO",
-      "priority": "high",
-      "view": "Leading RRG with rs_momentum >113, weekly ma18 above, neutral VSA.",
-      "evidence": "RRG quadrant leading, rs_momentum 113.12; weekly ma18_position Above, distance_to_ma18_pct 3.65%; VSA daily neutral, volume_ratio_20 0.86."
-    },
-    {
-      "symbol": "XIU.TO",
-      "priority": "high",
-      "view": "Leading RRG, weekly ma18 below but distance modest, neutral VSA.",
-      "evidence": "RRG quadrant leading, rs_momentum 101.20; weekly ma18_position Below, distance_to_ma18_pct -0.94%; VSA daily neutral, volume_ratio_20 0.912."
+      "priority": "High",
+      "view": "Leading quadrant with strong RS momentum (113.1) and weekly \"Better Buy\"; price sits above MA18, reinforcing bullish bias.",
+      "evidence": "RRG quadrant: leading; rs_momentum: 113.1189; weekly signal: Better Buy; daily_ma18: Above MA18"
     },
     {
       "symbol": "TQSM.TO",
-      "priority": "medium",
-      "view": "Lagging RRG with selling pressure VSA, price just above daily MA18.",
-      "evidence": "RRG quadrant leading but rs_momentum 103.23; VSA daily Selling Pressure, volume_ratio_20 2.446; daily ma18_position Above, distance 0.16%."
+      "priority": "Medium",
+      "view": "Leading quadrant but daily VSA shows strong selling pressure (volume ratio 2.45) despite a Good Buy weekly signal.",
+      "evidence": "RRG quadrant: leading; rs_momentum: 103.232; weekly signal: Good Buy; vsa_daily signal: Selling Pressure; volume_ratio_20: 2.446"
     },
     {
-      "symbol": "XSU.TO",
-      "priority": "medium",
-      "view": "Lagging RRG, VSA daily No Demand, price modestly above MA18.",
-      "evidence": "RRG quadrant lagging, rs_momentum 97.76; VSA daily No Demand, volume_ratio_20 0.232; daily ma18_position Above, distance 1.50%."
+      "symbol": "DATA.TO",
+      "priority": "Medium",
+      "view": "Lagging quadrant with weekly \"Good Buy\"; VSA weekly indicates stopping volume (ratio 5.03), a possible warning of upcoming weakness.",
+      "evidence": "RRG quadrant: lagging; rs_momentum: 88.6977; weekly signal: Good Buy; vsa_weekly signal: Stopping Volume; volume_ratio_20: 5.028"
     },
     {
-      "symbol": "XIT.TO",
-      "priority": "Leading Strength",
-      "view": "Above MA18 daily, weekly Risk On, leading RRG quadrant, neutral VSA with solid volume.",
-      "evidence": "daily_ma18 Above MA18 (+2.059%); weekly signal Risk On, ma18 Above MA18 (+0.04%); rrg quadrant leading (RS 106.58); vsa_daily Neutral (vol_ratio 0.917)."
+      "symbol": "AIPO",
+      "priority": "Low",
+      "view": "Lagging quadrant with low RS momentum (81.9) and weekly \"Risk On\" but price far below MA18 (-10.6%), indicating weakness.",
+      "evidence": "RRG quadrant: lagging; rs_momentum: 81.9116; weekly signal: Risk On; daily_ma18: Below MA18; distance_to_ma18_pct: -10.6146"
+    },
+    {
+      "symbol": "ZJG.TO",
+      "priority": "Low",
+      "view": "Lagging quadrant with the lowest RS momentum (79.98) and weekly \"Good Buy\" but price is well below MA18 (-13.6%).",
+      "evidence": "RRG quadrant: lagging; rs_momentum: 79.9785; weekly signal: Good Buy; daily_ma18: Below MA18; distance_to_ma18_pct: -13.566"
     },
     {
       "symbol": "XST.TO",
-      "priority": "Leading Strength",
-      "view": "Above MA18 daily, weekly Good Buy, leading RRG, VSA shows upthrust with high volume.",
-      "evidence": "daily_ma18 Above MA18 (+0.019%); weekly Good Buy, ma18 Above MA18 (+5.02%); rrg leading (RS 119.22); vsa_weekly Upthrust (vol_ratio 3.044)."
+      "priority": "High",
+      "view": "Leading RRG (rs = 119.22) with a Good Buy weekly signal, price well above MA18, and an Upthrust VSA showing a high volume ratio (3.04) indicating strong upward momentum.",
+      "evidence": "weekly signal Good Buy; ma18_position Above MA18; distance_to_ma18_pct 5.02%; rrg quadrant leading; vsa_weekly Upthrust, volume_ratio_20 3.044"
     },
     {
       "symbol": "XUT.TO",
-      "priority": "Leading Strength",
-      "view": "Strongly above MA18 daily, weekly Good Buy, leading RRG, high volume support.",
-      "evidence": "daily_ma18 Above MA18 (+3.22%); weekly Good Buy, ma18 Above MA18 (+8.44%); rrg leading (RS 117.49); vsa_daily Neutral (vol_ratio 1.464)."
+      "priority": "High",
+      "view": "Leading RRG (rs = 117.49), Good Buy weekly, price far above MA18 and a pronounced Upthrust VSA (volume_ratio = 1.55) supporting continued upside.",
+      "evidence": "weekly signal Good Buy; ma18_position Above MA18; distance_to_ma18_pct 8.44%; rrg quadrant leading; vsa_weekly Upthrust, volume_ratio_20 1.547"
     },
     {
-      "symbol": "DBMF",
-      "priority": "Leading Strength",
-      "view": "Above MA18 daily, weekly Better Buy, leading RRG, neutral VSA.",
-      "evidence": "daily_ma18 Above MA18 (+1.187%); weekly Better Buy, ma18 Above MA18 (+0.56%); rrg leading (RS 104.66); vsa_daily Neutral (vol_ratio 1.289)."
+      "symbol": "RBOT",
+      "priority": "High",
+      "view": "Lagging RRG (rs = 6.76) with an extreme distance below MA18 (-744%), Risk Off annual signal and No Supply VSA, indicating severe weakness.",
+      "evidence": "weekly signal Watch; ma18_position Below MA18; distance_to_ma18_pct -3505%; rrg quadrant lagging; vsa_daily No Supply, volume_ratio_20 0.504; vsa_weekly No Supply, volume_ratio_20 0.089"
     },
     {
-      "symbol": "WSRI.TO",
-      "priority": "Leading Strength",
-      "view": "Above MA18 daily, weekly Better Buy, leading RRG, neutral VSA.",
-      "evidence": "daily_ma18 Above MA18 (+0.255%); weekly Better Buy, ma18 Above MA18 (+3.21%); rrg leading (RS 109.61); vsa_daily Neutral (vol_ratio 0.391)."
-    },
-    {
-      "symbol": "ZEQ.TO",
-      "priority": "Leading Strength",
-      "view": "Above MA18 daily, weekly Good Buy, leading RRG, neutral VSA.",
-      "evidence": "daily_ma18 Above MA18 (+1.20%); weekly Good Buy, ma18 Above MA18 (+2.20%); rrg leading (RS 105.05); vsa_daily Neutral (vol_ratio 1.128)."
+      "symbol": "MTRX",
+      "priority": "Medium",
+      "view": "Lagging RRG (rs = 86.11) and a Risk Off annual signal, yet weekly Risk On; price far below MA18 (-19.68%) and No Demand VSA suggest caution.",
+      "evidence": "weekly signal Risk On; ma18_position Below MA18; distance_to_ma18_pct -19.68%; rrg quadrant lagging; vsa_daily No Demand, volume_ratio_20 0.555"
     },
     {
       "symbol": "RING.TO",
-      "priority": "Improving Momentum",
-      "view": "Above MA18 daily, weekly Good Buy, improving RRG, neutral VSA.",
-      "evidence": "daily_ma18 Above MA18 (+1.51%); weekly Good Buy, ma18 Above MA18 (+5.42%); rrg improving (RS 119.14); vsa_daily Neutral (vol_ratio 0.668)."
+      "priority": "Medium",
+      "view": "Improving RRG (rs = 119.14) with Good Buy weekly, price modestly above MA18, neutral VSA and an annual Risk Off stance, indicating a potential defensive play.",
+      "evidence": "weekly signal Good Buy; ma18_position Above MA18; distance_to_ma18_pct 1.51%; rrg quadrant improving; annual_signal Risk Off; vsa_daily Neutral, volume_ratio_20 0.668"
     },
     {
-      "symbol": "XRE.TO",
-      "priority": "Improving Momentum",
-      "view": "Above MA18 daily, weekly Better Buy, improving RRG, neutral VSA.",
-      "evidence": "daily_ma18 Above MA18 (+1.06%); weekly Better Buy, ma18 Above MA18 (+0.67%); rrg improving (RS 108.84); vsa_daily Neutral (vol_ratio 0.537)."
+      "symbol": "XMA.TO",
+      "priority": "Medium",
+      "view": "Lagging RRG (rs = 84.11) and weekly Good Buy despite being below MA18; VSA shows No Demand with very low volume ratio (0.104), suggesting limited buying pressure.",
+      "evidence": "weekly signal Good Buy; ma18_position Below MA18; distance_to_ma18_pct -9.42%; rrg quadrant lagging; vsa_daily No Demand, volume_ratio_20 0.104"
     },
     {
-      "symbol": "MCSM.TO",
-      "priority": "Improving Momentum",
-      "view": "Above MA18 daily, weekly Good Buy, improving RRG, strong buying pressure on VSA.",
-      "evidence": "daily_ma18 Above MA18 (+2.62%); weekly Good Buy, ma18 Below MA18 (≈0%); rrg improving (RS 100.23); vsa_daily Buying Pressure (vol_ratio 5.98)."
+      "symbol": "DBMF",
+      "priority": "Medium",
+      "view": "Leading RRG (rs = 104.66) with Better Buy weekly, price above MA18 and neutral VSA, supporting a steady bullish outlook.",
+      "evidence": "weekly signal Better Buy; ma18_position Above MA18; distance_to_ma18_pct 0.56%; rrg quadrant leading; vsa_daily Neutral, volume_ratio_20 1.289"
     },
     {
-      "symbol": "EWU",
-      "priority": "High",
-      "view": "Leading RRG, RS momentum 101.1, weekly Good Buy, price 1.37% above MA18, neutral VSA.",
-      "evidence": "RRG quadrant leading; rs_momentum=101.1029; weekly signal Good Buy; daily_ma18_position=Above; vsa_weekly=Neutral"
+      "symbol": "ZEQ.TO",
+      "priority": "Medium",
+      "view": "Leading RRG (rs = 105.05) and Good Buy weekly, price comfortably above MA18, neutral VSA, reinforcing a positive bias.",
+      "evidence": "weekly signal Good Buy; ma18_position Above MA18; distance_to_ma18_pct 2.20%; rrg quadrant leading; vsa_daily Neutral, volume_ratio_20 1.128"
     },
     {
       "symbol": "HUTS.TO",
       "priority": "High",
-      "view": "Leading RRG, RS momentum 112.5, weekly Good Buy, price well above MA18 (4.0%).",
-      "evidence": "RRG quadrant leading; rs_momentum=112.5365; weekly signal Good Buy; daily_ma18_position=Above; vsa_weekly=Neutral"
-    },
-    {
-      "symbol": "CIF.TO",
-      "priority": "High",
-      "view": "Leading RRG, RS momentum 104.6, weekly Good Buy, price 3.55% above MA18.",
-      "evidence": "RRG quadrant leading; rs_momentum=104.5671; weekly signal Good Buy; daily_ma18_position=Above; vsa_weekly=Neutral"
+      "view": "Strong bullish case; leading quadrant, RS momentum 112.5, daily price 4% above MA18, weekly Good Buy above MA18.",
+      "evidence": "RRG leading, rs_momentum 112.5365; daily_ma18 Above, distance 4.0122%; weekly signal Good Buy, ma18_position Above; VSA daily Neutral, volume_ratio 0.336."
     },
     {
       "symbol": "HHL.TO",
       "priority": "High",
-      "view": "Leading RRG, RS momentum 111.4, weekly Good Buy, price 0.72% above MA18.",
-      "evidence": "RRG quadrant leading; rs_momentum=111.4237; weekly signal Good Buy; daily_ma18_position=Above; vsa_weekly=Neutral"
+      "view": "Very strong relative strength; leading quadrant, RS momentum 111.4, daily below MA18 but weekly Good Buy above MA18.",
+      "evidence": "RRG leading, rs_momentum 111.4237; daily_ma18 Below, distance -0.507%; weekly Good Buy, ma18_position Above; VSA daily Neutral, volume_ratio 0.716."
+    },
+    {
+      "symbol": "CGR.TO",
+      "priority": "High",
+      "view": "Leading‑quadrant strength with RS momentum 108.5 and weekly Better Buy despite daily price below MA18.",
+      "evidence": "RRG leading, rs_momentum 108.5244; daily_ma18 Below, distance -0.4432%; weekly Better Buy, ma18_position Above; VSA daily No Demand, volume_ratio 0.418."
+    },
+    {
+      "symbol": "CIF.TO",
+      "priority": "High",
+      "view": "Leading quadrant, RS momentum 104.6, weekly Good Buy above MA18 and daily price well above MA18.",
+      "evidence": "RRG leading, rs_momentum 104.5671; daily_ma18 Above, distance 3.5458%; weekly Good Buy, ma18_position Above; VSA daily Neutral, volume_ratio 0.444."
+    },
+    {
+      "symbol": "COMM.TO",
+      "priority": "High",
+      "view": "Leading quadrant, RS momentum 104.7, weekly Good Buy above MA18, daily price above MA18.",
+      "evidence": "RRG leading, rs_momentum 104.6889; daily_ma18 Above, distance 2.1674%; weekly Good Buy, ma18_position Above; VSA daily Unavailable."
+    },
+    {
+      "symbol": "EWU",
+      "priority": "Medium",
+      "view": "Leading quadrant with RS momentum 101.1, daily price above MA18, weekly Good Buy below MA18.",
+      "evidence": "RRG leading, rs_momentum 101.1029; daily_ma18 Above, distance 1.3711%; weekly Good Buy, ma18_position Below; VSA daily Neutral, volume_ratio 0.713."
     },
     {
       "symbol": "XAW.TO",
-      "priority": "High",
-      "view": "Leading RRG, RS momentum 100.25, weekly Better Buy, price 0.67% above MA18, VSA weekly neutral.",
-      "evidence": "RRG quadrant leading; rs_momentum=100.2521; weekly signal Better Buy; daily_ma18_position=Above; vsa_weekly=Neutral"
-    },
-    {
-      "symbol": "XEU.TO",
-      "priority": "High",
-      "view": "Leading RRG, RS momentum 100.56, weekly Better Buy, price just below MA18, neutral VSA.",
-      "evidence": "RRG quadrant leading; rs_momentum=100.559; weekly signal Better Buy; daily_ma18_position=Below; vsa_weekly=Neutral"
-    },
-    {
-      "symbol": "BBJP",
       "priority": "Medium",
-      "view": "Lagging RRG but strong RS momentum 97.6, weekly Good Buy, price 2.34% above MA18, VSA daily No Demand.",
-      "evidence": "RRG quadrant lagging; rs_momentum=97.6216; weekly signal Good Buy; daily_ma18_position=Above; vsa_daily=No Demand"
+      "view": "Leading quadrant, RS momentum 100.25, daily price above MA18, weekly Better Buy below MA18.",
+      "evidence": "RRG leading, rs_momentum 100.2521; daily_ma18 Above, distance 0.6715%; weekly Better Buy, ma18_position Below; VSA daily Neutral, volume_ratio 1.037."
     },
     {
-      "symbol": "EWA",
+      "symbol": "EWT",
       "priority": "Medium",
-      "view": "Lagging RRG, RS momentum 98.2, weekly Good Buy, price 1.63% above MA18, VSA daily No Demand.",
-      "evidence": "RRG quadrant lagging; rs_momentum=98.227; weekly signal Good Buy; daily_ma18_position=Above; vsa_daily=No Demand"
+      "view": "Lagging quadrant but extreme weekly distance (-12.9% below MA18) and Good Buy signal suggest upside potential.",
+      "evidence": "RRG lagging, rs_momentum 76.8938; daily_ma18 Above, distance 1.3094%; weekly Good Buy, ma18_position Below, distance -12.9187%; VSA weekly Stopping Volume, volume_ratio 2.289."
     },
     {
-      "symbol": "ARKF",
+      "symbol": "EWZ",
       "priority": "Medium",
-      "view": "Lagging RRG, RS momentum 96.9, weekly Good Buy, price 0.74% above MA18, VSA daily No Demand, weekly Strength Coming In.",
-      "evidence": "RRG quadrant lagging; rs_momentum=96.9197; weekly signal Good Buy; daily_ma18_position=Above; vsa_daily=No Demand; vsa_weekly=Strength Coming In"
+      "view": "Lagging quadrant, large weekly distance (-11.6% below MA18) with Good Buy weekly signal.",
+      "evidence": "RRG lagging, rs_momentum 96.4205; daily_ma18 Above, distance 2.8683%; weekly Good Buy, ma18_position Below, distance -11.5854%; VSA daily No Supply, volume_ratio 0.608."
     },
     {
-      "symbol": "AFK",
-      "priority": "Low",
-      "view": "Lagging RRG, RS momentum 87.5, weekly Good Buy but daily below MA18 and VSA Upthrust indicating short‑term pressure.",
-      "evidence": "RRG quadrant lagging; rs_momentum=87.4898; weekly signal Good Buy; daily_ma18_position=Below; vsa_daily=Upthrust"
-    },
-    {
-      "symbol": "STPL.TO",
-      "priority": "High",
-      "view": "Leading RRG quadrant, high RS momentum (113.1) and weekly Good Buy above MA18 indicate strong upside.",
-      "evidence": "RRG: leading, rs_momentum 113.08; Weekly: Good Buy, ma18_position Above, distance_to_ma18_pct 4.46%; VSA daily: No Demand, volume_ratio_20 0.13"
+      "symbol": "IPAY",
+      "priority": "high",
+      "view": "Leading RRG quadrant, daily price above MA18, weekly Good Buy, neutral VSA.",
+      "evidence": "RRG leading; daily MA18 above; weekly signal Good Buy; volume ratio low (0.548)."
     },
     {
       "symbol": "CWW.TO",
-      "priority": "High",
-      "view": "Leading RRG with RS momentum 110.2 and weekly Better Buy above MA18 suggest continued strength.",
-      "evidence": "RRG: leading, rs_momentum 110.23; Weekly: Better Buy, ma18_position Above, distance_to_ma18_pct 3.71%; VSA daily: No Demand, volume_ratio_20 0.518"
+      "priority": "high",
+      "view": "Leading RRG, daily above MA18, weekly Better Buy, no‑demand VSA.",
+      "evidence": "RRG leading; daily MA18 above; weekly signal Better Buy; VSA daily No Demand (0.518)."
     },
     {
-      "symbol": "NASA",
-      "priority": "High",
-      "view": "Improving RRG quadrant and strong weekly Risk On signal point to potential upside despite being a watch on annual.",
-      "evidence": "RRG: improving, rs_momentum 110.61; Weekly: Risk On, ma18_position Below, distance_to_ma18_pct -9.28%; VSA daily: No Demand, volume_ratio_20 0.606"
+      "symbol": "BNDX",
+      "priority": "high",
+      "view": "Only bond in leading quadrant, daily just above MA18, weekly Better Buy.",
+      "evidence": "RRG leading; daily MA18 above (+0.022%); weekly signal Better Buy; neutral VSA."
     },
     {
       "symbol": "GRID",
-      "priority": "Medium",
-      "view": "Lagging RRG with upthrust volume (ratio 2.97) and weekly Good Buy below MA18 may signal a short‑term pullback risk.",
-      "evidence": "RRG: lagging, rs_momentum 89.94; Weekly: Good Buy, ma18_position Below, distance_to_ma18_pct -6.06%; VSA daily: Upthrust, volume_ratio_20 2.971"
+      "priority": "medium",
+      "view": "Lagging RRG, daily above MA18, weekly Good Buy, strong upthrust VSA.",
+      "evidence": "RRG lagging; daily MA18 above; weekly Good Buy; VSA daily Upthrust (vol ratio 2.971)."
     },
     {
       "symbol": "BOTZ",
-      "priority": "Medium",
-      "view": "Lagging RRG, risk‑off annual stance, but weekly Good Buy far below MA18 could indicate oversold condition.",
-      "evidence": "RRG: lagging, rs_momentum 92.61; Weekly: Good Buy, ma18_position Below, distance_to_ma18_pct -8.67%; VSA daily: Neutral, volume_ratio_20 0.946"
+      "priority": "medium",
+      "view": "Lagging RRG, daily above MA18, weekly Good Buy, large negative distance to MA18 suggests price may seek support.",
+      "evidence": "RRG lagging; daily MA18 above; weekly Good Buy; weekly distance to MA18 -8.67%."
+    },
+    {
+      "symbol": "NASA",
+      "priority": "medium",
+      "view": "Improving RRG, daily above MA18, weekly Risk On signal, strong distance to pivot.",
+      "evidence": "RRG improving; daily MA18 above; weekly signal Risk On; distance to pivot +1.99%."
     },
     {
       "symbol": "HYG",
-      "priority": "Medium",
-      "view": "Bond with weakening RRG quadrant but weekly Better Buy below MA18 and annual Good Buy suggest relative value appeal.",
-      "evidence": "RRG: weakening, rs_momentum 96.32; Weekly: Better Buy, ma18_position Below, distance_to_ma18_pct -2.02%; VSA daily: Neutral, volume_ratio_20 0.82"
-    },
-    {
-      "symbol": "PFF",
-      "priority": "Medium",
-      "view": "Lagging RRG yet weekly Good Buy below MA18 and strength‑coming‑in volume (1.63) highlight potential upside in preferred‑stock sector.",
-      "evidence": "RRG: lagging, rs_momentum 91.27; Weekly: Good Buy, ma18_position Below, distance_to_ma18_pct -4.69%; VSA weekly: Strength Coming In, volume_ratio_20 1.632"
-    },
-    {
-      "symbol": "SRVR",
-      "priority": "Low",
-      "view": "Daily price below MA18 and weekly Good Buy below MA18 show weakness, but RRG lagging and neutral volume keep outlook cautious.",
-      "evidence": "RRG: lagging, rs_momentum 93.13; Daily MA18: Below, distance -0.98%; Weekly: Good Buy, ma18_position Below, distance_to_ma18_pct -7.64%; VSA daily: No Demand, volume_ratio_20 0.6"
-    },
-    {
-      "symbol": "ETH-USD",
       "priority": "low",
-      "view": "Short‑term bearish as price sits well below MA18 and RRG is lagging, but monthly signal is a Good Buy, creating mixed evidence.",
-      "evidence": "daily MA18 below (-3.39%), weekly MA18 below (-35.63%), RRG lagging (rs_momentum 92.58), monthly Good Buy, annual Risk Off, VSA neutral"
+      "view": "Bond in weakening quadrant, daily below MA18, weekly Better Buy.",
+      "evidence": "RRG weakening; daily MA18 below; weekly Better Buy; neutral VSA."
+    },
+    {
+      "symbol": "ZCS.TO",
+      "priority": "low",
+      "view": "Bond weakening, daily below MA18, VSA shows No Supply.",
+      "evidence": "RRG weakening; daily MA18 below; VSA daily No Supply (vol ratio 0.557)."
     },
     {
       "symbol": "CGL.TO",
-      "priority": "high",
-      "view": "Strong bullish case: buying pressure, improving RRG quadrant and rs_momentum above 100, despite price below MA18.",
-      "evidence": "daily MA18 below (-2.45%), weekly Good Buy, monthly Good Buy, annual Risk Off, RRG improving (rs_momentum 101.66), VSA daily Buying Pressure (vol ratio 1.969)"
+      "priority": "High",
+      "view": "Strong bullish bias: weekly Good Buy, monthly Good Buy, improving RRG and daily Buying Pressure VSA.",
+      "evidence": "weekly Good Buy; monthly Good Buy; RRG improving; VSA daily Buying Pressure"
+    },
+    {
+      "symbol": "ETH-USD",
+      "priority": "Medium",
+      "view": "Mixed outlook: weekly Watch and lagging RRG offset monthly Good Buy; daily below MA18 and neutral VSA.",
+      "evidence": "weekly Watch; monthly Good Buy; RRG lagging; daily below MA18; VSA neutral"
     },
     {
       "symbol": "GOLDBEES.NS",
-      "priority": "medium",
-      "view": "Mixed signals: weekly buying pressure and Good Buy signal contrast with weakening RRG and low momentum.",
-      "evidence": "daily MA18 below (-4.49%), weekly Good Buy, monthly Good Buy, annual Watch, RRG weakening (rs_momentum 94.21), VSA weekly Buying Pressure (vol ratio 2.047)"
+      "priority": "Medium",
+      "view": "Bullish weekly and monthly signals but weakening RRG and very low daily volume (No Supply) suggest caution.",
+      "evidence": "weekly Good Buy; monthly Good Buy; RRG weakening; VSA daily No Supply"
     },
     {
       "symbol": "SVR.TO",
-      "priority": "high",
-      "view": "Bullish outlook supported by leading RRG, high rs_momentum, and strength‑coming‑in volume, though price is far below MA18.",
-      "evidence": "daily MA18 below (-2.51%), weekly Risk On, monthly Good Buy, annual Risk Off, RRG leading (rs_momentum 103.52), VSA weekly Strength Coming In (vol ratio 1.877)"
+      "priority": "Medium",
+      "view": "Contrasting signals: weekly Risk On and leading RRG with Strength Coming In VSA, yet daily below MA18 and No Demand VSA daily.",
+      "evidence": "weekly Risk On; RRG leading; VSA weekly Strength Coming In; daily below MA18; VSA daily No Demand"
     },
     {
       "symbol": "XGD.TO",
-      "priority": "medium",
-      "view": "Neutral to slightly bullish: daily price above MA18 but weekly price below, with weakening RRG and neutral VSA.",
-      "evidence": "daily MA18 above (+1.27%), weekly Good Buy, monthly Good Buy, annual Watch, RRG weakening (rs_momentum 96.85), VSA neutral"
+      "priority": "Low",
+      "view": "Daily above MA18 is a positive outlier, but weekly Good Buy, weakening RRG and neutral VSA indicate limited upside.",
+      "evidence": "daily above MA18; weekly Good Buy; RRG weakening; VSA neutral"
     }
   ],
   "limited_data_analysis": [
     {
-      "symbol": "^NSEI",
-      "view": "Bullish weekly and monthly signals with price above MA18, but no RRG data limits momentum assessment.",
-      "available_evidence": [
-        "close",
-        "daily_ma18",
-        "weekly",
-        "monthly_signal",
-        "annual_signal",
-        "vsa_daily",
-        "vsa_weekly"
-      ],
-      "limitations": [
-        "RRG"
-      ]
-    },
-    {
-      "symbol": "^GSPC",
-      "view": "Mixed: weekly signal Better Buy but weekly MA18 below price; annual Risk On suggests upside, yet lack of RRG.",
-      "available_evidence": [
-        "close",
-        "daily_ma18",
-        "weekly",
-        "monthly_signal",
-        "annual_signal",
-        "vsa_daily",
-        "vsa_weekly"
-      ],
-      "limitations": [
-        "RRG"
-      ]
-    },
-    {
-      "symbol": "XIC.TO",
-      "view": "Bullish weekly Good Buy despite weekly MA18 below price; VSA weekly shows Strength Coming In.",
-      "available_evidence": [
-        "close",
-        "daily_ma18",
-        "weekly",
-        "monthly_signal",
-        "annual_signal",
-        "vsa_daily",
-        "vsa_weekly"
-      ],
-      "limitations": [
-        "RRG"
-      ]
-    },
-    {
-      "symbol": "XEF.TO",
-      "view": "Positive weekly Better Buy with volume ratios indicating low demand; annual Risk On supports upside.",
-      "available_evidence": [
-        "close",
-        "daily_ma18",
-        "weekly",
-        "monthly_signal",
-        "annual_signal",
-        "vsa_daily",
-        "vsa_weekly"
-      ],
-      "limitations": [
-        "RRG"
-      ]
-    },
-    {
-      "symbol": "TLT",
-      "view": "Bond index shows Better Buy weekly but price below MA18 and annual Risk Off, indicating caution.",
-      "available_evidence": [
-        "close",
-        "daily_ma18",
-        "weekly",
-        "monthly_signal",
-        "annual_signal",
-        "vsa_daily",
-        "vsa_weekly"
-      ],
-      "limitations": [
-        "RRG"
-      ]
-    },
-    {
-      "symbol": "DBA",
-      "view": "Better Buy weekly with price above MA18 daily; annual Watch adds uncertainty.",
-      "available_evidence": [
-        "close",
-        "daily_ma18",
-        "weekly",
-        "monthly_signal",
-        "annual_signal",
-        "vsa_daily",
-        "vsa_weekly"
-      ],
-      "limitations": [
-        "RRG"
-      ]
-    },
-    {
       "symbol": "BATT",
-      "view": "Weekly and monthly Good Buy signals clash with a daily MA above MA18 and an annual Risk Off stance, yielding mixed bullish bias tempered by overall risk aversion.",
+      "view": "Weekly Good Buy with price near pivot despite being 17.7% below weekly MA18; annual Risk Off adds a defensive backdrop.",
       "available_evidence": [
         "close",
         "daily_ma18",
@@ -517,7 +421,7 @@
     },
     {
       "symbol": "COW.TO",
-      "view": "Better Buy weekly/monthly with daily MA below MA18, but an upthrust VSA daily suggests potential downside pressure; overall mixed.",
+      "view": "Weekly Better Buy and monthly Better Buy, but daily Upthrust VSA and high volume ratio suggest short‑term pressure.",
       "available_evidence": [
         "close",
         "daily_ma18",
@@ -533,7 +437,7 @@
     },
     {
       "symbol": "HYDR",
-      "view": "Daily MA above MA18 contrasts with a weekly Risk On signal and weekly MA below, producing a bearish tilt despite neutral VSA.",
+      "view": "Weekly Risk On and monthly Risk On while price sits 10.9% below weekly MA18; VSA neutral, creating uncertainty.",
       "available_evidence": [
         "close",
         "daily_ma18",
@@ -549,7 +453,7 @@
     },
     {
       "symbol": "LIT",
-      "view": "Good Buy weekly and Better Buy monthly offset a daily MA below MA18 and an annual Risk Off label; signals are mixed with slight bullish lean.",
+      "view": "Weekly Good Buy with price 17.35% below weekly MA18 and annual Risk Off, indicating upside potential.",
       "available_evidence": [
         "close",
         "daily_ma18",
@@ -565,7 +469,7 @@
     },
     {
       "symbol": "NLR",
-      "view": "Weekly Risk On and MA below MA18 oppose a daily MA above MA18 and a monthly Good Buy, resulting in mixed but leaning bearish sentiment.",
+      "view": "Weekly Risk On but monthly Good Buy and annual Risk Off; price 19.14% below weekly MA18 creates upside bias.",
       "available_evidence": [
         "close",
         "daily_ma18",
@@ -581,7 +485,7 @@
     },
     {
       "symbol": "SETM",
-      "view": "Weekly Risk On is mitigated by a Buying Pressure VSA weekly and a Good Buy monthly; daily MA above MA18 adds bullish support despite overall risk‑off backdrop.",
+      "view": "Weekly Risk On yet VSA weekly Buying Pressure and annual Risk Off; price 25.28% below weekly MA18 suggests strong upside.",
       "available_evidence": [
         "close",
         "daily_ma18",
@@ -2451,29 +2355,6 @@
       "adverse_alignment": false
     },
     {
-      "symbol": "^CNXPSUBANK",
-      "group": "India Markets",
-      "region": "India",
-      "timeframe": "daily",
-      "evidence_score": 3,
-      "available_dimensions": 4,
-      "dimensions": {
-        "trend": 1,
-        "technical_signal": 1,
-        "relative_rotation": 1,
-        "volume_spread": 0
-      },
-      "evidence": [
-        "Daily MA18: Above MA18",
-        "Daily signal: Risk On",
-        "Daily price RRG: leading",
-        "Daily VSA: Neutral"
-      ],
-      "limitations": [],
-      "standout": false,
-      "adverse_alignment": false
-    },
-    {
       "symbol": "NG=F",
       "group": "Commodities & Alternatives",
       "region": "Commodities & Alternatives",
@@ -2560,6 +2441,29 @@
         "Daily signal: Risk On",
         "Daily price RRG: improving",
         "Daily VSA: No Demand"
+      ],
+      "limitations": [],
+      "standout": false,
+      "adverse_alignment": false
+    },
+    {
+      "symbol": "CONSUMBEES.NS",
+      "group": "India Markets",
+      "region": "India",
+      "timeframe": "daily",
+      "evidence_score": 2,
+      "available_dimensions": 4,
+      "dimensions": {
+        "trend": 1,
+        "technical_signal": 1,
+        "relative_rotation": -1,
+        "volume_spread": 1
+      },
+      "evidence": [
+        "Daily MA18: Above MA18",
+        "Daily signal: Risk On",
+        "Daily price RRG: lagging",
+        "Daily VSA: No Supply"
       ],
       "limitations": [],
       "standout": false,
@@ -2790,29 +2694,6 @@
         "Daily signal: Risk On",
         "Daily price RRG: improving",
         "Daily VSA: No Demand"
-      ],
-      "limitations": [],
-      "standout": false,
-      "adverse_alignment": false
-    },
-    {
-      "symbol": "TNIDETF.NS",
-      "group": "India Markets",
-      "region": "India",
-      "timeframe": "daily",
-      "evidence_score": 2,
-      "available_dimensions": 4,
-      "dimensions": {
-        "trend": 1,
-        "technical_signal": 1,
-        "relative_rotation": -1,
-        "volume_spread": 1
-      },
-      "evidence": [
-        "Daily MA18: Above MA18",
-        "Daily signal: Good Buy",
-        "Daily price RRG: lagging",
-        "Daily VSA: No Supply"
       ],
       "limitations": [],
       "standout": false,
@@ -4376,7 +4257,7 @@
       },
       "evidence": [
         "Weekly MA18: Above MA18",
-        "Weekly signal: Better Buy",
+        "Weekly signal: Good Buy",
         "Weekly price RRG: leading",
         "Weekly VSA: Neutral"
       ],
@@ -4721,7 +4602,7 @@
       },
       "evidence": [
         "Weekly MA18: Above MA18",
-        "Weekly signal: Better Buy",
+        "Weekly signal: Good Buy",
         "Weekly price RRG: improving",
         "Weekly VSA: Upthrust"
       ],
@@ -4835,7 +4716,7 @@
       },
       "evidence": [
         "Weekly MA18: Above MA18",
-        "Weekly signal: Better Buy",
+        "Weekly signal: Good Buy",
         "Weekly VSA: Neutral"
       ],
       "limitations": [
@@ -5005,11 +4886,11 @@
       "group": "India Markets",
       "region": "India",
       "instrument_count": 42,
-      "daily_above_ma18_count": 32,
+      "daily_above_ma18_count": 31,
       "weekly_above_ma18_count": 37,
-      "daily_eligible_count": 22,
+      "daily_eligible_count": 21,
       "weekly_eligible_count": 13,
-      "daily_score_mean": 1.67,
+      "daily_score_mean": 1.62,
       "weekly_score_mean": 1.14,
       "daily_rrg_distribution": {
         "lagging": 25,

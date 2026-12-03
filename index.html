@@ -404,5 +404,8 @@ async function init(){try{
  setUpdated();buildStrip();render();
  }catch(e){document.getElementById('app').innerHTML=`<div class="err"><b>Unable to load a validated MarketPulse snapshot.</b><br>${esc(e.message)}<br><br>Check the published JSON feeds and validation report before using this dashboard.</div>`}}
 
+
+// Start loading and rendering the MarketPulse dashboard.
+init();
 </script>
 </body></html>

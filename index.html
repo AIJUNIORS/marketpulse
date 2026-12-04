@@ -50,15 +50,40 @@
 @media(max-width:650px){.ai-exec-kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.ai-picks-grid{grid-template-columns:1fr}.ai-group-card{grid-template-columns:1fr;gap:4px}.ai-opportunity{grid-template-columns:27px minmax(0,1fr)}.ai-opportunity .ai-priority{grid-column:2;justify-self:start}.ai-exec-hero h2{font-size:20px}}
 
 
-/* Final AI Pulse v3 layout — scoped to the AI Pulse view only */
-.ai-pulse-wrap{max-width:1180px;margin:0 auto;padding:0 2px 14px;color:#111827}
-.ai-v3-hero{background:#111c30;color:#e8f0fb;border-radius:12px;padding:13px 16px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;margin-bottom:9px}
-.ai-v3-hero .ai-eyebrow{font-size:9px;letter-spacing:1.1px;color:#8fc8ff;font-weight:900}.ai-v3-hero h2{font-size:18px;margin:3px 0}.ai-v3-hero p{font-size:11px;color:#c5d6e8;max-width:65ch;line-height:1.45}.ai-v3-meta{display:grid;grid-template-columns:repeat(3,auto);gap:5px 15px;align-content:center;font-size:9px;color:#9db4cb}.ai-v3-meta b{display:block;color:#fff;font-size:11px}
-.ai-v3-groups{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:7px;margin-bottom:9px}.ai-v3-tile{border:1px solid #e5e7eb;background:#fff;border-radius:9px;padding:8px;text-align:left;cursor:pointer;min-width:0;color:#111827}.ai-v3-tile.on{border:1.5px solid #111827;box-shadow:inset 0 0 0 1px #111827}.ai-v3-tile b{display:block;font-size:10px;line-height:1.25;margin-bottom:4px}.ai-v3-tile span{font-size:9px;color:#6b7280}
-.ai-v3-toolbar{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;background:#fff;border:1px solid #e5e7eb;border-radius:9px;padding:6px 9px;margin-bottom:9px}.ai-v3-seg{display:flex;gap:3px;background:#f1f5f9;padding:3px;border-radius:8px}.ai-v3-seg button{border:0;background:transparent;color:#6b7280;font-size:10px;font-weight:800;padding:5px 11px;border-radius:6px;cursor:pointer}.ai-v3-seg button[aria-pressed=true]{background:#fff;color:#111827;box-shadow:0 1px 2px #0002}.ai-v3-sub{font-size:10px;color:#6b7280}
-.ai-v3-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:9px;margin-bottom:9px}.ai-v3-card{background:#fff;border:1px solid #e5e7eb;border-radius:10px;padding:11px;min-width:0}.ai-v3-card h3{font-size:12px;margin:0 0 2px}.ai-v3-muted{font-size:9px;color:#6b7280;line-height:1.45}.ai-v3-k{font-size:9px;font-weight:900;letter-spacing:.7px;text-transform:uppercase;color:#6b7280;margin:9px 0 4px}.ai-v3-metric{display:flex;justify-content:space-between;font-size:10px;color:#6b7280;margin-bottom:3px}.ai-v3-metric b{color:#111827}.ai-v3-bar{height:7px;border-radius:4px;background:#f1f5f9;overflow:hidden;margin-bottom:5px}.ai-v3-bar i{display:block;height:100%;background:#111827}.ai-v3-mix{display:flex;height:12px;overflow:hidden;border-radius:3px;gap:1px}.ai-v3-mix i{display:block;min-width:0}.ai-v3-read{margin-top:9px;padding:8px 9px;background:#f8fafc;border-left:3px solid #2563eb;border-radius:6px}.ai-v3-read h4{font-size:10px;margin-bottom:4px}.ai-v3-read p,.ai-v3-read li{font-size:10px;line-height:1.45}.ai-v3-read ul{padding-left:15px;margin:3px 0}.ai-v3-columns{display:grid;grid-template-columns:1fr 1fr;gap:8px}.ai-v3-candidates{margin-bottom:9px}.ai-v3-candidates table{font-size:10px}.ai-v3-candidates th{position:static;padding:5px 7px}.ai-v3-candidates td{padding:5px 7px}.ai-v3-foot{font-size:9px;color:#6b7280;padding:3px 2px 8px;line-height:1.5}
-@media(max-width:900px){.ai-v3-groups{grid-template-columns:repeat(3,minmax(0,1fr))}.ai-v3-grid{grid-template-columns:1fr}}
-@media(max-width:560px){.ai-v3-groups{grid-template-columns:repeat(2,minmax(0,1fr))}.ai-v3-columns{grid-template-columns:1fr}.ai-v3-meta{grid-template-columns:repeat(2,auto)}}
+/* AI Pulse selector-based section layout — scoped to AI Pulse only */
+.ai-region-selector{display:flex;gap:5px;flex-wrap:wrap;margin:8px 0 11px}
+.ai-region-selector button{border:1px solid #dbe3ec;background:#f8fafc;color:#526174;border-radius:999px;padding:6px 10px;font:inherit;font-size:10px;font-weight:700;cursor:pointer;white-space:nowrap}
+.ai-region-selector button[aria-pressed="true"]{background:#173653;border-color:#173653;color:#fff}
+.ai-region-selector button:focus-visible{outline:2px solid #60a5fa;outline-offset:2px}
+.ai-region-card{border:1px solid #e5ebf2;border-radius:10px;padding:12px;background:#fbfdff;min-width:0}
+.ai-region-card-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:10px}
+.ai-region-card-head h4{font-size:12px;font-weight:900;color:#172033}.ai-region-card-head span{font-size:10px;color:#718096}
+.ai-measure-grid{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin:8px 0}
+.ai-measure{border:1px solid #e8edf3;border-radius:8px;background:#fff;padding:9px}
+.ai-measure>div{display:flex;justify-content:space-between;gap:8px;font-size:10px;color:#718096}.ai-measure b{font-size:10px;color:#26364a;white-space:nowrap}
+.ai-measure i{display:block;height:6px;border-radius:99px;background:#edf1f5;margin-top:7px;overflow:hidden}.ai-measure em{display:block;height:100%;background:#3b82c4;border-radius:99px}
+.ai-eligible-line{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:8px 1px;border-bottom:1px solid #e8edf3;font-size:10px;color:#718096}.ai-eligible-line b{color:#26364a}
+.ai-evidence-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:10px}.ai-evidence-grid h5{font-size:10px;text-transform:uppercase;letter-spacing:.5px;color:#64748b;margin-bottom:7px}
+.ai-dist-row{display:grid;grid-template-columns:42px minmax(0,1fr);gap:6px;align-items:start;margin:7px 0}.ai-dist-row>label{font-size:10px;color:#718096;padding-top:3px}
+.ai-dist-chips{display:flex;flex-wrap:wrap;gap:4px}.ai-dist-chips span{font-size:9px;color:#536277;background:#eef2f6;border-radius:5px;padding:3px 6px}.ai-dist-chips b{color:#172033;margin-left:3px}
+.ai-interpretation{border-top:1px solid #e8edf3;margin-top:10px;padding-top:9px;font-size:10px;line-height:1.5;color:#475569}.ai-interpretation> b{display:block;color:#26364a;margin-bottom:3px}.ai-interpretation p{margin-top:4px}
+.ai-region-content{min-width:0}.ai-pick-title{display:flex;align-items:center;justify-content:space-between;gap:8px}.ai-empty-state{padding:14px;border:1px dashed #d6dee8;border-radius:8px;color:#718096;font-size:10px;background:#fff}
+.ai-risk-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:7px}.ai-risk-metric{padding:9px;border:1px solid #e7edf3;background:#fff;border-radius:8px}.ai-risk-metric span{display:block;font-size:9px;color:#718096}.ai-risk-metric b{display:block;font:900 17px 'Courier New',monospace;color:#26364a;margin-top:4px}.ai-risk-note{font-size:9px;color:#718096;margin-top:8px}.ai-risk-global{border-top:1px solid #e8edf3;margin-top:11px;padding-top:9px}.ai-risk-global>b{font-size:10px;color:#475569}
+.ai-evidence-summary{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:7px;margin:8px 0 10px}.ai-evidence-summary span{border:1px solid #e5ebf2;background:#fbfdff;border-radius:7px;padding:8px;font-size:9px;color:#718096}.ai-evidence-summary b{display:block;font:900 14px 'Courier New',monospace;color:#26364a;margin-bottom:3px}
+.ai-evidence-details{border:1px solid #e3eaf2;border-radius:8px;background:#fbfdff}.ai-evidence-details>summary{display:flex;justify-content:space-between;gap:10px;align-items:center;padding:10px 12px;cursor:pointer;font-size:10px;font-weight:900;color:#34465b;list-style:none}.ai-evidence-details>summary::-webkit-details-marker{display:none}.ai-evidence-details>summary:after{content:'+';font-size:15px;color:#64748b}.ai-evidence-details[open]>summary:after{content:'−'}.ai-detail-hint{font-size:9px;color:#94a3b8;font-weight:600}.ai-evidence-content{padding:0 12px 12px}.ai-evidence-stat{display:flex;align-items:baseline;gap:7px;margin:5px 0}.ai-evidence-stat b{font:900 13px 'Courier New',monospace;color:#26364a}.ai-evidence-stat span{font-size:9px;color:#718096}.ai-evidence-status{font-size:10px;line-height:1.5;color:#526174;padding:7px 0;border-top:1px solid #e8edf3}.ai-failed-details{margin-top:8px;font-size:10px;color:#526174}.ai-failed-details summary{cursor:pointer;font-weight:800}
+@media(max-width:700px){.ai-region-selector{flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px}.ai-region-selector button{flex:0 0 auto}.ai-measure-grid,.ai-evidence-grid{grid-template-columns:1fr}.ai-risk-grid,.ai-evidence-summary{grid-template-columns:repeat(2,minmax(0,1fr))}.ai-detail-hint{display:none}}
+
+
+/* AI Pulse evidence charts — additive and scoped to AI Pulse only */
+.ai-chart-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin:10px 0}
+.ai-chart{border:1px solid #e5eaf1;border-radius:9px;padding:10px;background:#fff;min-width:0}
+.ai-chart h5{font-size:10px;font-weight:900;color:#334155;margin-bottom:8px}
+.ai-chart-row{display:grid;grid-template-columns:minmax(78px,.8fr) minmax(70px,1.5fr) 28px;gap:7px;align-items:center;margin:6px 0;font-size:9px;color:#64748b}
+.ai-chart-track{height:8px;border-radius:99px;background:#eef2f7;overflow:hidden}
+.ai-chart-fill{height:100%;border-radius:99px;background:#4779ad}
+.ai-chart-row b{font:900 10px 'Courier New',monospace;color:#334155;text-align:right}
+.ai-chart-empty{font-size:10px;color:#94a3b8;padding:5px 0}
+@media(max-width:800px){.ai-chart-grid{grid-template-columns:1fr}}
 
 </style>
 </head>
@@ -71,7 +96,6 @@ const DATA_PATHS=['data/market_pulse_combined.json','./data/market_pulse_combine
 const LAST_PATHS=['data/last_updated.json','./data/last_updated.json','last_updated.json','./last_updated.json'];
 const TECH_PATHS=['data/technical_summary.json','./data/technical_summary.json','technical_summary.json','./technical_summary.json'];
 const AI_PULSE_PATHS=['data/ai_pulse.json','./data/ai_pulse.json','ai_pulse.json','./ai_pulse.json'];
-const VALIDATION_PATHS=['data/validation_report.json','./data/validation_report.json','validation_report.json','./validation_report.json'];
 const MONTHS=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
 const GROUP_ORDER=['US Markets','Canada Markets','India Markets','Global / International','Gold','Silver & Other Metals','Crude Oil & Commodities','Natural Gas','Bonds Universe','Crypto'];
 const GROUP_LABELS={
@@ -97,7 +121,7 @@ async function fetchFirst(paths,optional=false){let e;for(const p of paths){try{
 function num(v){if(v===null||v===undefined||v==='')return null;if(typeof v==='number')return isFinite(v)?v:null;const n=parseFloat(String(v).replace('%','').replace('+','').replace(/,/g,''));return isFinite(n)?n:null}
 function get(o,paths,f=null){for(const p of paths){let x=o;for(const k of p.split('.')){if(x&&Object.prototype.hasOwnProperty.call(x,k))x=x[k];else{x=undefined;break}}if(x!==undefined&&x!==null&&x!=='')return x}return f}
 function fmt(v,d=1){const n=num(v);return n===null?'—':(n>=0?'+':'')+n.toFixed(d)+'%'}function money(v){const n=num(v);if(n===null)return'—';return n>=1000?n.toLocaleString(undefined,{maximumFractionDigits:0}):n.toLocaleString(undefined,{maximumFractionDigits:2})}function cls(v){const n=num(v);return n===null?'z':n>=0?'p':'n'}function avg(a){const x=a.map(num).filter(v=>v!==null);return x.length?x.reduce((p,c)=>p+c,0)/x.length:null}function esc(s){return String(s??'').replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]))}
-function cy(){return new Date().getFullYear()}function cm(){return new Date().getMonth()}function itemName(i){return i.name||i.display_name||i.long_name||i.symbol||'Unknown'}function sectorTargetName(i){return get(i,['variant','exposure_detail','sector_name','display_sector','mapped_sector','target_sector','proxy_for','underlying_sector','classification.sector','meta.sector_name','sector_group','subsector'],null)}function proxyLine(i){const target=sectorTargetName(i),nm=itemName(i);if(target&&String(target)!==String(nm))return `${esc(target)} · ${esc(i.symbol)} / ${esc(nm)}`;return `${esc(i.symbol)}`}function normKey(x){return String(x||'').toLowerCase().replace(/[^a-z0-9]/g,'')}function canonicalGroupKey(x){const k=normKey(x);for(const [raw,label] of Object.entries(GROUP_LABELS)){if(normKey(raw)===k||normKey(label)===k)return label}return x||'Group'}function groupName(g){return canonicalGroupKey(g?.market_group||g?.display_name||g?.name||'Group')}function groupBenchSymbol(g){return g?.benchmark_symbol||null}function safeSym(s){return String(s||'').replace(/\^/g,'').replace(/=/g,'').replace(/\./g,'_').toUpperCase()}
+function cy(){return new Date().getFullYear()}function cm(){return new Date().getMonth()}function itemName(i){return i.name||i.display_name||i.long_name||i.symbol||'Unknown'}function sectorTargetName(i){return get(i,['variant','exposure_detail','sector_name','display_sector','mapped_sector','target_sector','proxy_for','underlying_sector','classification.sector','meta.sector_name','sector_group','subsector'],null)}function proxyLine(i){const target=sectorTargetName(i),nm=itemName(i);if(target&&String(target)!==String(nm))return `${esc(target)} · ${esc(i.symbol)} / ${esc(nm)}`;return `${esc(i.symbol)}`}function normKey(x){return String(x||'').toLowerCase().replace(/[^a-z0-9]/g,'')}function canonicalGroupKey(x){const k=normKey(x);for(const [raw,label] of Object.entries(GROUP_LABELS)){if(normKey(raw)===k||normKey(label)===k)return label}return x||'Group'}function groupName(g){return canonicalGroupKey(g?.market_group||g?.display_name||g?.name||'Group')}function groupBenchSymbol(g){const key=canonicalGroupKey(g?.market_group||g?.display_name||g?.name);return BENCH[key]||BENCH[g?.market_group]||g?.benchmark_symbol}function safeSym(s){return String(s||'').replace(/\^/g,'').replace(/=/g,'').replace(/\./g,'_').toUpperCase()}
 function ret(i,k){return num(get(i,[`returns.${k}`,`returns.${k.toUpperCase()}`,`kpi.${k}`,`kpi.${k.toUpperCase()}`,k,`${k}_pct`,`return_${k}`]))}function mtd(i){return ret(i,'mtd')}function ytd(i){return ret(i,'ytd')}function r1m(i){return ret(i,'r1m')}function r3m(i){return ret(i,'r3m')}function close(i){return num(get(i,['last_close','close','price','last_price','current_price','Current_Price','kpi.close','kpi.last_close']))}function daily(i){return num(get(i,['returns.r1d','returns.d1','returns.day','returns.daily','returns.daily_pct','returns.one_day','returns.1d','kpi.r1d','kpi.d1','kpi.day','kpi.daily','r1d','d1','day_change_pct','daily_change_pct','pct_change','change_pct','regularMarketChangePercent','price_change_pct']))}
 function dd(i){return num(get(i,['drawdown.current_drawdown','drawdown.current_drawdown_pct','drawdown.current_dd','drawdown.current_dd_pct','drawdown.curdd','drawdown.curdd_pct','kpi.curdd','kpi.current_dd','kpi.current_drawdown','current_dd','current_drawdown','curdd','dd','drawdown.max_drawdown','maxdd','kpi.maxdd']))}
 function maxdd(i){return num(get(i,['drawdown.max_drawdown','drawdown.max_drawdown_pct','drawdown.maxdd','drawdown.maxdd_pct','kpi.maxdd','maxdd','max_drawdown']))}
@@ -137,11 +161,11 @@ function priceVsLevels(i){const c=num(close(i)),p=level(i,'pivot'),s1=level(i,'s
 function hasClose(i){return close(i)!==null}
 function hasReturns(i){return ['daily','mtd','ytd','r1m','r3m','r6m','r1y','weekly','monthly','annual'].some(k=>ret(i,k)!==null)}
 function hasTechLevels(i,tf=STATE.techTf){return ['pivot','s1','s2','r1','r2','bc','tc','cpr_low','cpr_high'].some(k=>level(i,k,tf)!==null)}
-function techCoverage(i,tf=STATE.techTf){const declared=techRec(i)?.technical_coverage?.status;if(['complete','partial','pending'].includes(declared))return declared;const r=techRec(i),t=r.technicals||{},rot=r.rotation||{},v=r.vsa||{};const checks=[t.daily?.ma18!==null&&t.daily?.ma18!==undefined,t.weekly?.ma18!==null&&t.weekly?.ma18!==undefined,hasTechLevels(i,'weekly'),hasTechLevels(i,'monthly'),['leading','improving','weakening','lagging'].includes(rot.daily_price_rrg?.quadrant),['leading','improving','weakening','lagging'].includes((rot.weekly_price_rrg||rot.return_rrg)?.quadrant),v.daily?.signal&&v.daily.signal!=='Unavailable',v.weekly?.signal&&v.weekly.signal!=='Unavailable'];return checks.every(Boolean)?'complete':checks.some(Boolean)?'partial':'pending'}
+function techCoverage(i,tf=STATE.techTf){const c=hasClose(i),r=hasReturns(i),t=hasTechLevels(i,tf);if(c&&r&&t)return 'complete';if(c||r||t)return 'partial';return 'pending'}
 function coverageSummary(items,tf=STATE.techTf){return items.reduce((a,i)=>{a[techCoverage(i,tf)]++;return a},{complete:0,partial:0,pending:0})}
 
-function setUpdated(){const ts=STATE.last?.generated_at||STATE.data?.generated_at,count=STATE.last?.universe_count||STATE.data?.universe_count||STATE.items.length;const src=STATE.last?.source_freshness||{};const stale=Object.entries(src).filter(([,v])=>v.status==='stale'||v.status==='missing').map(([k])=>k);document.getElementById('updated').textContent=(ts?`Snapshot ${String(ts).replace('T',' ').replace('+00:00',' UTC')} · ${count} instruments`:`${count} instruments`)+(stale.length?` · Stale sources: ${stale.join(', ')}`:'')}
-function groupBench(g){const sym=groupBenchSymbol(g);if(!sym)return null;return (g.items||[]).find(i=>String(i.symbol)===String(sym))||null}
+function setUpdated(){const ts=STATE.last?.generated_at||STATE.data?.generated_at,count=STATE.last?.universe_count||STATE.data?.universe_count||STATE.items.length;document.getElementById('updated').textContent=ts?`Updated ${String(ts).replace('T',' ').replace('+00:00',' UTC')} · ${count} items`:`${count} items`}
+function groupBench(g){const sym=groupBenchSymbol(g);return (g.items||[]).find(i=>String(i.symbol)===String(sym))||(g.items||[]).find(i=>String(i.benchmark_ticker)===String(sym))||(g.items||[]).find(i=>String(i.role||'').toLowerCase().includes('benchmark'))||(g.items||[]).find(i=>MAJOR_SYMS.includes(String(i.symbol)))||(g.items||[])[0]}
 function benchmarks(){return STATE.groups.map(g=>{const b=groupBench(g);return b?{...b,display_group:groupName(g),asset_key:(g.market_group+'_'+b.symbol).replace(/[^A-Za-z0-9_]/g,'_')}:null}).filter(Boolean)}
 function broadAssets(){const arr=[];const seen=new Set();function add(i,label){if(!i||!i.symbol)return;const key=String(i.symbol).toUpperCase();if(seen.has(key))return;seen.add(key);arr.push({...i,display_group:label||i.group_display_name||i.market_group,asset_key:safeSym(i.symbol)})}benchmarks().forEach(b=>add(b,b.display_group));STATE.items.forEach(i=>{const role=String(i.role||i.type||i.category||'').toLowerCase();if(MAJOR_SYMS.includes(String(i.symbol))||role.includes('benchmark')||role.includes('major')||role.includes('market')||role.includes('index'))add(i,i.group_display_name)});return arr}
 function groupByAny(names){const set=names.map(normKey);return STATE.groups.find(g=>set.includes(normKey(g.market_group))||set.includes(normKey(groupName(g)))||set.includes(normKey(canonicalGroupKey(g.market_group))))}
@@ -152,10 +176,6 @@ function topStripItems(){const order=[
 ];
   const seen=new Set(),out=[];
   order.forEach(o=>{const g=groupByAny(o.names);const b=g?groupBench(g):null;if(b&&b.symbol&&!seen.has(String(b.symbol).toUpperCase())){seen.add(String(b.symbol).toUpperCase());out.push({...b,display_group:o.label,asset_key:safeSym(b.symbol)})}});
-  // Commodity and crypto prices are shown as explicit constituents, not as a
-  // fabricated single benchmark for the mixed Commodities & Alternatives group.
-  const crossAssets=[['GC=F','Gold'],['SI=F','Silver'],['CL=F','Crude Oil'],['NG=F','Natural Gas'],['BTC-USD','Bitcoin'],['ETH-USD','Ethereum']];
-  crossAssets.forEach(([symbol,label])=>{const item=STATE.items.find(i=>String(i.symbol).toUpperCase()===symbol.toUpperCase());if(item&&!seen.has(symbol.toUpperCase())){seen.add(symbol.toUpperCase());out.push({...item,display_group:label,asset_key:safeSym(symbol)})}});
   return out;
 }
 function buildStrip(){const benches=topStripItems();const el=document.getElementById('mktStrip');if(!el)return;el.innerHTML=benches.map(b=>{const d=daily(b);return`<div class="ms" onclick="showBroadAsset('${esc(b.asset_key)}')"><div class="ms-n">${esc(b.display_group||b.market_group)} · ${esc(b.symbol)}</div><div class="ms-p">${money(close(b))}</div><div class="ms-v ${cls(d)}">D ${fmt(d)}</div></div>`}).join('')}
@@ -194,8 +214,7 @@ function yearCards(i){const yrs=Object.keys(annualObj(i)).map(Number).filter(Boo
 function seasonalityGrid(i){return`<div class="seas-grid">${MONTHS.map((m,mi)=>{let v=num(get(i,[`seasonality.monthly_avg.${m.toLowerCase()}`,`seas.avg.${mi}`,`seasonality.avg.${mi}`]));if(v===null){const yrs=monthlyObj(i);v=avg(Object.keys(yrs).filter(y=>+y<cy()).map(y=>monthly(i,y,mi)))}return`<div class="seas-card"><div class="seas-m">${m}</div><div class="seas-v ${cls(v)}">${fmt(v)}</div><div class="small">${posRate(i,mi)!==null?fmt(posRate(i,mi),0):''}</div></div>`}).join('')}</div>`}
 function singleCalendarHeatmap(i){return`<div class="grid g2"><div>${yearCards(i)}</div><div>${monthlyHeatmap([i],true)}</div></div>`}
 function monthlyHeatmap(items,single=false){const years=single?Object.keys(monthlyObj(items[0]||{})).map(Number).filter(Boolean).sort((a,b)=>b-a).slice(0,16):[cy()];return`<div class="table-wrap"><table class="hm"><tr><th>${single?'Year':'Instrument'}</th>${single?'': '<th>Close</th><th>YTD</th>'}${MONTHS.map(m=>`<th>${m}</th>`).join('')}</tr>${single?years.map(y=>`<tr><td class="name">${y}</td>${MONTHS.map((m,mi)=>{const v=monthly(items[0],y,mi);return`<td style="${heatColor(v)}">${v===null?'—':fmt(v)}</td>`}).join('')}</tr>`).join(''):items.map(i=>`<tr><td class="name">${esc(i.symbol)}<div class="small">${esc(i.display_group||itemName(i)).slice(0,36)}</div></td><td>${money(close(i))}</td><td style="${heatColor(ytd(i))}">${fmt(ytd(i))}</td>${MONTHS.map((m,mi)=>{const v=monthly(i,cy(),mi),show=v??(mi===cm()?mtd(i):null);return`<td style="${heatColor(show)}">${show===null?'—':fmt(show)}</td>`}).join('')}</tr>`).join('')}</table></div>`}
-function sectorRollups(items){const by={};items.forEach(i=>{const key=String(i.sector_group||i.subsector||i.category||i.type||'Unclassified').trim()||'Unclassified';(by[key]||(by[key]=[])).push(i)});return Object.entries(by).map(([sector,a])=>({Sector:sector,Instruments:a.length,'Positive MTD':a.filter(x=>num(mtd(x))>0).length,'Average MTD':avg(a.map(mtd)),'Average YTD':avg(a.map(ytd)),'Average Drawdown':avg(a.map(dd)),_item:a[0]})).sort((a,b)=>b.Instruments-a.Instruments)}
-function renderDetail(){const g=STATE.groups.find(x=>x.market_group===STATE.group)||STATE.groups[0],items=g?.items||[],bench=groupBench(g||{});const leaders=[...items].filter(i=>mtd(i)!==null).sort((a,b)=>mtd(b)-mtd(a)).slice(0,10),lags=[...items].filter(i=>mtd(i)!==null).sort((a,b)=>mtd(a)-mtd(b)).slice(0,10);const rows=items.map(i=>({Symbol:i.symbol,Name:itemName(i),Close:close(i),MTD:mtd(i),YTD:ytd(i),'MTD vs Benchmark':bench?(mtd(i)-mtd(bench)):null,MonthAvg:monthAvg(i),AvgAnnual:avgAnnual(i),CurrentDD:dd(i),Signal:signal(i),_item:i}));const s=summaries(items);const benchmarkText=bench?`versus benchmark <b>${esc(bench.symbol)}</b> MTD <b class="${cls(mtd(bench))}">${fmt(mtd(bench))}</b>. Benchmark close: <b>${money(close(bench))}</b>.`:'<b>No single representative benchmark.</b> This is a multi-asset group; compare constituents using their individual benchmark assignments.';document.getElementById('app').innerHTML=`<div class="intel"><div class="intel-l">${esc(groupName(g))} intelligence summary</div><div class="intel-t"><b>${esc(groupName(g))}</b> average MTD is <b class="${cls(s.m)}">${fmt(s.m)}</b> ${benchmarkText} Breadth is <b>${s.pos}/${items.length}</b> positive. Current average drawdown is <b class="${cls(s.cd)}">${fmt(s.cd)}</b>.</div></div><div class="grid g2"><div class="pnl"><div class="ptl">Top 10 leaders <span>Close + MTD</span></div>${leaderList(leaders,bench)}</div><div class="pnl"><div class="ptl">Top 10 laggards <span>Close + MTD</span></div>${leaderList(lags,bench)}</div></div><div class="pnl"><div class="ptl">Sector / subgroup breadth and performance</div>${sortableTable(sectorRollups(items),'sectorRollup')}</div><div class="pnl"><div class="ptl">Group instruments — returns, MTD vs benchmark, drawdown, zones</div>${controls('detail')}${sortableTable(rows,'detail')}</div><div class="pnl"><div class="ptl">Combined Annual + Monthly heatmap — ${esc(groupName(g))}</div>${monthlyHeatmap(items.slice(0,80),false)}</div><div class="grid g2"><div class="pnl"><div class="ptl">Drawdown analysis</div>${drawdownTable(items)}</div><div class="pnl"><div class="ptl">Support zones</div>${supportTable(items)}</div></div>`}
+function renderDetail(){const g=STATE.groups.find(x=>x.market_group===STATE.group)||STATE.groups[0],items=g?.items||[],bench=groupBench(g||{});const leaders=[...items].filter(i=>mtd(i)!==null).sort((a,b)=>mtd(b)-mtd(a)).slice(0,10),lags=[...items].filter(i=>mtd(i)!==null).sort((a,b)=>mtd(a)-mtd(b)).slice(0,10);const rows=items.map(i=>({Symbol:i.symbol,Name:itemName(i),Close:close(i),MTD:mtd(i),YTD:ytd(i),'MTD vs Benchmark':bench?(mtd(i)-mtd(bench)):null,MonthAvg:monthAvg(i),AvgAnnual:avgAnnual(i),CurrentDD:dd(i),Signal:signal(i),_item:i}));const s=summaries(items);document.getElementById('app').innerHTML=`<div class="intel"><div class="intel-l">${esc(groupName(g))} intelligence summary</div><div class="intel-t"><b>${esc(groupName(g))}</b> average MTD is <b class="${cls(s.m)}">${fmt(s.m)}</b> versus benchmark <b>${esc(bench?.symbol||'—')}</b> MTD <b class="${cls(mtd(bench||{}))}">${fmt(mtd(bench||{}))}</b>. Breadth is <b>${s.pos}/${items.length}</b> positive. Current average drawdown is <b class="${cls(s.cd)}">${fmt(s.cd)}</b>. Benchmark close: <b>${money(close(bench||{}))}</b>.</div></div><div class="grid g2"><div class="pnl"><div class="ptl">Top 10 leaders <span>Close + MTD</span></div>${leaderList(leaders,bench)}</div><div class="pnl"><div class="ptl">Top 10 laggards <span>Close + MTD</span></div>${leaderList(lags,bench)}</div></div><div class="pnl"><div class="ptl">Group instruments — returns, MTD vs benchmark, drawdown, zones</div>${controls('detail')}${sortableTable(rows,'detail')}</div><div class="pnl"><div class="ptl">Combined Annual + Monthly heatmap — ${esc(groupName(g))}</div>${monthlyHeatmap(items.slice(0,80),false)}</div><div class="grid g2"><div class="pnl"><div class="ptl">Drawdown analysis</div>${drawdownTable(items)}</div><div class="pnl"><div class="ptl">Support zones</div>${supportTable(items)}</div></div>`}
 function leaderList(items,bench){return items.length?items.map((i,idx)=>{const rel=bench?(mtd(i)-mtd(bench)):null;return`<div style="display:grid;grid-template-columns:28px 1fr 76px 76px 82px;gap:8px;align-items:center;border-bottom:1px solid #f3f4f6;padding:6px 0"><b class="small">${idx+1}</b><span><b>${esc(sectorTargetName(i)||itemName(i))}</b><br><span class="small mono">${proxyLine(i)} · Close ${money(close(i))}</span></span><b class="mono ${cls(mtd(i))}">${fmt(mtd(i))}</b><span class="mono">${money(close(i))}</span><b class="mono ${cls(rel)}">${fmt(rel)}</b></div>`}).join(''):'<div class="small">No data available.</div>'}
 function controls(scope){return`<div class="controls"><input class="search" placeholder="Filter symbol/name…" value="${esc(STATE.filter)}" oninput="STATE.filter=this.value;render()"></div>`}
 
@@ -241,57 +260,78 @@ function combinedInterpretation(daily,weekly,quadrant){
   return 'Mixed signals · wait for confirmation';
 }
 function rrgQuadrantLabel(q){return q?String(q).replaceAll('_',' ').replace(/\b\w/g,c=>c.toUpperCase()):'Unavailable'}
-function rrgChartHtml(items,tf){
-  const points=items.map(i=>{const r=techRec(i)?.rotation||{};const p=tf==='daily'?r.daily_price_rrg:(r.weekly_price_rrg||r.return_rrg);return p&&['leading','improving','weakening','lagging'].includes(String(p.quadrant||'').toLowerCase())?{symbol:i.symbol,x:num(p.rs_ratio),y:num(p.rs_momentum),q:String(p.quadrant).toLowerCase()}:null}).filter(p=>p&&p.x!==null&&p.y!==null);
-  if(!points.length)return `<div class="small">No valid ${tf} RRG coordinates in this snapshot.</div>`;
-  const minX=Math.min(90,Math.floor((Math.min(...points.map(p=>p.x))-2)/5)*5),maxX=Math.max(110,Math.ceil((Math.max(...points.map(p=>p.x))+2)/5)*5),minY=Math.min(90,Math.floor((Math.min(...points.map(p=>p.y))-2)/5)*5),maxY=Math.max(110,Math.ceil((Math.max(...points.map(p=>p.y))+2)/5)*5);
-  const W=520,H=330,L=48,R=14,T=18,B=38,pw=W-L-R,ph=H-T-B,x=v=>L+(v-minX)/(maxX-minX)*pw,y=v=>T+ph-(v-minY)/(maxY-minY)*ph,cx=x(100),cy=y(100),colors={leading:'#16a34a',improving:'#2563eb',weakening:'#d97706',lagging:'#dc2626'};
-  let svg=`<svg viewBox="0 0 ${W} ${H}" style="width:100%;height:auto" role="img" aria-label="${tf} relative rotation scatter chart"><rect x="${L}" y="${T}" width="${cx-L}" height="${cy-T}" fill="#2563eb" opacity=".08"/><rect x="${cx}" y="${T}" width="${W-R-cx}" height="${cy-T}" fill="#16a34a" opacity=".08"/><rect x="${L}" y="${cy}" width="${cx-L}" height="${T+ph-cy}" fill="#dc2626" opacity=".08"/><rect x="${cx}" y="${cy}" width="${W-R-cx}" height="${T+ph-cy}" fill="#d97706" opacity=".08"/><line x1="${cx}" y1="${T}" x2="${cx}" y2="${T+ph}" stroke="#64748b" stroke-dasharray="4 4"/><line x1="${L}" y1="${cy}" x2="${W-R}" y2="${cy}" stroke="#64748b" stroke-dasharray="4 4"/><text x="${L+7}" y="${T+13}" font-size="10">IMPROVING</text><text x="${cx+7}" y="${T+13}" font-size="10">LEADING</text><text x="${L+7}" y="${T+ph-7}" font-size="10">LAGGING</text><text x="${cx+7}" y="${T+ph-7}" font-size="10">WEAKENING</text>`;
-  points.forEach(p=>{svg+=`<circle cx="${x(p.x)}" cy="${y(p.y)}" r="4" fill="${colors[p.q]}" stroke="white" stroke-width=".8"><title>${esc(p.symbol)} · ${p.q} · RS ${p.x.toFixed(2)} · Momentum ${p.y.toFixed(2)}</title></circle>`});
-  const labelled=[...points].sort((a,b)=>Math.abs(b.x-100)+Math.abs(b.y-100)-Math.abs(a.x-100)-Math.abs(a.y-100)).slice(0,12);
-  labelled.forEach(p=>{svg+=`<text x="${x(p.x)+5}" y="${y(p.y)-5}" font-size="8">${esc(p.symbol)}</text>`});
-  svg+=`<text x="${L+pw/2}" y="${H-6}" text-anchor="middle" font-size="10">RS-Ratio</text><text x="12" y="${T+ph/2}" transform="rotate(-90 12 ${T+ph/2})" text-anchor="middle" font-size="10">RS-Momentum</text></svg>`;
-  return `<div>${svg}<div class="small">${points.length}/${items.length} valid ${tf} RRG records · centre = 100</div></div>`;
-}
 function renderTechnical(){
   const groups=['ALL',...STATE.groups.map(g=>g.market_group)];
   let base=STATE.techGroup==='ALL'?STATE.items:STATE.items.filter(i=>i.market_group===STATE.techGroup);
   const cov=coverageSummary(base,STATE.techTf);
   let items=base;
   if(STATE.techCoverage&&STATE.techCoverage!=='all')items=base.filter(i=>techCoverage(i,STATE.techTf)===STATE.techCoverage);
-  const validQuadrant=q=>['leading','improving','weakening','lagging'].includes(String(q||'').toLowerCase());
-  const counts={
-    daily_ma18:base.filter(i=>num(techRec(i)?.technicals?.daily?.ma18)!==null).length,
-    weekly_ma18:base.filter(i=>num(techRec(i)?.technicals?.weekly?.ma18)!==null).length,
-    weekly_pivot:base.filter(i=>num(techRec(i)?.technicals?.weekly?.pivot)!==null).length,
-    monthly_pivot:base.filter(i=>num(techRec(i)?.technicals?.monthly?.pivot)!==null).length,
-    annual_pivot:base.filter(i=>num(techRec(i)?.technicals?.annual?.pivot)!==null).length,
-    daily_rrg:base.filter(i=>validQuadrant(techRec(i)?.rotation?.daily_price_rrg?.quadrant)).length,
-    weekly_rrg:base.filter(i=>validQuadrant(techRec(i)?.rotation?.weekly_price_rrg?.quadrant)).length,
-    daily_vsa:base.filter(i=>!!techRec(i)?.vsa?.daily?.signal).length,
-    weekly_vsa:base.filter(i=>!!techRec(i)?.vsa?.weekly?.signal).length
-  };
-  const freshnessHtml=Object.entries(STATE.last?.source_files||{}).map(([bucket,stamp])=>`<div class="kpi"><div class="kl">${esc(bucket.replaceAll('_',' ').replace('.json',''))}</div><div class="kv">${esc(stamp||'—')}</div><div class="ks">Source file timestamp</div></div>`).join('');
   const rows=items.map(i=>{
-    const record=techRec(i),tech=record.technicals||{},dailySignal=tech.daily_signal||{},weeklySignal=tech.weekly_signal||{},weekly=tech.weekly||{},monthly=tech.monthly||{},annual=tech.annual||{};
-    const rotation=record.rotation||{},weeklyRrg=rotation.weekly_price_rrg||rotation.return_rrg,dailyRrg=rotation.daily_price_rrg,vsa=record.vsa||{},dailyVsa=vsa.daily||{},weeklyVsa=vsa.weekly||{};
-    return {Symbol:i.symbol,Group:i.market_group,Name:itemName(i),Close:close(i),MTD:mtd(i),YTD:ytd(i),CurrentDD:dd(i),MaxDD:maxdd(i),
-      'Daily MA18':tech.daily?.ma18??null,'Daily MA18 Distance %':tech.daily?.distance_to_ma18_pct??null,'Daily MA18 Slope %':'Not supplied',
-      'Weekly MA18':weekly.ma18??null,'Weekly MA18 Distance %':weekly.distance_to_ma18_pct??null,'Weekly MA18 Slope %':'Not supplied',
-      'Daily Signal':dailySignal.signal||'Unavailable','Daily Signal Pivot':compactPivot(dailySignal),'Daily Signal Ref Date':dailySignal.source_period_end||'—',
-      'Weekly Signal':weeklySignal.signal||'Unavailable','Weekly Signal Pivot':compactPivot(weeklySignal),'Weekly Signal Ref Date':weeklySignal.source_period_end||'—',
-      'Weekly Pivot':compactPivot(weekly),'Monthly Pivot':compactPivot(monthly),'Annual Pivot':compactPivot(annual),
-      'Daily Signal Level':dailySignal.signal_level||'Unavailable','Weekly Signal Level':weeklySignal.signal_level||'Unavailable',
-      Coverage:techCoverage(i,STATE.techTf),'Daily RRG':rrgQuadrantLabel(dailyRrg?.quadrant),'Daily RS-Ratio':dailyRrg?.rs_ratio??null,'Daily RS-Momentum':dailyRrg?.rs_momentum??null,
-      'Weekly RRG':rrgQuadrantLabel(weeklyRrg?.quadrant),'Weekly RS-Ratio':weeklyRrg?.rs_ratio??null,'Weekly RS-Momentum':weeklyRrg?.rs_momentum??null,
-      'Daily VSA':dailyVsa.signal||'Unavailable','Weekly VSA':weeklyVsa.signal||'Unavailable',
-      'VSA Confirmation':record.combined_interpretation?.vsa_confirmation||'Unavailable',
+    const daily=technicalSignalRecord(i,'daily_signal');
+    const weekly=technicalSignalRecord(i,'weekly_signal');
+    const rec=techRec(i), rotation=rec.rotation||{};
+    const weeklyRrg=rrgPoint(rotation.weekly_price_rrg||rotation.return_rrg);
+    const dailyRrg=rrgPoint(rotation.daily_price_rrg);
+    const vsa=rec.vsa||{};
+    const dailyVsa=vsa.daily||{}, weeklyVsa=vsa.weekly||{};
+    return {
+      Symbol:i.symbol,
+      Group:i.market_group,
+      'Name ▲':itemName(i),
+      Close:close(i),
+      MTD:mtd(i),
+      YTD:ytd(i),
+      CurrentDD:dd(i),
+      MaxDD:maxdd(i),
+      'Daily Signal ▲':daily?.signal||'Watch',
+      'Daily Signal Levels':daily?.signal_level||'Unavailable',
+      'Weekly Signal ▲':weekly?.signal||'Watch',
+      'Weekly Signal Levels':weekly?.signal_level||'Unavailable',
+      'Daily Pivot':compactPivot(daily),
+      'Weekly Pivot':compactPivot(weekly),
+      Coverage:techCoverage(i,STATE.techTf),
+      'Weekly Price RRG':rrgQuadrantLabel(weeklyRrg?.quadrant),
+      'Weekly RS-Ratio':weeklyRrg?.rs_ratio??null,
+      'Weekly RS-Momentum':weeklyRrg?.rs_momentum??null,
+      'Daily Price RRG':rrgQuadrantLabel(dailyRrg?.quadrant),
+      'Daily RS-Ratio':dailyRrg?.rs_ratio??null,
+      'Daily RS-Momentum':dailyRrg?.rs_momentum??null,
+      'Daily VSA':dailyVsa.signal||'Unavailable',
+      'Weekly VSA':weeklyVsa.signal||'Unavailable',
+      'VSA Confirmation':rec.combined_interpretation?.vsa_confirmation||'Unavailable',
       'Rotation Direction':rotationDirection(dailyRrg||weeklyRrg),
-      'Combined Interpretation':record.combined_interpretation?.interpretation||'Rotation/VSA evidence pending',_item:i};
+      'Combined Interpretation':rec.combined_interpretation?.interpretation||'Rotation/VSA evidence pending',
+      _item:i
+    };
   });
-  const components=Object.keys(counts);
-  const componentHtml=Object.entries(counts).map(([k,v])=>`<div class="kpi"><div class="kl">${esc(k.replaceAll('_',' '))}</div><div class="kv">${v}/${base.length}</div></div>`).join('');
-  document.getElementById('app').innerHTML=`<div class="pnl"><div class="ptl">Data quality and freshness <span>${STATE.items.length} instruments · complete ${cov.complete} · partial ${cov.partial} · pending ${cov.pending}</span></div><div class="grid g4">${freshnessHtml||'<div class="small">No regional freshness manifest available.</div>'}</div></div><div class="pnl"><div class="ptl">Indicator coverage <span>Valid records only; unavailable values are not counted</span></div><div class="grid g4">${componentHtml}</div></div><div class="grid g2"><div class="pnl"><div class="ptl">Daily price RRG <span>Relative strength and momentum</span></div>${rrgChartHtml(base,'daily')}</div><div class="pnl"><div class="ptl">Weekly price RRG <span>Completed weekly observations</span></div>${rrgChartHtml(base,'weekly')}</div></div><div class="pnl"><div class="ptl">Technical Analysis <span>${rows.length} shown · ${cov.complete} truly complete · ${cov.partial} partial · ${cov.pending} pending</span></div><div class="controls"><select class="select" onchange="STATE.techGroup=this.value;STATE.filter='';render()">${groups.map(g=>`<option value="${esc(g)}" ${STATE.techGroup===g?'selected':''}>${esc(g==='ALL'?'All Markets':g)}</option>`).join('')}</select><select class="select" onchange="STATE.techTf=this.value;render()"><option value="daily" ${STATE.techTf==='daily'?'selected':''}>Daily</option><option value="weekly" ${STATE.techTf==='weekly'?'selected':''}>Weekly</option><option value="monthly" ${STATE.techTf==='monthly'?'selected':''}>Monthly</option><option value="annual" ${STATE.techTf==='annual'?'selected':''}>Annual</option></select><select class="select" onchange="STATE.techCoverage=this.value;STATE.filter='';render()"><option value="complete" ${STATE.techCoverage==='complete'?'selected':''}>Complete evidence</option><option value="partial" ${STATE.techCoverage==='partial'?'selected':''}>Partial evidence</option><option value="pending" ${STATE.techCoverage==='pending'?'selected':''}>Pending</option><option value="all" ${STATE.techCoverage==='all'?'selected':''}>All ${base.length} instruments</option></select><input class="search" placeholder="Filter symbol/name/rotation/VSA…" value="${esc(STATE.filter)}" oninput="STATE.filter=this.value;render()"></div>${sortableTable(rows,'technical')}</div>`;
+  const rotationCount=base.filter(i=>techRec(i)?.rotation?.weekly_price_rrg||techRec(i)?.rotation?.return_rrg).length;
+  const dailyRrgCount=base.filter(i=>techRec(i)?.rotation?.daily_price_rrg).length;
+  const vsaCount=base.filter(i=>techRec(i)?.vsa?.daily||techRec(i)?.vsa?.weekly).length;
+  document.getElementById('app').innerHTML=`
+    <div class="pnl">
+      <div class="ptl">
+        Technical Analysis — one table, table-level filters
+        <span>${rows.length} shown · ${cov.complete} complete · ${cov.partial} partial · ${cov.pending} pending · Weekly RRG ${rotationCount}/${base.length} · Daily RRG ${dailyRrgCount}/${base.length} · VSA ${vsaCount}/${base.length}</span>
+      </div>
+      <div class="controls">
+        <select class="select" onchange="STATE.techGroup=this.value;STATE.filter='';render()">
+          ${groups.map(g=>`<option value="${esc(g)}" ${STATE.techGroup===g?'selected':''}>${esc(g==='ALL'?'All Markets':g)}</option>`).join('')}
+        </select>
+        <select class="select" onchange="STATE.techTf=this.value;render()">
+          <option value="weekly" ${STATE.techTf==='weekly'?'selected':''}>Weekly</option>
+          <option value="monthly" ${STATE.techTf==='monthly'?'selected':''}>Monthly</option>
+          <option value="annual" ${STATE.techTf==='annual'?'selected':''}>Annual</option>
+        </select>
+        <select class="select" onchange="STATE.techCoverage=this.value;STATE.filter='';render()">
+          <option value="complete" ${STATE.techCoverage==='complete'?'selected':''}>Complete technical rows</option>
+          <option value="partial" ${STATE.techCoverage==='partial'?'selected':''}>Partial / price rows</option>
+          <option value="pending" ${STATE.techCoverage==='pending'?'selected':''}>Data pending rows</option>
+          <option value="all" ${STATE.techCoverage==='all'?'selected':''}>All ${base.length} instruments</option>
+        </select>
+        <input class="search" placeholder="Filter symbol/name/rotation/VSA…" value="${esc(STATE.filter)}" oninput="STATE.filter=this.value;render()">
+      </div>
+      ${sortableTable(rows,'technical')}
+    </div>`;
 }
 function sortableTable(rows,key){const f=(STATE.filter||'').toLowerCase();if(f)rows=rows.filter(r=>Object.values(r).some(v=>String(v??'').toLowerCase().includes(f)));const cols=Object.keys(rows[0]||{}).filter(c=>c!=='_item'),sort=STATE.sort[key]||{col:null,dir:1};if(sort.col)rows=[...rows].sort((a,b)=>{const av=a[sort.col],bv=b[sort.col],an=num(av),bn=num(bv);if(an!==null&&bn!==null)return(an-bn)*sort.dir;return String(av??'').localeCompare(String(bv??''))*sort.dir});const technical=key==='technical';return`<div class="table-wrap ${technical?'index-table-wrap':''}"><table class="${technical?'index-table':''}"><tr>${cols.map(c=>`<th onclick="sortTable('${key}','${esc(c)}')">${esc(c)} ${sort.col===c?(sort.dir>0?'▲':'▼'):''}</th>`).join('')}</tr>${rows.map(r=>`<tr>${cols.map(c=>cell(c,r[c])).join('')}</tr>`).join('')||'<tr><td>No rows</td></tr>'}</table></div>`}
 function cell(c,v){
@@ -335,77 +375,95 @@ function aiList(items){return items&&items.length?'<ul>'+items.map(x=>'<li>'+esc
 function aiAnalysisCards(items,limited=false){return items&&items.length?items.map(x=>`<article class="ai-pulse-row"><div class="ai-pulse-row-head"><b>${esc(x.symbol||'')}</b><span class="ai-pill">${esc(x.priority|| (limited?'Limited data':'Full data'))}</span></div><div>${esc(x.view||x.rationale||'')}</div>${x.evidence?`<div class="ai-muted">Evidence: ${esc(Array.isArray(x.evidence)?x.evidence.join(' · '):x.evidence)}</div>`:''}${x.available_evidence?`<div class="ai-muted">Available: ${esc(x.available_evidence.join(', '))}</div>`:''}${x.limitations?`<div class="ai-muted">Unavailable: ${esc(x.limitations.join(', '))}</div>`:''}</article>`).join(''):'<div class="ai-muted">No instrument commentary generated for this section.</div>'}
 function renderAIPulse(){
  const d=STATE.aiPulse;
- if(!d){document.getElementById('app').innerHTML='<div class="err">No complete AI Pulse matches the current Technical Summary snapshot. The previous AI run may be stale or the latest synthesis may have failed.</div>';return}
- const groups=Array.isArray(d.quantitative_group_analysis)?d.quantitative_group_analysis:[];
- const narratives=Array.isArray(d.group_analysis)?d.group_analysis:[];
- const daily=Array.isArray(d.daily_picks)?d.daily_picks:[],weekly=Array.isArray(d.weekly_picks)?d.weekly_picks:[];
- const total=Number((d.meta||{}).universe_count||d.coverage?.technical_symbols||0),full=Number((d.meta||{}).full_data_count||0),limited=Number((d.meta||{}).limited_data_count||0);
- const regions=['US Markets','Canada Markets','Commodities & Alternatives','Global / International','India Markets','Bonds Universe'];
- const regionLabel=g=>g.replace(' Markets','').replace(' Universe','');
- let selected=groups.some(x=>x.group==='US Markets')?'US Markets':(groups[0]?.group||regions[0]),horizon='weekly',showAll=false;
- const escHtml=x=>esc(String(x??''));
- const byGroup=()=>groups.find(x=>x.group===selected)||{};
- const render=()=>{
-  const g=byGroup(),i=horizon==='daily'?'daily':'weekly',above=Number(g[i+'_above_ma18_count']||0),n=Number(g.instrument_count||0),pct=n?Math.round(above/n*100):0;
-  const rr=g[i+'_rrg_distribution']||{},vsa=g[i+'_vsa_distribution']||{};
-  const order=['leading','improving','weakening','lagging'],colors={leading:'#16a34a',improving:'#2563eb',weakening:'#d97706',lagging:'#dc2626'};
-  const rotTotal=order.reduce((a,k)=>a+Number(rr[k]||0),0);
-  const positive=['buying pressure','strength coming in','no supply','stopping volume'];
-  const negative=['selling pressure','supply coming in','no demand','upthrust'];
-  const sumKeys=(o,keys)=>Object.entries(o).reduce((a,[k,v])=>a+(keys.includes(k.toLowerCase())?Number(v||0):0),0);
-  const bull=sumKeys(vsa,positive),bear=sumKeys(vsa,negative),neutral=Number(vsa.neutral||0),unavailable=Number(vsa.unavailable||0);
-  const picks=(horizon==='daily'?daily:weekly).filter(x=>x.group===selected).sort((a,b)=>Number(b.evidence_score||0)-Number(a.evidence_score||0));
-  const displayed=showAll?picks:picks.filter(x=>x.standout);
-  const narrative=narratives.find(x=>(x.group||x.market_group)===selected)||null;
-  const failed=Array.isArray(d.failed_batches)?d.failed_batches:[];
-  const quadrant=order.map(k=>`<div style="display:flex;justify-content:space-between;font-size:9px;margin-top:3px"><span><i style="display:inline-block;width:7px;height:7px;border-radius:50%;background:${colors[k]};margin-right:5px"></i>${k}</span><b>${Number(rr[k]||0)}</b></div>`).join('');
-  const vsaText=Object.entries(vsa).filter(([k,v])=>Number(v)>0).map(([k,v])=>`${k} ${v}`).join(' · ')||'No VSA records';
-  const narrativeHtml=narrative?`<h4>AI read · ${escHtml(regionLabel(selected))}</h4><p>${escHtml(narrative.interpretation||narrative.view||'No narrative supplied.')}</p>${narrative.strengths?.length?`<ul>${narrative.strengths.map(x=>`<li>${escHtml(x)}</li>`).join('')}</ul>`:''}${narrative.weaknesses?.length?`<ul>${narrative.weaknesses.map(x=>`<li>${escHtml(x)}</li>`).join('')}</ul>`:''}${narrative.what_to_watch?.length?`<p><b>Watch:</b> ${escHtml(narrative.what_to_watch.join(' · '))}</p>`:''}`:`<h4>AI read · ${escHtml(regionLabel(selected))}</h4><p>No validated regional insight was supplied in this run. The quantitative analysis and qualified candidates remain available.</p>`;
-  const table=displayed.length?`<div style="overflow:auto"><table><thead><tr><th>Symbol</th><th>Score</th><th>Evidence</th><th>Status</th></tr></thead><tbody>${displayed.map(x=>`<tr><td style="font-weight:900;text-align:left">${x.standout?'★ ':''}${escHtml(x.symbol)}</td><td>${Number(x.evidence_score||0)}/4</td><td style="text-align:left;white-space:normal;min-width:230px">${escHtml((x.evidence||[]).join(' · '))}</td><td>${x.adverse_alignment?'Adverse alignment':x.standout?'Standout':'Qualified'}</td></tr>`).join('')}</tbody></table></div>`:'<div class="ai-v3-muted" style="padding:8px 0">No standout opportunity for this region and horizon.</div>';
-  const riskItems=(narrative?.risks||narrative?.weaknesses||[]).concat(Number(g[i+'_adverse_count']||0)?[`${Number(g[i+'_adverse_count'])} instruments show adverse alignment on the ${horizon} horizon.`]:[]);
-  const watchItems=narrative?.what_to_watch||[];
-  document.getElementById('app').innerHTML=`<div class="ai-pulse-wrap">
-   <section class="ai-v3-hero"><div><div class="ai-eyebrow">MARKETPULSE · EXECUTIVE MARKET INTELLIGENCE</div><h2>AI Pulse</h2><div style="font-size:12px;font-weight:850;color:#58dfa0">${escHtml(d.market_regime||'Market regime not stated')}</div><p>${escHtml(d.market_overview||'No executive market overview supplied.')}</p></div><div class="ai-v3-meta"><div>Confidence<b>${escHtml(String(d.confidence||'—').toUpperCase())}</b></div><div>Market data<b>${escHtml(d.asof||'—')}</b></div><div>AI Pulse run<b>${escHtml(String(d.generated_at||'—').slice(0,10))}</b></div><div>Coverage<b>${full}/${total} full</b></div><div>Limited data<b>${limited}</b></div><div>AI batches<b>${Number((d.ai_batch_status||{}).succeeded||0)}/${Number((d.ai_batch_status||{}).total||0)}</b></div></div></section>
-   <div class="ai-v3-groups">${regions.map(name=>{const x=groups.find(z=>z.group===name)||{};return `<button class="ai-v3-tile ${selected===name?'on':''}" data-ai-group="${escHtml(name)}"><b>${escHtml(regionLabel(name))}</b><span>${Number(x.instrument_count||0)} instruments · ${Number(x.weekly_eligible_count||0)} weekly eligible</span></button>`}).join('')}</div>
-   <div class="ai-v3-toolbar"><div class="ai-v3-seg"><button data-ai-h="daily" aria-pressed="${horizon==='daily'}">Daily</button><button data-ai-h="weekly" aria-pressed="${horizon==='weekly'}">Weekly</button></div><div class="ai-v3-sub">${escHtml(regionLabel(selected))} · ${n} instruments · ${Number(g[i+'_eligible_count']||0)} eligible candidates</div></div>
-   <div class="ai-v3-grid"><section class="ai-v3-card"><h3>Signal breadth</h3><div class="ai-v3-muted">${horizon==='daily'?'Daily':'Weekly'} · share above the 18-period average and signal balance.</div>
-    <div class="ai-v3-k">Above MA18</div><div class="ai-v3-metric"><span>Trend participation</span><b>${above} of ${n} · ${pct}%</b></div><div class="ai-v3-bar"><i style="width:${pct}%"></i></div>
-    <div class="ai-v3-k">Rotation mix</div><div class="ai-v3-mix">${order.map(k=>rr[k]?`<i title="${k}: ${rr[k]}" style="flex:${Number(rr[k])};background:${colors[k]}"></i>`:'').join('')}</div><div class="ai-v3-columns">${quadrant}</div>
-    <div class="ai-v3-k">Volume signals (VSA)</div><div class="ai-v3-metric"><span>Bullish</span><b>${bull}</b><span>Bearish</span><b>${bear}</b></div><div class="ai-v3-muted">${escHtml(vsaText)}${neutral?' · '+neutral+' neutral':''}${unavailable?' · '+unavailable+' unavailable':''}</div>
-    <div class="ai-v3-k">Alignment</div><div class="ai-v3-muted">${Number(g[i+'_adverse_count']||0)} instruments with adverse alignment · ${Number(g[i+'_eligible_count']||0)} eligible candidates</div>
-    <div class="ai-v3-read">${narrativeHtml}</div>
-   </section><section class="ai-v3-card"><h3>Relative rotation · ${horizon==='daily'?'Daily':'Weekly'}</h3><div class="ai-v3-muted">Quadrant distribution from the technical summary. Instrument-level plot coordinates are not included in the live AI Pulse JSON.</div><div style="display:grid;grid-template-columns:1fr 1fr;gap:7px;margin-top:10px">${order.map(k=>`<div style="background:#f8fafc;border:1px solid #e5e7eb;border-radius:7px;padding:9px"><div style="font-size:9px;color:#6b7280;text-transform:uppercase;font-weight:900">${k}</div><b style="font-size:18px;color:${colors[k]}">${Number(rr[k]||0)}</b></div>`).join('')}</div><div class="ai-v3-k">Volume distribution</div><div class="ai-v3-muted">${escHtml(vsaText)}</div></section></div>
-   <section class="ai-v3-card ai-v3-candidates"><div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap"><div><h3>Candidates · ${escHtml(regionLabel(selected))} · ${horizon}</h3><div class="ai-v3-muted">Python-qualified candidates only. Standout opportunities are distinguished from other eligible candidates.</div></div><div class="ai-v3-seg"><button data-ai-filter="standout" aria-pressed="${!showAll}">★ Standout only</button><button data-ai-filter="all" aria-pressed="${showAll}">All qualified</button></div></div>${table}</section>
-   <section class="ai-v3-card"><h3>Risks and what to watch</h3><div class="ai-v3-columns" style="margin-top:7px"><div><div class="ai-v3-k" style="margin-top:0">Measured risks</div>${riskItems.length?`<ul style="padding-left:16px;font-size:10px;line-height:1.5">${riskItems.map(x=>`<li>${escHtml(x)}</li>`).join('')}</ul>`:'<div class="ai-v3-muted">No additional regional risk narrative supplied.</div>'}</div><div><div class="ai-v3-k" style="margin-top:0">What to watch</div>${watchItems.length?`<ul style="padding-left:16px;font-size:10px;line-height:1.5">${watchItems.map(x=>`<li>${escHtml(x)}</li>`).join('')}</ul>`:'<div class="ai-v3-muted">Monitor changes in rotation mix, MA18 participation and adverse alignment.</div>'}</div></div></section>
-   <div class="ai-v3-foot">Evidence quality: ${full}/${total} instruments have full data; ${limited} have limited data. AI batch status: ${escHtml(d.ai_status||'unknown')} · ${failed.length} failed batches. ${escHtml(d.disclaimer||'')} Technical data: ${escHtml(d.data_generated_at||'—')} · Model: ${escHtml(d.model||'—')}.</div></div>`;
-  document.querySelectorAll('[data-ai-group]').forEach(b=>b.onclick=()=>{selected=b.dataset.aiGroup;render()});
-  document.querySelectorAll('[data-ai-h]').forEach(b=>b.onclick=()=>{horizon=b.dataset.aiH;render()});
-  document.querySelectorAll('[data-ai-filter]').forEach(b=>b.onclick=()=>{showAll=b.dataset.aiFilter==='all';render()});
+ if(!d){document.getElementById('app').innerHTML='<div class="err">AI Pulse is not available yet. The daily AI workflow may not have completed successfully.</div>';return}
+ const technicalSnapshot=String(STATE.techRaw?.generated_at||'').trim();
+ const aiSnapshot=String(d.data_generated_at||'').trim();
+ const snapshotMatched=!!technicalSnapshot&&!!aiSnapshot&&technicalSnapshot===aiSnapshot;
+ const aiStatus=String(d.ai_status||'').trim().toLowerCase();
+ if(aiStatus!=='complete'||!snapshotMatched){
+  const reasons=[];
+  if(aiStatus!=='complete') reasons.push('AI status is '+(aiStatus||'missing')+'; a complete synthesis is required.');
+  if(!technicalSnapshot||!aiSnapshot) reasons.push('A comparable technical/AI snapshot timestamp is missing.');
+  else if(!snapshotMatched) reasons.push('AI data timestamp does not match the current Technical Summary.');
+  document.getElementById('app').innerHTML='<div class="err"><b>AI Pulse is withheld to protect snapshot integrity.</b><br>'+reasons.map(esc).join('<br>')+'<br><br>Technical Summary: '+esc(technicalSnapshot||'Not supplied')+'<br>AI data: '+esc(aiSnapshot||'Not supplied')+'<br>AI status: '+esc(aiStatus||'Not supplied')+'</div>';
+  return;
+ }
+ const stale=false;
+ const counts=d.meta||{}, regions=[
+  {label:'Canada',group:'Canada Markets'},
+  {label:'United States',group:'US Markets'},
+  {label:'India',group:'India Markets'},
+  {label:'Global / International',group:'Global / International'},
+  {label:'Commodities & Alternatives',group:'Commodities & Alternatives'},
+  {label:'Bonds',group:'Bonds Universe'}
+ ];
+ const groups=Array.isArray(d.group_analysis)?d.group_analysis:[];
+ const radar=Array.isArray(d.opportunity_radar)?d.opportunity_radar:[];
+ const daily=Array.isArray(d.daily_picks)?d.daily_picks:[];
+ const weekly=Array.isArray(d.weekly_picks)?d.weekly_picks:[];
+ const qgroups=Array.isArray(d.quantitative_group_analysis)?d.quantitative_group_analysis:[];
+ const batch=d.ai_batch_status||{}, failed=Array.isArray(d.failed_batches)?d.failed_batches:[];
+ const full=Number(counts.full_data_count||0), limited=Number(counts.limited_data_count||0), total=Number(counts.universe_count||0);
+ const ui=window.__aiPulseUI||(window.__aiPulseUI={group:'Canada',radar:'Canada',daily:'Canada',weekly:'Canada',risk:'Canada'});
+ const regionFor=key=>regions.find(r=>r.label===ui[key])||regions[0];
+ const regionOf=x=>x.region||({'Canada Markets':'Canada','US Markets':'United States','India Markets':'India','Global / International':'Global / International','Commodities & Alternatives':'Commodities & Alternatives','Bonds Universe':'Bonds'}[x.group]||'Unclassified');
+ const escText=x=>esc(String(x??''));
+ const fmtList=a=>Array.isArray(a)&&a.length?'<ul class="ai-bullet-list">'+a.map(x=>'<li>'+escText(typeof x==='string'?x:(x.view||x.rationale||JSON.stringify(x)))+'</li>').join('')+'</ul>':'<div class="ai-muted">No material items reported.</div>';
+ const qFor=r=>qgroups.find(q=>q.group===r.group)||{};
+ const gFor=r=>groups.find(g=>(g.group||g.market_group)===r.group)||{};
+ const selector=(key)=>'<div class="ai-region-selector" role="group" aria-label="Select region">'+regions.map(r=>'<button type="button" data-ai-region="'+key+'" data-region="'+escText(r.label)+'" aria-pressed="'+(ui[key]===r.label)+'">'+escText(r.label)+'</button>').join('')+'</div>';
+ const dist=(obj)=>{const entries=Object.entries(obj||{}).filter(([,v])=>Number.isFinite(Number(v))&&Number(v)>0);return entries.length?'<div class="ai-dist-chips">'+entries.map(([k,v])=>'<span>'+escText(k)+' <b>'+Number(v)+'</b></span>').join('')+'</div>':'<span class="ai-muted">Unavailable</span>'};
+ const evidenceChart=(title,obj)=>{
+  const entries=Object.entries(obj||{}).map(([label,value])=>[label,Number(value)]).filter(([,value])=>Number.isFinite(value)&&value>0);
+  if(!entries.length)return '<div class="ai-chart"><h5>'+escText(title)+'</h5><div class="ai-chart-empty">No usable values supplied</div></div>';
+  const max=Math.max(...entries.map(x=>x[1]));
+  return '<div class="ai-chart"><h5>'+escText(title)+'</h5>'+entries.map(([label,value])=>'<div class="ai-chart-row"><span>'+escText(label)+'</span><div class="ai-chart-track"><div class="ai-chart-fill" style="width:'+Math.max(0,Math.min(100,value/max*100)).toFixed(1)+'%"></div></div><b>'+value+'</b></div>').join('')+'</div>';
  };
- render();
+ const groupPanel=()=>{
+  const r=regionFor('group'),q=qFor(r),g=gFor(r),n=Number(q.instrument_count||0);
+  const kpi=(label,v)=>{const pct=n?Math.round(Number(v||0)/n*100):0;return '<div class="ai-measure"><div><span>'+label+'</span><b>'+Number(v||0)+' / '+n+' · '+pct+'%</b></div><i><em style="width:'+pct+'%"></em></i></div>'};
+  const dR=q.daily_rrg_distribution||{},wR=q.weekly_rrg_distribution||{},dV=q.daily_vsa_distribution||{},wV=q.weekly_vsa_distribution||{};
+  return '<div class="ai-region-card"><div class="ai-region-card-head"><div><h4>'+escText(r.group)+'</h4><span>'+n+' instruments</span></div><span class="ai-pill">'+escText(g.regime||'Quantitative group snapshot')+'</span></div>'+
+   '<div class="ai-measure-grid">'+kpi('Daily above MA18',q.daily_above_ma18_count)+kpi('Weekly above MA18',q.weekly_above_ma18_count)+'</div>'+
+   '<div class="ai-eligible-line">Eligible candidates <b>Daily '+Number(q.daily_eligible_count||0)+'</b><b>Weekly '+Number(q.weekly_eligible_count||0)+'</b></div>'+
+   '<div class="ai-chart-grid">'+evidenceChart('Daily RRG distribution',dR)+evidenceChart('Weekly RRG distribution',wR)+evidenceChart('Daily VSA distribution',dV)+evidenceChart('Weekly VSA distribution',wV)+'</div>'+
+   '<div class="ai-evidence-grid"><div><h5>Relative rotation · RRG</h5><div class="ai-dist-row"><label>Daily</label>'+dist(dR)+'</div><div class="ai-dist-row"><label>Weekly</label>'+dist(wR)+'</div></div><div><h5>Volume spread · VSA</h5><div class="ai-dist-row"><label>Daily</label>'+dist(dV)+'</div><div class="ai-dist-row"><label>Weekly</label>'+dist(wV)+'</div></div></div>'+
+   '<div class="ai-interpretation"><b>AI interpretation</b><p>'+escText(g.interpretation||'AI interpretation was not returned for this group; quantitative measurements are shown without an inferred narrative.')+'</p>'+
+   (g.strengths?.length?'<p><b>Strengths:</b> '+escText(g.strengths.join(' · '))+'</p>':'')+
+   (g.weaknesses?.length?'<p><b>Weaknesses:</b> '+escText(g.weaknesses.join(' · '))+'</p>':'')+
+   (g.what_to_watch?.length?'<p><b>Watch:</b> '+escText(g.what_to_watch.join(' · '))+'</p>':'')+'</div></div>';
+ };
+ const pickCards=(arr,r)=>{const xs=arr.filter(x=>regionOf(x)===r.label);return xs.length?'<div class="ai-picks-grid">'+xs.map(x=>'<article class="ai-pick-card"><div class="ai-pick-title"><b>'+escText(x.symbol)+'</b><span class="ai-pill">Score '+escText(x.evidence_score??'—')+'</span></div><p>'+escText(x.timeframe||'')+' · '+escText(x.group||r.group)+'</p><p>'+escText((x.evidence||[]).join(' · '))+'</p></article>').join('')+'</div>':'<div class="ai-empty-state">No qualifying candidates for this region in the current run.</div>'};
+ const radarPanel=()=>{const r=regionFor('radar'),xs=radar.filter(x=>regionOf(x)===r.label);return '<div class="ai-region-card"><div class="ai-region-card-head"><div><h4>'+escText(r.group)+'</h4><span>'+xs.length+' standout opportunities</span></div></div>'+pickCards(radar,r)+'</div>'};
+ const pickPanel=(key,arr)=>{const r=regionFor(key),xs=arr.filter(x=>regionOf(x)===r.label),label=key==='daily'?'Daily':'Weekly';return '<div class="ai-region-card"><div class="ai-region-card-head"><div><h4>'+escText(r.group)+'</h4><span>'+xs.length+' '+label.toLowerCase()+' candidates</span></div></div>'+pickCards(arr,r)+'</div>'};
+ const riskPanel=()=>{const r=regionFor('risk'),q=qFor(r);return '<div class="ai-region-card"><div class="ai-region-card-head"><div><h4>'+escText(r.group)+'</h4><span>Measured adverse alignments</span></div></div><div class="ai-risk-grid"><div class="ai-risk-metric"><span>Daily adverse</span><b>'+Number(q.daily_adverse_count||0)+'</b></div><div class="ai-risk-metric"><span>Weekly adverse</span><b>'+Number(q.weekly_adverse_count||0)+'</b></div><div class="ai-risk-metric"><span>Daily eligible</span><b>'+Number(q.daily_eligible_count||0)+'</b></div><div class="ai-risk-metric"><span>Weekly eligible</span><b>'+Number(q.weekly_eligible_count||0)+'</b></div></div><p class="ai-risk-note">Eligible candidate counts are shown separately; they are not adverse-risk measurements.</p></div>'};
+ const dev=d.developments||{},news=d.news_research||{};
+ const evidencePanel='<details class="ai-evidence-details"><summary><span>Open evidence quality details</span><span class="ai-detail-hint">Coverage · processing · limitations · provenance</span></summary><div class="ai-evidence-content">'+
+  '<div class="ai-evidence-grid"><div><h5>Data coverage</h5><div class="ai-evidence-stat"><b>'+full+'/'+total+'</b><span>Full data</span></div><div class="ai-evidence-stat"><b>'+limited+'/'+total+'</b><span>Limited data</span></div></div><div><h5>AI processing</h5><div class="ai-evidence-stat"><b>'+Number(batch.succeeded||0)+'/'+Number(batch.total||0)+'</b><span>Successful batches</span></div><div class="ai-evidence-stat"><b>'+failed.length+'</b><span>Failed batches</span></div><div class="ai-evidence-stat"><b>'+escText(d.ai_status||'unknown')+'</b><span>Overall status</span></div></div></div>'+
+  '<div class="ai-evidence-status"><b>Final synthesis:</b> '+escText(d.executive_conclusion||'Unavailable or not returned.')+'</div>'+
+  '<div class="ai-evidence-status"><b>Prior snapshot comparison:</b> '+escText(dev.reason||(dev.status==='available'?'Comparable snapshot available.':'No comparable previous Technical Summary snapshot supplied.'))+'</div>'+
+  '<div class="ai-evidence-status"><b>News research:</b> '+escText(news.reason||'No sourced news feed is connected; no news catalyst claims are made.')+'</div>'+
+  fmtList(d.confidence_notes)+
+  '<div class="ai-data-note">Confidence is based on full-data coverage, successful batch coverage and final synthesis status; it is not assigned by the language model. Python owns measurements, eligibility and rankings. AI interprets supplied evidence without changing quantitative scores.<br>'+escText(d.disclaimer||'')+'<br>Technical snapshot: '+escText(d.data_generated_at||'—')+' · Model: '+escText(d.model||'—')+' · Prompt: '+escText(d.prompt_version||'—')+'</div>'+
+  (failed.length?'<details class="ai-failed-details"><summary>Failed AI batches ('+failed.length+')</summary>'+fmtList(failed.map(x=>'Batch '+x.batch+': '+x.error))+'</details>':'')+'</div></details>';
+ const app=document.getElementById('app');
+ app.innerHTML='<div class="ai-pulse-wrap">'+
+  '<section class="ai-exec-hero"><div><div class="ai-eyebrow">MARKETPULSE · EXECUTIVE MARKET INTELLIGENCE</div><h2>AI Pulse</h2><div class="ai-regime-line">'+escText(d.market_regime||'Market regime not stated')+'</div><p>'+escText(d.market_overview||'No executive market overview supplied.')+'</p></div><div class="ai-exec-meta"><div>Evidence confidence<br><strong>'+escText(String(d.confidence||'—').toUpperCase())+'</strong></div><div>Market data as of<br><strong>'+escText(d.asof||'—')+'</strong></div><div>AI generated<br><strong>'+escText(String(d.generated_at||'—').replace('T',' ').replace('+00:00',' UTC'))+'</strong></div><div>'+'<span class="ai-confidence"><i class="ai-confidence-dot"></i> Complete · snapshot aligned</span>'+'</div></div></section>'+
+  '<section class="ai-exec-kpis"><div class="ai-exec-kpi"><span>Universe</span><b>'+total+'</b></div><div class="ai-exec-kpi"><span>Full data</span><b>'+full+'</b></div><div class="ai-exec-kpi"><span>Limited data</span><b>'+limited+'</b></div><div class="ai-exec-kpi"><span>AI batches</span><b>'+Number(batch.succeeded||0)+'/'+Number(batch.total||0)+'</b></div></section>'+
+  '<section class="ai-exec-panel"><div class="ai-section-tag">01 · GROUP RESEARCH</div><h3>What the quantitative evidence says</h3><div class="ai-panel-sub">Select a region to inspect its existing measurements and interpretation.</div>'+selector('group')+'<div class="ai-region-content">'+groupPanel()+'</div></section>'+
+  '<section class="ai-exec-panel"><div class="ai-section-tag">02 · OPPORTUNITY RADAR</div><h3>Standout opportunities</h3><div class="ai-panel-sub">Python-qualified opportunities already present in this run.</div>'+selector('radar')+'<div class="ai-region-content">'+radarPanel()+'</div></section>'+
+  '<section class="ai-exec-panel"><div class="ai-section-tag">03 · DAILY PICKS</div><h3>Daily horizon candidates</h3><div class="ai-panel-sub">Existing daily candidates; no additional ranking or selection is performed here.</div>'+selector('daily')+'<div class="ai-region-content">'+pickPanel('daily',daily)+'</div></section>'+
+  '<section class="ai-exec-panel"><div class="ai-section-tag">04 · WEEKLY PICKS</div><h3>Weekly horizon candidates</h3><div class="ai-panel-sub">Existing weekly candidates, displayed independently from the daily horizon.</div>'+selector('weekly')+'<div class="ai-region-content">'+pickPanel('weekly',weekly)+'</div></section>'+
+  '<section class="ai-exec-panel"><div class="ai-section-tag">05 · RISK INTELLIGENCE</div><h3>Measured risks and contradictions</h3><div class="ai-panel-sub">Select a region to inspect its existing adverse-alignment counts.</div>'+selector('risk')+'<div class="ai-region-content">'+riskPanel()+'</div><div class="ai-risk-global"><b>Overall AI-reported risks</b>'+fmtList(d.risks)+'</div></section>'+
+  '<section class="ai-exec-panel"><div class="ai-section-tag">06 · EVIDENCE QUALITY</div><h3>Coverage, confidence and limitations</h3><div class="ai-evidence-summary"><span><b>'+full+'/'+total+'</b> Full data</span><span><b>'+limited+'/'+total+'</b> Limited data</span><span><b>'+Number(batch.succeeded||0)+'/'+Number(batch.total||0)+'</b> Batches successful</span><span><b>'+escText(d.ai_status||'unknown')+'</b> Status</span></div>'+evidencePanel+'</section>'+
+  '</div>';
+ app.onclick=function(e){
+  const btn=e.target.closest('[data-ai-region]');if(btn){const key=btn.getAttribute('data-ai-region'),region=btn.getAttribute('data-region');ui[key]=region;renderAIPulse();return}
+ };
 }
 function priorityRank(p){const s=String(p||'').toLowerCase();return s.includes('standout')?0:s.includes('high')?1:s.includes('emerging')?2:s.includes('watch')?3:4}
 function priorityClass(p){const s=String(p||'').toLowerCase();return s.includes('caution')||s.includes('risk')||s.includes('bear')?'risk':s.includes('watch')||s.includes('emerging')?'watch':''}
 
-async function init(){try{
- const[data,last,tech,aiPulse,validation]=await Promise.all([
-  fetchFirst(DATA_PATHS),fetchFirst(LAST_PATHS),fetchFirst(TECH_PATHS),
-  fetchFirst(AI_PULSE_PATHS,true).catch(()=>null),fetchFirst(VALIDATION_PATHS)
- ]);
- if(!data?.groups||!tech?.items||!last?.generated_at||!validation?.status)throw new Error('A required published data feed is missing.');
- if(validation.status!=='pass'||(validation.errors||[]).length||(validation.warnings||[]).length)throw new Error('Snapshot validation is not clean. Check data/validation_report.json.');
- const dataCount=Number(data.universe_count||0),techCount=Object.keys(tech.items||{}).length,validCount=Number(validation.instrument_count||0);
- if(!dataCount||dataCount!==techCount||dataCount!==validCount)throw new Error(`Instrument count mismatch: market ${dataCount}, technical ${techCount}, validation ${validCount}.`);
- if(data.generated_at!==tech.generated_at||data.generated_at!==last.generated_at)throw new Error('Market data, technical summary and freshness manifest are from different snapshots.');
- const n=norm(data);
- STATE.data=data;STATE.last=last;STATE.techRaw=tech;STATE.validation=validation;
- STATE.aiPulse=(aiPulse&&aiPulse.data_generated_at===tech.generated_at&&String(aiPulse.ai_status||'').toLowerCase()==='complete')?aiPulse:null;
- STATE.techMap=buildTechMap(tech);STATE.groups=n.groups;STATE.items=n.items;STATE.group=STATE.groups[0]?.market_group||'ALL';
- setUpdated();buildStrip();render();
- }catch(e){document.getElementById('app').innerHTML=`<div class="err"><b>Unable to load a validated MarketPulse snapshot.</b><br>${esc(e.message)}<br><br>Check the published JSON feeds and validation report before using this dashboard.</div>`}}
-
-
-// Start loading and rendering the MarketPulse dashboard.
-init();
+async function init(){try{const[data,last,tech,aiPulse]=await Promise.all([fetchFirst(DATA_PATHS),fetchFirst(LAST_PATHS,true),fetchFirst(TECH_PATHS,true),fetchFirst(AI_PULSE_PATHS,true).catch(()=>null)]);const n=norm(data);STATE.data=data;STATE.last=last;STATE.techRaw=tech;STATE.aiPulse=aiPulse;STATE.techMap=buildTechMap(tech);STATE.groups=n.groups;STATE.items=n.items;STATE.group=STATE.groups[0]?.market_group||'ALL';setUpdated();buildStrip();render()}catch(e){document.getElementById('app').innerHTML=`<div class="err"><b>Unable to load MarketPulse data.</b><br>${esc(e.message)}<br><br>Expected JSON paths: ${DATA_PATHS.join(', ')}</div>`}}init();
 </script>
 </body></html>

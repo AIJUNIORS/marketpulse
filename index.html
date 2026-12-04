@@ -380,14 +380,38 @@ function renderAIPulse(){
  const aiSnapshot=String(d.data_generated_at||'').trim();
  const snapshotMatched=!!technicalSnapshot&&!!aiSnapshot&&technicalSnapshot===aiSnapshot;
  const aiStatus=String(d.ai_status||'').trim().toLowerCase();
- if(aiStatus!=='complete'||!snapshotMatched){
+ const isIncremental=String(d.report_type||'')==='incremental_regional_comprehensive_ai_pulse';
+ const regionalBuckets=['east','west_us','west_canada_global','west_others'];
+ const regionalRecords=d.regions&&typeof d.regions==='object'?d.regions:{};
+ const validRegionalBuckets=regionalBuckets.filter(bucket=>{
+  const r=regionalRecords[bucket]||{},a=r.ai||{},o=r.opportunity||{};
+  return r.status==='complete'&&a.bucket===bucket&&a.ai_status==='complete'&&
+   o.bucket===bucket&&o.source_generated_at===r.data_generated_at&&
+   a.data_generated_at===r.data_generated_at;
+ });
+ const validIncremental=isIncremental&&validRegionalBuckets.length===Number(d.regional_count||0)&&validRegionalBuckets.length>0;
+ if(isIncremental?!validIncremental:(aiStatus!=='complete'||!snapshotMatched)){
   const reasons=[];
-  if(aiStatus!=='complete') reasons.push('AI status is '+(aiStatus||'missing')+'; a complete synthesis is required.');
-  if(!technicalSnapshot||!aiSnapshot) reasons.push('A comparable technical/AI snapshot timestamp is missing.');
-  else if(!snapshotMatched) reasons.push('AI data timestamp does not match the current Technical Summary.');
+  if(isIncremental){
+   reasons.push('Regional AI report failed its internal region/snapshot validation.');
+   reasons.push('Validated regional sections: '+validRegionalBuckets.length+'/4.');
+  }else{
+   if(aiStatus!=='complete') reasons.push('AI status is '+(aiStatus||'missing')+'; a complete synthesis is required.');
+   if(!technicalSnapshot||!aiSnapshot) reasons.push('A comparable technical/AI snapshot timestamp is missing.');
+   else if(!snapshotMatched) reasons.push('AI data timestamp does not match the current Technical Summary.');
+  }
   document.getElementById('app').innerHTML='<div class="err"><b>AI Pulse is withheld to protect snapshot integrity.</b><br>'+reasons.map(esc).join('<br>')+'<br><br>Technical Summary: '+esc(technicalSnapshot||'Not supplied')+'<br>AI data: '+esc(aiSnapshot||'Not supplied')+'<br>AI status: '+esc(aiStatus||'Not supplied')+'</div>';
   return;
  }
+ const globalSynthesisStatus=String(d.global_synthesis_status||d.global_synthesis?.status||'pending').toLowerCase();
+ const globalSynthesisUpdated=d.global_synthesis?.generated_at?String(d.global_synthesis.generated_at).replace('T',' ').replace('+00:00',' UTC'):'Not yet completed';
+ const statusOrder=[['east','East'],['west_us','West US'],['west_canada_global','West Canada & Global'],['west_others','West Others']];
+ const escText=x=>esc(String(x??''));
+ const regionalStatusHtml=isIncremental?'<section class="ai-exec-panel"><div class="ai-section-tag">REGIONAL REFRESH STATUS</div><h3>Comprehensive regional intelligence</h3><div class="ai-panel-sub">Each region updates after its own workflow. Source dates remain independent because markets close at different times.</div><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:8px;margin-top:10px">'+statusOrder.map(([key,label])=>{
+  const x=(d.regional_status||{})[key]||{},available=x.status==='complete';
+  const updated=x.generated_at?String(x.generated_at).replace('T',' ').replace('+00:00',' UTC').slice(0,19):'No completed run';
+  return '<article class="ai-region-card"><div class="ai-region-card-head"><h4>'+label+'</h4><span class="ai-pill">'+(available?'Available':'Awaiting')+'</span></div><div class="ai-muted">Data as of: '+escText(x.asof||'—')+'</div><div class="ai-muted">AI updated: '+escText(updated)+'</div><div class="ai-muted">'+Number(x.instrument_count||0)+' instruments · '+escText(x.confidence||'—')+' confidence</div></article>';
+ }).join('')+'</div><div class="ai-evidence-status" style="margin-top:10px"><b>Global synthesis:</b> '+escText(globalSynthesisStatus)+' · '+escText(globalSynthesisUpdated)+(globalSynthesisStatus==='complete'?'':' · Pending refresh after the latest regional update.')+'</div></section>':'';
  const stale=false;
  const counts=d.meta||{}, regions=[
   {label:'Canada',group:'Canada Markets'},
@@ -405,9 +429,17 @@ function renderAIPulse(){
  const batch=d.ai_batch_status||{}, failed=Array.isArray(d.failed_batches)?d.failed_batches:[];
  const full=Number(counts.full_data_count||0), limited=Number(counts.limited_data_count||0), total=Number(counts.universe_count||0);
  const ui=window.__aiPulseUI||(window.__aiPulseUI={group:'Canada',radar:'Canada',daily:'Canada',weekly:'Canada',risk:'Canada'});
+ if(isIncremental&&qgroups.length){
+  const firstAvailable=regions.find(r=>qgroups.some(q=>q.group===r.group))?.label;
+  if(firstAvailable){
+   for(const key of ['group','radar','daily','weekly','risk']){
+    const currentGroup=regions.find(r=>r.label===ui[key])?.group;
+    if(!currentGroup||!qgroups.some(q=>q.group===currentGroup)) ui[key]=firstAvailable;
+   }
+  }
+ }
  const regionFor=key=>regions.find(r=>r.label===ui[key])||regions[0];
  const regionOf=x=>x.region||({'Canada Markets':'Canada','US Markets':'United States','India Markets':'India','Global / International':'Global / International','Commodities & Alternatives':'Commodities & Alternatives','Bonds Universe':'Bonds'}[x.group]||'Unclassified');
- const escText=x=>esc(String(x??''));
  const fmtList=a=>Array.isArray(a)&&a.length?'<ul class="ai-bullet-list">'+a.map(x=>'<li>'+escText(typeof x==='string'?x:(x.view||x.rationale||JSON.stringify(x)))+'</li>').join('')+'</ul>':'<div class="ai-muted">No material items reported.</div>';
  const qFor=r=>qgroups.find(q=>q.group===r.group)||{};
  const gFor=r=>groups.find(g=>(g.group||g.market_group)===r.group)||{};
@@ -444,11 +476,11 @@ function renderAIPulse(){
   '<div class="ai-evidence-status"><b>Prior snapshot comparison:</b> '+escText(dev.reason||(dev.status==='available'?'Comparable snapshot available.':'No comparable previous Technical Summary snapshot supplied.'))+'</div>'+
   '<div class="ai-evidence-status"><b>News research:</b> '+escText(news.reason||'No sourced news feed is connected; no news catalyst claims are made.')+'</div>'+
   fmtList(d.confidence_notes)+
-  '<div class="ai-data-note">Confidence is based on full-data coverage, successful batch coverage and final synthesis status; it is not assigned by the language model. Python owns measurements, eligibility and rankings. AI interprets supplied evidence without changing quantitative scores.<br>'+escText(d.disclaimer||'')+'<br>Technical snapshot: '+escText(d.data_generated_at||'—')+' · Model: '+escText(d.model||'—')+' · Prompt: '+escText(d.prompt_version||'—')+'</div>'+
+  '<div class="ai-data-note">Confidence is based on full-data coverage, successful batch coverage and final synthesis status; it is not assigned by the language model. Python owns measurements, eligibility and rankings. AI interprets supplied evidence without changing quantitative scores.<br>'+escText(d.disclaimer||'')+'<br>'+(isIncremental?'Regional source timestamps are displayed independently above.':'Technical snapshot: '+escText(d.data_generated_at||'—'))+' · Model: '+escText(d.model||'—')+' · Prompt: '+escText(d.prompt_version||'—')+'</div>'+
   (failed.length?'<details class="ai-failed-details"><summary>Failed AI batches ('+failed.length+')</summary>'+fmtList(failed.map(x=>'Batch '+x.batch+': '+x.error))+'</details>':'')+'</div></details>';
  const app=document.getElementById('app');
  app.innerHTML='<div class="ai-pulse-wrap">'+
-  '<section class="ai-exec-hero"><div><div class="ai-eyebrow">MARKETPULSE · EXECUTIVE MARKET INTELLIGENCE</div><h2>AI Pulse</h2><div class="ai-regime-line">'+escText(d.market_regime||'Market regime not stated')+'</div><p>'+escText(d.market_overview||'No executive market overview supplied.')+'</p></div><div class="ai-exec-meta"><div>Evidence confidence<br><strong>'+escText(String(d.confidence||'—').toUpperCase())+'</strong></div><div>Market data as of<br><strong>'+escText(d.asof||'—')+'</strong></div><div>AI generated<br><strong>'+escText(String(d.generated_at||'—').replace('T',' ').replace('+00:00',' UTC'))+'</strong></div><div>'+'<span class="ai-confidence"><i class="ai-confidence-dot"></i> Complete · snapshot aligned</span>'+'</div></div></section>'+
+  '<section class="ai-exec-hero"><div><div class="ai-eyebrow">MARKETPULSE · EXECUTIVE MARKET INTELLIGENCE</div><h2>AI Pulse</h2><div class="ai-regime-line">'+escText(d.market_regime||'Market regime not stated')+'</div><p>'+escText(d.market_overview||'No executive market overview supplied.')+'</p></div><div class="ai-exec-meta"><div>Evidence confidence<br><strong>'+escText(String(d.confidence||'—').toUpperCase())+'</strong></div><div>'+(isIncremental?'Latest regional data as of':'Market data as of')+'<br><strong>'+escText(d.asof||'—')+'</strong></div><div>AI generated<br><strong>'+escText(String(d.generated_at||'—').replace('T',' ').replace('+00:00',' UTC'))+'</strong></div><div>'+'<span class="ai-confidence"><i class="ai-confidence-dot"></i> '+escText(isIncremental?(globalSynthesisStatus==='complete'?'Global synthesis complete':validRegionalBuckets.length+'/4 regions updated · global pending'):'Complete · snapshot aligned')+'</span>'+'</div></div></section>'+regionalStatusHtml+
   '<section class="ai-exec-kpis"><div class="ai-exec-kpi"><span>Universe</span><b>'+total+'</b></div><div class="ai-exec-kpi"><span>Full data</span><b>'+full+'</b></div><div class="ai-exec-kpi"><span>Limited data</span><b>'+limited+'</b></div><div class="ai-exec-kpi"><span>AI batches</span><b>'+Number(batch.succeeded||0)+'/'+Number(batch.total||0)+'</b></div></section>'+
   '<section class="ai-exec-panel"><div class="ai-section-tag">01 · GROUP RESEARCH</div><h3>What the quantitative evidence says</h3><div class="ai-panel-sub">Select a region to inspect its existing measurements and interpretation.</div>'+selector('group')+'<div class="ai-region-content">'+groupPanel()+'</div></section>'+
   '<section class="ai-exec-panel"><div class="ai-section-tag">02 · OPPORTUNITY RADAR</div><h3>Standout opportunities</h3><div class="ai-panel-sub">Python-qualified opportunities already present in this run.</div>'+selector('radar')+'<div class="ai-region-content">'+radarPanel()+'</div></section>'+

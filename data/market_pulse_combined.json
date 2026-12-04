@@ -1,8 +1,8 @@
 {
   "schema_version": 5,
-  "generated_at": "2026-12-04T02:31:44+00:00",
+  "generated_at": "2026-12-04T03:08:14+00:00",
   "source_files": {
-    "market_pulse_east.json": "2026-12-04T02:27:38+00:00",
+    "market_pulse_east.json": "2026-12-04T03:00:09+00:00",
     "market_pulse_west_us.json": "2026-12-03T22:10:52+00:00",
     "market_pulse_west_canada_global.json": "2026-12-03T04:37:00+00:00",
     "market_pulse_west_others.json": "2026-12-03T04:38:36+00:00"
@@ -7843,7 +7843,7 @@
           "benchmark_ticker": "^NSEI",
           "group_order": 3,
           "benchmark_symbol": "^NSEI",
-          "last_close": 15.3125,
+          "last_close": 15.31,
           "previous_close": 16.1,
           "last_date": "2026-12-03",
           "price_source": "close",
@@ -7851,33 +7851,33 @@
           "data_status": "ok",
           "rows": 4594,
           "returns": {
-            "daily": -4.8913,
-            "mtd": -2.9011,
-            "ytd": 62.037,
-            "r1m": -1.2097,
-            "r3m": 36.8409,
-            "r6m": -0.3092,
-            "r1y": 12.3441,
-            "weekly": -9.0707,
-            "monthly": -1.2097,
-            "annual": 12.3441
+            "daily": -4.9068,
+            "mtd": -2.9169,
+            "ytd": 62.0106,
+            "r1m": -1.2258,
+            "r3m": 36.8186,
+            "r6m": -0.3255,
+            "r1y": 12.3258,
+            "weekly": -9.0855,
+            "monthly": -1.2258,
+            "annual": 12.3258
           },
           "drawdown": {
-            "current_drawdown_pct": -82.0128,
+            "current_drawdown_pct": -82.0157,
             "max_drawdown_pct": -89.2517,
             "peak_date": "2008-11-17",
             "peak_close": 85.13,
             "days_since_peak": 6590,
-            "recovery_needed_pct": 455.951,
+            "recovery_needed_pct": 456.0418,
             "drawdown_bucket": "severe"
           },
           "drawdown_recovery": {
-            "current_drawdown_pct": -82.0128,
+            "current_drawdown_pct": -82.0157,
             "max_drawdown_pct": -89.2517,
             "peak_date": "2008-11-17",
             "peak_close": 85.13,
             "days_since_peak": 6590,
-            "recovery_needed_pct": 455.951,
+            "recovery_needed_pct": 456.0418,
             "drawdown_bucket": "severe"
           },
           "monthly_returns_by_year": {
@@ -7893,7 +7893,7 @@
               "Sep": 17.4064,
               "Oct": 5.8091,
               "Nov": 4.2581,
-              "Dec": -2.9011
+              "Dec": -2.9169
             },
             "2025": {
               "Jan": 18.2678,
@@ -8147,7 +8147,7 @@
             }
           },
           "annual_returns_by_year": {
-            "2026": 62.037,
+            "2026": 62.0106,
             "2025": -31.0044,
             "2024": -0.8916,
             "2023": -1.2934,
@@ -8168,7 +8168,7 @@
             "2008": 20.4978
           },
           "annual_return_stats": {
-            "average": 1.5757,
+            "average": 1.5744,
             "median": -2.9525,
             "best": 83.638,
             "worst": -45.6956,
@@ -8177,7 +8177,7 @@
           },
           "seasonality": {
             "current_month": "Dec",
-            "current_month_avg_return": -6.8662,
+            "current_month_avg_return": -6.867,
             "current_month_positive_rate": 26.3158,
             "monthly_avg_returns": {
               "Jan": 18.6858,
@@ -8191,7 +8191,7 @@
               "Sep": 4.2119,
               "Oct": 4.2612,
               "Nov": -0.3429,
-              "Dec": -6.8662
+              "Dec": -6.867
             },
             "monthly_positive_rate": {
               "Jan": 94.4444,
@@ -8212,27 +8212,27 @@
             "daily": {
               "timeframe": "daily",
               "source_period_end": "2026-12-03",
-              "close": 15.3125,
-              "ma18": 16.4929,
+              "close": 15.31,
+              "ma18": 16.4928,
               "ma18_position": "Below MA18",
-              "distance_to_ma18_pct": -7.7088,
+              "distance_to_ma18_pct": -7.7255,
               "observations": 4594
             },
             "weekly": {
               "timeframe": "weekly",
               "source_period_end": "2026-12-04",
-              "pivot": 15.4975,
-              "bc": 15.405,
+              "pivot": 15.4967,
+              "bc": 15.4033,
               "tc": 15.59,
-              "s1": 14.305,
-              "s2": 13.2975,
-              "r1": 16.505,
-              "r2": 17.6975,
-              "distance_to_pivot_pct": -1.2082,
-              "distance_to_s1_pct": 6.5796,
-              "distance_to_s2_pct": 13.1592,
-              "distance_to_r1_pct": -7.7878,
-              "distance_to_r2_pct": -15.5755,
+              "s1": 14.3033,
+              "s2": 13.2967,
+              "r1": 16.5033,
+              "r2": 17.6967,
+              "distance_to_pivot_pct": -1.2192,
+              "distance_to_s1_pct": 6.5752,
+              "distance_to_s2_pct": 13.1505,
+              "distance_to_r1_pct": -7.7945,
+              "distance_to_r2_pct": -15.5889,
               "price_position": {
                 "above_pivot": false,
                 "below_pivot": true,
@@ -8242,27 +8242,27 @@
               },
               "technical_signal": "Watch",
               "signal": "Watch",
-              "close": 15.3125,
-              "ma18": 13.8379,
+              "close": 15.31,
+              "ma18": 13.8378,
               "ma18_position": "Above MA18",
-              "distance_to_ma18_pct": 9.6299,
+              "distance_to_ma18_pct": 9.6161,
               "observations": 979
             },
             "monthly": {
               "timeframe": "monthly",
               "source_period_end": "2026-12-31",
-              "pivot": 15.3775,
-              "bc": 15.345,
+              "pivot": 15.3767,
+              "bc": 15.3433,
               "tc": 15.41,
-              "s1": 14.425,
-              "s2": 13.5375,
-              "r1": 16.265,
-              "r2": 17.2175,
-              "distance_to_pivot_pct": -0.4245,
-              "distance_to_s1_pct": 5.7959,
-              "distance_to_s2_pct": 11.5918,
-              "distance_to_r1_pct": -6.2204,
-              "distance_to_r2_pct": -12.4408,
+              "s1": 14.4233,
+              "s2": 13.5367,
+              "r1": 16.2633,
+              "r2": 17.2167,
+              "distance_to_pivot_pct": -0.4354,
+              "distance_to_s1_pct": 5.7914,
+              "distance_to_s2_pct": 11.5828,
+              "distance_to_r1_pct": -6.2269,
+              "distance_to_r2_pct": -12.4537,
               "price_position": {
                 "above_pivot": false,
                 "below_pivot": true,
@@ -8276,18 +8276,18 @@
             "annual": {
               "timeframe": "annual",
               "source_period_end": "2026-12-31",
-              "pivot": 17.7308,
-              "bc": 16.5217,
+              "pivot": 17.73,
+              "bc": 16.52,
               "tc": 18.94,
-              "s1": 6.5517,
-              "s2": -2.2092,
-              "r1": 26.4917,
-              "r2": 37.6708,
-              "distance_to_pivot_pct": -15.7932,
-              "distance_to_s1_pct": 57.2136,
-              "distance_to_s2_pct": 114.4272,
-              "distance_to_r1_pct": -73.0068,
-              "distance_to_r2_pct": -146.0136,
+              "s1": 6.55,
+              "s2": -2.21,
+              "r1": 26.49,
+              "r2": 37.67,
+              "distance_to_pivot_pct": -15.8067,
+              "distance_to_s1_pct": 57.2175,
+              "distance_to_s2_pct": 114.435,
+              "distance_to_r1_pct": -73.0242,
+              "distance_to_r2_pct": -146.0483,
               "price_position": {
                 "above_pivot": false,
                 "below_pivot": true,
@@ -8302,7 +8302,7 @@
               "timeframe": "daily_signal",
               "reference_timeframe": "monthly",
               "source_period_end": "2026-11-30",
-              "close": 15.3125,
+              "close": 15.31,
               "reference_high": 18.65,
               "reference_low": 11.62,
               "reference_close": 16.16,
@@ -8316,11 +8316,11 @@
               "signal": "Good Buy",
               "technical_signal": "Good Buy",
               "signal_level": "Between S1–Pivot",
-              "distance_to_pivot_pct": -1.0721,
-              "distance_to_s1_pct": 19.6517,
-              "distance_to_s2_pct": 44.8381,
-              "distance_to_r1_pct": -26.2585,
-              "distance_to_r2_pct": -46.9823,
+              "distance_to_pivot_pct": -1.0886,
+              "distance_to_s1_pct": 19.6386,
+              "distance_to_s2_pct": 44.8291,
+              "distance_to_r1_pct": -26.2791,
+              "distance_to_r2_pct": -47.0063,
               "price_position": {
                 "above_pivot": false,
                 "below_pivot": true,
@@ -8333,7 +8333,7 @@
               "timeframe": "weekly_signal",
               "reference_timeframe": "annual",
               "source_period_end": "2025-12-31",
-              "close": 15.3125,
+              "close": 15.31,
               "reference_high": 23.19,
               "reference_low": 8.86,
               "reference_close": 9.48,
@@ -8347,11 +8347,11 @@
               "signal": "Risk On",
               "technical_signal": "Risk On",
               "signal_level": "Above Pivot",
-              "distance_to_pivot_pct": 9.5946,
-              "distance_to_s1_pct": 70.634,
-              "distance_to_s2_pct": 103.1782,
-              "distance_to_r1_pct": -22.9497,
-              "distance_to_r2_pct": -83.9891,
+              "distance_to_pivot_pct": 9.5798,
+              "distance_to_s1_pct": 70.6292,
+              "distance_to_s2_pct": 103.1788,
+              "distance_to_r1_pct": -22.9697,
+              "distance_to_r2_pct": -84.0192,
               "price_position": {
                 "above_pivot": true,
                 "below_pivot": false,
@@ -8364,27 +8364,27 @@
           "signals": {
             "weekly": {
               "technical_signal": "Watch",
-              "return_pct": -9.0707,
+              "return_pct": -9.0855,
               "combined_signal": "Watch"
             },
             "monthly": {
               "technical_signal": "Watch",
-              "return_pct": -1.2097,
+              "return_pct": -1.2258,
               "combined_signal": "Watch"
             },
             "annual": {
               "technical_signal": "Watch",
-              "return_pct": 12.3441,
+              "return_pct": 12.3258,
               "combined_signal": "Watch"
             }
           },
           "relative_strength": {
             "benchmark_symbol": "^NSEI",
-            "mtd_vs_benchmark": -1.9559,
-            "ytd_vs_benchmark": 63.9418,
-            "r1m_vs_benchmark": -10.6279,
-            "r3m_vs_benchmark": 30.329,
-            "r1y_vs_benchmark": 13.5421
+            "mtd_vs_benchmark": -1.9717,
+            "ytd_vs_benchmark": 63.9154,
+            "r1m_vs_benchmark": -10.644,
+            "r3m_vs_benchmark": 30.3067,
+            "r1y_vs_benchmark": 13.5238
           }
         },
         {

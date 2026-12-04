@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T13:38:29+00:00",
+  "generated_at": "2026-12-04T02:31:44+00:00",
   "price_source": "close",
   "items": {
     "^NSEI": {
@@ -3671,16 +3671,16 @@
       "market_group": "India Markets",
       "last_close": 92.874,
       "returns": {
-        "daily": 0.377,
+        "daily": -0.1203,
         "mtd": 0.6554,
         "ytd": 3.237,
-        "r1m": -1.7367,
-        "r3m": -2.0554,
-        "r6m": -3.0139,
-        "r1y": 2.3102,
-        "weekly": 0.69,
-        "monthly": -1.7367,
-        "annual": 2.3102
+        "r1m": -1.6779,
+        "r3m": -2.3528,
+        "r6m": -2.3513,
+        "r1y": 2.1167,
+        "weekly": 0.4587,
+        "monthly": -1.6779,
+        "annual": 2.1167
       },
       "seasonality": {
         "current_month": "Dec",
@@ -4081,7 +4081,7 @@
         "max_drawdown_pct": -16.656,
         "peak_date": "2026-07-24",
         "peak_close": 96.8769,
-        "days_since_peak": 132,
+        "days_since_peak": 133,
         "recovery_needed_pct": 4.31,
         "drawdown_bucket": "mild"
       }
@@ -10303,23 +10303,23 @@
     "^GSPC": {
       "symbol": "^GSPC",
       "market_group": "US Markets",
-      "last_close": 7401.2598,
+      "last_close": 7405.98,
       "returns": {
-        "daily": -0.0397,
-        "mtd": -0.0397,
-        "ytd": 7.9141,
-        "r1m": -1.8583,
-        "r3m": -3.461,
-        "r6m": -2.0178,
-        "r1y": 8.6403,
-        "weekly": 2.7797,
-        "monthly": -1.8583,
-        "annual": 8.6403
+        "daily": 0.0638,
+        "mtd": 0.024,
+        "ytd": 7.983,
+        "r1m": -2.1528,
+        "r3m": -4.4107,
+        "r6m": -2.3513,
+        "r1y": 8.4431,
+        "weekly": 3.1074,
+        "monthly": -2.1528,
+        "annual": 8.4431
       },
       "seasonality": {
         "current_month": "Dec",
-        "current_month_avg_return": 1.2562,
-        "current_month_positive_rate": 73.0,
+        "current_month_avg_return": 1.2568,
+        "current_month_positive_rate": 74.0,
         "monthly_avg_returns": {
           "Jan": 1.1468,
           "Feb": -0.3204,
@@ -10332,7 +10332,7 @@
           "Sep": -1.0068,
           "Oct": 0.4153,
           "Nov": 0.6808,
-          "Dec": 1.2562
+          "Dec": 1.2568
         },
         "monthly_positive_rate": {
           "Jan": 62.6263,
@@ -10346,11 +10346,11 @@
           "Sep": 48.4848,
           "Oct": 59.596,
           "Nov": 55.5556,
-          "Dec": 73.0
+          "Dec": 74.0
         }
       },
       "annual_return_stats": {
-        "average": 7.9225,
+        "average": 7.9232,
         "median": 11.1197,
         "best": 45.9737,
         "worst": -48.7697,
@@ -10358,7 +10358,7 @@
         "years_count": 100
       },
       "annual_returns_by_year": {
-        "2026": 7.9141,
+        "2026": 7.983,
         "2025": 16.6472,
         "2024": 24.011,
         "2023": 24.7295,
@@ -10472,7 +10472,7 @@
           "Sep": 0.263,
           "Oct": -1.1267,
           "Nov": -2.6079,
-          "Dec": -0.0397
+          "Dec": 0.024
         },
         "2025": {
           "Jan": 2.9305,
@@ -11851,35 +11851,35 @@
         }
       },
       "drawdown": {
-        "current_drawdown_pct": -5.3418,
+        "current_drawdown_pct": -5.2814,
         "max_drawdown_pct": -86.1896,
         "peak_date": "2026-10-06",
         "peak_close": 7818.9302,
-        "days_since_peak": 57,
-        "recovery_needed_pct": 5.6432,
+        "days_since_peak": 58,
+        "recovery_needed_pct": 5.5759,
         "drawdown_bucket": "moderate"
       }
     },
     "XQQ.TO": {
       "symbol": "XQQ.TO",
       "market_group": "US Markets",
-      "last_close": 66.22,
+      "last_close": 66.81,
       "returns": {
-        "daily": -0.5855,
-        "mtd": -0.5855,
-        "ytd": 6.583,
-        "r1m": -3.1021,
-        "r3m": -6.4557,
-        "r6m": -11.2689,
-        "r1y": 3.2741,
-        "weekly": 5.0944,
-        "monthly": -3.1021,
-        "annual": 3.2741
+        "daily": 0.891,
+        "mtd": 0.3003,
+        "ytd": 7.5326,
+        "r1m": -3.188,
+        "r3m": -6.6899,
+        "r6m": -9.996,
+        "r1y": 3.4027,
+        "weekly": 5.2292,
+        "monthly": -3.188,
+        "annual": 3.4027
       },
       "seasonality": {
         "current_month": "Dec",
-        "current_month_avg_return": -0.9639,
-        "current_month_positive_rate": 37.5,
+        "current_month_avg_return": -0.9086,
+        "current_month_positive_rate": 43.75,
         "monthly_avg_returns": {
           "Jan": 2.0599,
           "Feb": 0.2715,
@@ -11892,7 +11892,7 @@
           "Sep": -0.3169,
           "Oct": 1.5497,
           "Nov": 2.3592,
-          "Dec": -0.9639
+          "Dec": -0.9086
         },
         "monthly_positive_rate": {
           "Jan": 73.3333,
@@ -11906,11 +11906,11 @@
           "Sep": 56.25,
           "Oct": 62.5,
           "Nov": 62.5,
-          "Dec": 37.5
+          "Dec": 43.75
         }
       },
       "annual_return_stats": {
-        "average": 16.8797,
+        "average": 16.9391,
         "median": 17.3705,
         "best": 52.8518,
         "worst": -33.8178,
@@ -11918,7 +11918,7 @@
         "years_count": 16
       },
       "annual_returns_by_year": {
-        "2026": 6.583,
+        "2026": 7.5326,
         "2025": 15.7288,
         "2024": 25.969,
         "2023": 52.8518,
@@ -11948,7 +11948,7 @@
           "Sep": 4.4382,
           "Oct": -6.9645,
           "Nov": -3.7059,
-          "Dec": -0.5855
+          "Dec": 0.3003
         },
         "2025": {
           "Jan": 2.2226,
@@ -12158,35 +12158,35 @@
         }
       },
       "drawdown": {
-        "current_drawdown_pct": -12.6731,
+        "current_drawdown_pct": -11.895,
         "max_drawdown_pct": -38.6944,
         "peak_date": "2026-10-06",
         "peak_close": 75.83,
-        "days_since_peak": 57,
-        "recovery_needed_pct": 14.5122,
+        "days_since_peak": 58,
+        "recovery_needed_pct": 13.501,
         "drawdown_bucket": "moderate"
       }
     },
     "XUU.TO": {
       "symbol": "XUU.TO",
       "market_group": "US Markets",
-      "last_close": 77.21,
+      "last_close": 77.44,
       "returns": {
-        "daily": -0.1939,
-        "mtd": -0.1939,
-        "ytd": 12.3708,
-        "r1m": -0.3485,
-        "r3m": -0.6306,
-        "r6m": 0.3379,
-        "r1y": 10.4894,
-        "weekly": 3.3048,
-        "monthly": -0.3485,
-        "annual": 10.4894
+        "daily": 0.2979,
+        "mtd": 0.1034,
+        "ytd": 12.7056,
+        "r1m": -1.2245,
+        "r3m": -1.0478,
+        "r6m": 0.1422,
+        "r1y": 10.676,
+        "weekly": 2.029,
+        "monthly": -1.2245,
+        "annual": 10.676
       },
       "seasonality": {
         "current_month": "Dec",
-        "current_month_avg_return": -0.4939,
-        "current_month_positive_rate": 50.0,
+        "current_month_avg_return": -0.4691,
+        "current_month_positive_rate": 58.3333,
         "monthly_avg_returns": {
           "Jan": 0.8206,
           "Feb": -0.1115,
@@ -12199,7 +12199,7 @@
           "Sep": -0.8447,
           "Oct": 1.6839,
           "Nov": 3.6436,
-          "Dec": -0.4939
+          "Dec": -0.4691
         },
         "monthly_positive_rate": {
           "Jan": 72.7273,
@@ -12213,19 +12213,19 @@
           "Sep": 41.6667,
           "Oct": 66.6667,
           "Nov": 83.3333,
-          "Dec": 50.0
+          "Dec": 58.3333
         }
       },
       "annual_return_stats": {
-        "average": 12.3994,
-        "median": 11.2683,
+        "average": 12.4273,
+        "median": 11.4358,
         "best": 32.6809,
         "worst": -15.6093,
         "positive_rate": 91.6667,
         "years_count": 12
       },
       "annual_returns_by_year": {
-        "2026": 12.3708,
+        "2026": 12.7056,
         "2025": 10.0161,
         "2024": 32.6809,
         "2023": 20.8066,
@@ -12251,7 +12251,7 @@
           "Sep": 1.6507,
           "Oct": -2.7662,
           "Nov": -2.2284,
-          "Dec": -0.1939
+          "Dec": 0.1034
         },
         "2025": {
           "Jan": 4.2697,
@@ -12408,35 +12408,35 @@
         }
       },
       "drawdown": {
-        "current_drawdown_pct": -5.8415,
+        "current_drawdown_pct": -5.561,
         "max_drawdown_pct": -28.2172,
         "peak_date": "2026-10-09",
         "peak_close": 82.0,
-        "days_since_peak": 54,
-        "recovery_needed_pct": 6.2039,
+        "days_since_peak": 55,
+        "recovery_needed_pct": 5.8884,
         "drawdown_bucket": "moderate"
       }
     },
     "ZUE.TO": {
       "symbol": "ZUE.TO",
       "market_group": "US Markets",
-      "last_close": 98.51,
+      "last_close": 98.31,
       "returns": {
-        "daily": 0.1118,
-        "mtd": 0.1118,
-        "ytd": 5.9931,
-        "r1m": -2.233,
-        "r3m": -3.8176,
-        "r6m": -3.2318,
-        "r1y": 6.1695,
-        "weekly": 3.26,
-        "monthly": -2.233,
-        "annual": 6.1695
+        "daily": -0.203,
+        "mtd": -0.0915,
+        "ytd": 5.7779,
+        "r1m": -3.9848,
+        "r3m": -5.0604,
+        "r6m": -3.646,
+        "r1y": 5.555,
+        "weekly": 2.1827,
+        "monthly": -3.9848,
+        "annual": 5.555
       },
       "seasonality": {
         "current_month": "Dec",
-        "current_month_avg_return": 0.0219,
-        "current_month_positive_rate": 70.5882,
+        "current_month_avg_return": 0.01,
+        "current_month_positive_rate": 64.7059,
         "monthly_avg_returns": {
           "Jan": 1.1724,
           "Feb": 0.4268,
@@ -12449,7 +12449,7 @@
           "Sep": -0.6946,
           "Oct": 2.1129,
           "Nov": 2.3857,
-          "Dec": 0.0219
+          "Dec": 0.01
         },
         "monthly_positive_rate": {
           "Jan": 68.75,
@@ -12463,11 +12463,11 @@
           "Sep": 58.8235,
           "Oct": 58.8235,
           "Nov": 64.7059,
-          "Dec": 70.5882
+          "Dec": 64.7059
         }
       },
       "annual_return_stats": {
-        "average": 10.8606,
+        "average": 10.8479,
         "median": 12.7322,
         "best": 28.6011,
         "worst": -21.0695,
@@ -12475,7 +12475,7 @@
         "years_count": 17
       },
       "annual_returns_by_year": {
-        "2026": 5.9931,
+        "2026": 5.7779,
         "2025": 14.5226,
         "2024": 23.0267,
         "2023": 23.0584,
@@ -12506,7 +12506,7 @@
           "Sep": 0.0392,
           "Oct": -1.0673,
           "Nov": -2.8082,
-          "Dec": 0.1118
+          "Dec": -0.0915
         },
         "2025": {
           "Jan": 2.8317,
@@ -12731,34 +12731,34 @@
         }
       },
       "drawdown": {
-        "current_drawdown_pct": -5.5151,
+        "current_drawdown_pct": -5.7069,
         "max_drawdown_pct": -35.5631,
         "peak_date": "2026-08-13",
         "peak_close": 104.26,
-        "days_since_peak": 111,
-        "recovery_needed_pct": 5.837,
+        "days_since_peak": 112,
+        "recovery_needed_pct": 6.0523,
         "drawdown_bucket": "moderate"
       }
     },
     "COWZ": {
       "symbol": "COWZ",
       "market_group": "US Markets",
-      "last_close": 69.58,
+      "last_close": 69.73,
       "returns": {
-        "daily": 0.7384,
-        "mtd": 0.7384,
-        "ytd": 15.1224,
-        "r1m": -2.5081,
-        "r3m": -3.7088,
-        "r6m": 7.2276,
-        "r1y": 16.6667,
-        "weekly": 2.6708,
-        "monthly": -2.5081,
-        "annual": 16.6667
+        "daily": 0.2156,
+        "mtd": 0.9556,
+        "ytd": 15.3706,
+        "r1m": -1.4974,
+        "r3m": -3.4612,
+        "r6m": 7.5251,
+        "r1y": 16.977,
+        "weekly": 1.9743,
+        "monthly": -1.4974,
+        "annual": 16.977
       },
       "seasonality": {
         "current_month": "Dec",
-        "current_month_avg_return": -0.7103,
+        "current_month_avg_return": -0.6906,
         "current_month_positive_rate": 63.6364,
         "monthly_avg_returns": {
           "Jan": 2.9322,
@@ -12772,7 +12772,7 @@
           "Sep": -1.7216,
           "Oct": 0.5121,
           "Nov": 3.3938,
-          "Dec": -0.7103
+          "Dec": -0.6906
         },
         "monthly_positive_rate": {
           "Jan": 70.0,
@@ -12790,7 +12790,7 @@
         }
       },
       "annual_return_stats": {
-        "average": 10.3502,
+        "average": 10.3728,
         "median": 8.0543,
         "best": 41.7093,
         "worst": -12.3465,
@@ -12798,7 +12798,7 @@
         "years_count": 11
       },
       "annual_returns_by_year": {
-        "2026": 15.1224,
+        "2026": 15.3706,
         "2025": 6.345,
         "2024": 8.0543,
         "2023": 14.0132,
@@ -12823,7 +12823,7 @@
           "Sep": -7.0842,
           "Oct": 5.5301,
           "Nov": -3.2647,
-          "Dec": 0.7384
+          "Dec": 0.9556
         },
         "2025": {
           "Jan": 2.5981,
@@ -12956,34 +12956,34 @@
         }
       },
       "drawdown": {
-        "current_drawdown_pct": -3.895,
+        "current_drawdown_pct": -3.6878,
         "max_drawdown_pct": -39.6382,
         "peak_date": "2026-08-28",
         "peak_close": 72.4,
-        "days_since_peak": 96,
-        "recovery_needed_pct": 4.0529,
+        "days_since_peak": 97,
+        "recovery_needed_pct": 3.8291,
         "drawdown_bucket": "mild"
       }
     },
     "EQL.TO": {
       "symbol": "EQL.TO",
       "market_group": "US Markets",
-      "last_close": 47.42,
+      "last_close": 47.59,
       "returns": {
-        "daily": 0.2113,
-        "mtd": 0.2113,
-        "ytd": 18.0189,
-        "r1m": 1.8033,
-        "r3m": 3.2441,
-        "r6m": 7.5527,
-        "r1y": 17.2601,
-        "weekly": 1.869,
-        "monthly": 1.8033,
-        "annual": 17.2601
+        "daily": 0.3585,
+        "mtd": 0.5706,
+        "ytd": 18.442,
+        "r1m": 0.6131,
+        "r3m": 3.4116,
+        "r6m": 7.016,
+        "r1y": 17.8554,
+        "weekly": 1.0618,
+        "monthly": 0.6131,
+        "annual": 17.8554
       },
       "seasonality": {
         "current_month": "Dec",
-        "current_month_avg_return": -1.058,
+        "current_month_avg_return": -1.018,
         "current_month_positive_rate": 55.5556,
         "monthly_avg_returns": {
           "Jan": 1.6401,
@@ -12997,7 +12997,7 @@
           "Sep": -1.3803,
           "Oct": 0.907,
           "Nov": 4.1712,
-          "Dec": -1.058
+          "Dec": -1.018
         },
         "monthly_positive_rate": {
           "Jan": 87.5,
@@ -13015,7 +13015,7 @@
         }
       },
       "annual_return_stats": {
-        "average": 10.0082,
+        "average": 10.0552,
         "median": 8.4157,
         "best": 28.888,
         "worst": -8.8729,
@@ -13023,7 +13023,7 @@
         "years_count": 9
       },
       "annual_returns_by_year": {
-        "2026": 18.0189,
+        "2026": 18.442,
         "2025": 4.5836,
         "2024": 19.5435,
         "2023": 8.4157,
@@ -13046,7 +13046,7 @@
           "Sep": -1.9865,
           "Oct": 2.6182,
           "Nov": 1.2853,
-          "Dec": 0.2113
+          "Dec": 0.5706
         },
         "2025": {
           "Jan": 4.6883,
@@ -13157,35 +13157,35 @@
         }
       },
       "drawdown": {
-        "current_drawdown_pct": -1.4342,
+        "current_drawdown_pct": -1.0809,
         "max_drawdown_pct": -33.0843,
         "peak_date": "2026-11-11",
         "peak_close": 48.11,
-        "days_since_peak": 21,
-        "recovery_needed_pct": 1.4551,
+        "days_since_peak": 22,
+        "recovery_needed_pct": 1.0927,
         "drawdown_bucket": "mild"
       }
     },
     "FCUQ.TO": {
       "symbol": "FCUQ.TO",
       "market_group": "US Markets",
-      "last_close": 75.22,
+      "last_close": 75.63,
       "returns": {
-        "daily": -0.0664,
-        "mtd": -0.0664,
-        "ytd": 10.439,
-        "r1m": -0.6734,
-        "r3m": -0.8044,
-        "r6m": 2.3123,
-        "r1y": 6.0836,
-        "weekly": 2.7876,
-        "monthly": -0.6734,
-        "annual": 6.0836
+        "daily": 0.5451,
+        "mtd": 0.4783,
+        "ytd": 11.041,
+        "r1m": -2.4255,
+        "r3m": -1.0726,
+        "r6m": 2.5909,
+        "r1y": 6.5547,
+        "weekly": 2.0235,
+        "monthly": -2.4255,
+        "annual": 6.5547
       },
       "seasonality": {
         "current_month": "Dec",
-        "current_month_avg_return": -0.9598,
-        "current_month_positive_rate": 37.5,
+        "current_month_avg_return": -0.8918,
+        "current_month_positive_rate": 50.0,
         "monthly_avg_returns": {
           "Jan": 0.6027,
           "Feb": -0.0229,
@@ -13198,7 +13198,7 @@
           "Sep": -1.0793,
           "Oct": 1.3094,
           "Nov": 3.9348,
-          "Dec": -0.9598
+          "Dec": -0.8918
         },
         "monthly_positive_rate": {
           "Jan": 87.5,
@@ -13212,11 +13212,11 @@
           "Sep": 50.0,
           "Oct": 62.5,
           "Nov": 87.5,
-          "Dec": 37.5
+          "Dec": 50.0
         }
       },
       "annual_return_stats": {
-        "average": 15.1161,
+        "average": 15.1914,
         "median": 16.1757,
         "best": 31.9483,
         "worst": -12.5558,
@@ -13224,7 +13224,7 @@
         "years_count": 8
       },
       "annual_returns_by_year": {
-        "2026": 10.439,
+        "2026": 11.041,
         "2025": 3.6674,
         "2024": 31.9223,
         "2023": 19.5068,
@@ -13246,7 +13246,7 @@
           "Sep": 0.5645,
           "Oct": -2.0299,
           "Nov": -1.0692,
-          "Dec": -0.0664
+          "Dec": 0.4783
         },
         "2025": {
           "Jan": 2.5982,
@@ -13348,35 +13348,35 @@
         }
       },
       "drawdown": {
-        "current_drawdown_pct": -4.4218,
+        "current_drawdown_pct": -3.9009,
         "max_drawdown_pct": -25.3603,
         "peak_date": "2026-10-09",
         "peak_close": 78.7,
-        "days_since_peak": 54,
-        "recovery_needed_pct": 4.6264,
+        "days_since_peak": 55,
+        "recovery_needed_pct": 4.0592,
         "drawdown_bucket": "mild"
       }
     },
     "FCUV.TO": {
       "symbol": "FCUV.TO",
       "market_group": "US Markets",
-      "last_close": 26.615,
+      "last_close": 26.68,
       "returns": {
-        "daily": -0.0376,
-        "mtd": -0.0376,
-        "ytd": 11.7338,
-        "r1m": -1.0595,
-        "r3m": -2.2585,
-        "r6m": -1.7171,
-        "r1y": 10.6182,
-        "weekly": 2.2671,
-        "monthly": -1.0595,
-        "annual": 10.6182
+        "daily": 0.2442,
+        "mtd": 0.2066,
+        "ytd": 12.0067,
+        "r1m": -2.1636,
+        "r3m": -2.9465,
+        "r6m": -1.24,
+        "r1y": 11.1282,
+        "weekly": 1.0989,
+        "monthly": -2.1636,
+        "annual": 11.1282
       },
       "seasonality": {
         "current_month": "Dec",
-        "current_month_avg_return": -0.4462,
-        "current_month_positive_rate": 42.8571,
+        "current_month_avg_return": -0.4113,
+        "current_month_positive_rate": 57.1429,
         "monthly_avg_returns": {
           "Jan": 2.4893,
           "Feb": 1.4293,
@@ -13389,7 +13389,7 @@
           "Sep": -0.83,
           "Oct": 2.4839,
           "Nov": 4.4343,
-          "Dec": -0.4462
+          "Dec": -0.4113
         },
         "monthly_positive_rate": {
           "Jan": 66.6667,
@@ -13403,11 +13403,11 @@
           "Sep": 28.5714,
           "Oct": 57.1429,
           "Nov": 85.7143,
-          "Dec": 42.8571
+          "Dec": 57.1429
         }
       },
       "annual_return_stats": {
-        "average": 17.1229,
+        "average": 17.1619,
         "median": 13.5791,
         "best": 36.4324,
         "worst": -2.4749,
@@ -13415,7 +13415,7 @@
         "years_count": 7
       },
       "annual_returns_by_year": {
-        "2026": 11.7338,
+        "2026": 12.0067,
         "2025": 13.5791,
         "2024": 33.7567,
         "2023": 17.3228,
@@ -13436,7 +13436,7 @@
           "Sep": -1.173,
           "Oct": -0.3327,
           "Nov": -1.5435,
-          "Dec": -0.0376
+          "Dec": 0.2066
         },
         "2025": {
           "Jan": 6.0561,
@@ -13519,34 +13519,34 @@
         }
       },
       "drawdown": {
-        "current_drawdown_pct": -7.3616,
+        "current_drawdown_pct": -7.1354,
         "max_drawdown_pct": -16.7292,
         "peak_date": "2026-08-04",
         "peak_close": 28.73,
-        "days_since_peak": 120,
-        "recovery_needed_pct": 7.9466,
+        "days_since_peak": 121,
+        "recovery_needed_pct": 7.6837,
         "drawdown_bucket": "moderate"
       }
     },
     "JGRO.TO": {
       "symbol": "JGRO.TO",
       "market_group": "US Markets",
-      "last_close": 28.79,
+      "last_close": 29.07,
       "returns": {
-        "daily": 1.053,
-        "mtd": 1.053,
-        "ytd": -2.3406,
-        "r1m": -1.3703,
-        "r3m": -3.0966,
-        "r6m": -8.6901,
-        "r1y": -2.0748,
-        "weekly": 5.6902,
-        "monthly": -1.3703,
-        "annual": -2.0748
+        "daily": 0.9726,
+        "mtd": 2.0358,
+        "ytd": -1.3908,
+        "r1m": -0.4111,
+        "r3m": -2.9706,
+        "r6m": -7.8021,
+        "r1y": -0.6154,
+        "weekly": 5.5939,
+        "monthly": -0.4111,
+        "annual": -0.6154
       },
       "seasonality": {
         "current_month": "Dec",
-        "current_month_avg_return": -0.9461,
+        "current_month_avg_return": -0.4546,
         "current_month_positive_rate": 50.0,
         "monthly_avg_returns": {
           "Jan": -3.3921,
@@ -13560,7 +13560,7 @@
           "Sep": 6.7447,
           "Oct": -2.6496,
           "Nov": -2.2783,
-          "Dec": -0.9461
+          "Dec": -0.4546
         },
         "monthly_positive_rate": {
           "Jan": 0.0,
@@ -13578,15 +13578,15 @@
         }
       },
       "annual_return_stats": {
-        "average": 6.0925,
-        "median": 6.0925,
+        "average": 6.5674,
+        "median": 6.5674,
         "best": 14.5256,
-        "worst": -2.3406,
+        "worst": -1.3908,
         "positive_rate": 50.0,
         "years_count": 2
       },
       "annual_returns_by_year": {
-        "2026": -2.3406,
+        "2026": -1.3908,
         "2025": 14.5256
       },
       "monthly_returns_by_year": {
@@ -13602,7 +13602,7 @@
           "Sep": 6.5634,
           "Oct": -7.6753,
           "Nov": -1.3504,
-          "Dec": 1.053
+          "Dec": 2.0358
         },
         "2025": {
           "Mar": -5.0371,
@@ -13618,34 +13618,34 @@
         }
       },
       "drawdown": {
-        "current_drawdown_pct": -10.451,
+        "current_drawdown_pct": -9.5801,
         "max_drawdown_pct": -18.0715,
         "peak_date": "2026-06-30",
         "peak_close": 32.15,
-        "days_since_peak": 155,
-        "recovery_needed_pct": 11.6707,
+        "days_since_peak": 156,
+        "recovery_needed_pct": 10.5951,
         "drawdown_bucket": "moderate"
       }
     },
     "QMOM": {
       "symbol": "QMOM",
       "market_group": "US Markets",
-      "last_close": 67.819,
+      "last_close": 68.3402,
       "returns": {
-        "daily": 1.0173,
-        "mtd": 1.0173,
-        "ytd": 2.0034,
-        "r1m": -2.5869,
-        "r3m": -6.9392,
-        "r6m": -16.674,
-        "r1y": 5.3908,
-        "weekly": 6.0982,
-        "monthly": -2.5869,
-        "annual": 5.3908
+        "daily": 0.7685,
+        "mtd": 1.7937,
+        "ytd": 2.7873,
+        "r1m": -2.4269,
+        "r3m": -6.8313,
+        "r6m": -15.7884,
+        "r1y": 6.143,
+        "weekly": 6.9654,
+        "monthly": -2.4269,
+        "annual": 6.143
       },
       "seasonality": {
         "current_month": "Dec",
-        "current_month_avg_return": -0.9534,
+        "current_month_avg_return": -0.8887,
         "current_month_positive_rate": 50.0,
         "monthly_avg_returns": {
           "Jan": 4.1825,
@@ -13659,7 +13659,7 @@
           "Sep": -0.9243,
           "Oct": -0.463,
           "Nov": 3.208,
-          "Dec": -0.9534
+          "Dec": -0.8887
         },
         "monthly_positive_rate": {
           "Jan": 81.8182,
@@ -13677,15 +13677,15 @@
         }
       },
       "annual_return_stats": {
-        "average": 10.8996,
-        "median": 4.9772,
+        "average": 10.9649,
+        "median": 5.3692,
         "best": 59.6007,
         "worst": -11.706,
         "positive_rate": 66.6667,
         "years_count": 12
       },
       "annual_returns_by_year": {
-        "2026": 2.0034,
+        "2026": 2.7873,
         "2025": 0.8869,
         "2024": 30.372,
         "2023": 12.8398,
@@ -13711,7 +13711,7 @@
           "Sep": -0.3497,
           "Oct": -2.5502,
           "Nov": -4.5964,
-          "Dec": 1.0173
+          "Dec": 1.7937
         },
         "2025": {
           "Jan": 4.9598,
@@ -13858,35 +13858,35 @@
         }
       },
       "drawdown": {
-        "current_drawdown_pct": -16.98,
+        "current_drawdown_pct": -16.342,
         "max_drawdown_pct": -39.921,
         "peak_date": "2026-06-02",
         "peak_close": 81.69,
-        "days_since_peak": 183,
-        "recovery_needed_pct": 20.453,
+        "days_since_peak": 184,
+        "recovery_needed_pct": 19.5343,
         "drawdown_bucket": "deep"
       }
     },
     "SPHB": {
       "symbol": "SPHB",
       "market_group": "US Markets",
-      "last_close": 134.01,
+      "last_close": 136.57,
       "returns": {
-        "daily": -0.8362,
-        "mtd": -0.8362,
-        "ytd": 12.5851,
-        "r1m": -0.726,
-        "r3m": -7.1439,
-        "r6m": -11.934,
-        "r1y": 18.6559,
-        "weekly": 10.4873,
-        "monthly": -0.726,
-        "annual": 18.6559
+        "daily": 1.9103,
+        "mtd": 1.0582,
+        "ytd": 14.7358,
+        "r1m": -0.3866,
+        "r3m": -6.6188,
+        "r6m": -10.0566,
+        "r1y": 19.7247,
+        "weekly": 12.7653,
+        "monthly": -0.3866,
+        "annual": 19.7247
       },
       "seasonality": {
         "current_month": "Dec",
-        "current_month_avg_return": 0.2686,
-        "current_month_positive_rate": 62.5,
+        "current_month_avg_return": 0.387,
+        "current_month_positive_rate": 68.75,
         "monthly_avg_returns": {
           "Jan": 1.2836,
           "Feb": 1.2389,
@@ -13899,7 +13899,7 @@
           "Sep": -0.3762,
           "Oct": 2.1099,
           "Nov": 4.0398,
-          "Dec": 0.2686
+          "Dec": 0.387
         },
         "monthly_positive_rate": {
           "Jan": 60.0,
@@ -13913,19 +13913,19 @@
           "Sep": 50.0,
           "Oct": 62.5,
           "Nov": 62.5,
-          "Dec": 62.5
+          "Dec": 68.75
         }
       },
       "annual_return_stats": {
-        "average": 12.7704,
-        "median": 13.7233,
+        "average": 12.9048,
+        "median": 14.5088,
         "best": 41.2332,
         "worst": -22.4152,
         "positive_rate": 75.0,
         "years_count": 16
       },
       "annual_returns_by_year": {
-        "2026": 12.5851,
+        "2026": 14.7358,
         "2025": 31.9756,
         "2024": 9.296,
         "2023": 32.5611,
@@ -13955,7 +13955,7 @@
           "Sep": 5.2584,
           "Oct": -10.0778,
           "Nov": -3.9188,
-          "Dec": -0.8362
+          "Dec": 1.0582
         },
         "2025": {
           "Jan": 3.0238,
@@ -14165,34 +14165,34 @@
         }
       },
       "drawdown": {
-        "current_drawdown_pct": -14.5181,
+        "current_drawdown_pct": -12.8851,
         "max_drawdown_pct": -47.7755,
         "peak_date": "2026-10-06",
         "peak_close": 156.77,
-        "days_since_peak": 57,
-        "recovery_needed_pct": 16.9838,
+        "days_since_peak": 58,
+        "recovery_needed_pct": 14.7909,
         "drawdown_bucket": "moderate"
       }
     },
     "USMV": {
       "symbol": "USMV",
       "market_group": "US Markets",
-      "last_close": 102.93,
+      "last_close": 103.24,
       "returns": {
-        "daily": 0.6257,
-        "mtd": 0.6257,
-        "ytd": 9.9092,
-        "r1m": -0.1261,
-        "r3m": 1.9311,
-        "r6m": 6.9291,
-        "r1y": 8.8515,
-        "weekly": 1.9109,
-        "monthly": -0.1261,
-        "annual": 8.8515
+        "daily": 0.3012,
+        "mtd": 0.9287,
+        "ytd": 10.2403,
+        "r1m": 0.5062,
+        "r3m": 1.4046,
+        "r6m": 6.8074,
+        "r1y": 9.492,
+        "weekly": 1.6742,
+        "monthly": 0.5062,
+        "annual": 9.492
       },
       "seasonality": {
         "current_month": "Dec",
-        "current_month_avg_return": -0.1813,
+        "current_month_avg_return": -0.1623,
         "current_month_positive_rate": 50.0,
         "monthly_avg_returns": {
           "Jan": 1.0987,
@@ -14206,7 +14206,7 @@
           "Sep": -1.2447,
           "Oct": 1.2602,
           "Nov": 2.2126,
-          "Dec": -0.1813
+          "Dec": -0.1623
         },
         "monthly_positive_rate": {
           "Jan": 66.6667,
@@ -14224,7 +14224,7 @@
         }
       },
       "annual_return_stats": {
-        "average": 9.712,
+        "average": 9.7327,
         "median": 9.1074,
         "best": 26.2996,
         "worst": -10.3234,
@@ -14232,7 +14232,7 @@
         "years_count": 16
       },
       "annual_returns_by_year": {
-        "2026": 9.9092,
+        "2026": 10.2403,
         "2025": 6.2035,
         "2024": 13.3538,
         "2023": 8.1197,
@@ -14262,7 +14262,7 @@
           "Sep": -3.6392,
           "Oct": 4.9878,
           "Nov": -0.8054,
-          "Dec": 0.6257
+          "Dec": 0.9287
         },
         "2025": {
           "Jan": 3.7108,
@@ -14467,34 +14467,34 @@
         }
       },
       "drawdown": {
-        "current_drawdown_pct": -1.5024,
+        "current_drawdown_pct": -1.2057,
         "max_drawdown_pct": -33.0989,
         "peak_date": "2026-11-04",
         "peak_close": 104.5,
-        "days_since_peak": 28,
-        "recovery_needed_pct": 1.5253,
+        "days_since_peak": 29,
+        "recovery_needed_pct": 1.2205,
         "drawdown_bucket": "mild"
       }
     },
     "VIG": {
       "symbol": "VIG",
       "market_group": "US Markets",
-      "last_close": 246.5,
+      "last_close": 246.65,
       "returns": {
-        "daily": 0.4605,
-        "mtd": 0.4605,
-        "ytd": 11.7407,
-        "r1m": -0.7009,
-        "r3m": 2.0028,
-        "r6m": 4.6709,
-        "r1y": 11.7711,
-        "weekly": 1.8132,
-        "monthly": -0.7009,
-        "annual": 11.7711
+        "daily": 0.0608,
+        "mtd": 0.5217,
+        "ytd": 11.8087,
+        "r1m": -0.3314,
+        "r3m": 1.4436,
+        "r6m": 4.2873,
+        "r1y": 11.9508,
+        "weekly": 1.4895,
+        "monthly": -0.3314,
+        "annual": 11.9508
       },
       "seasonality": {
         "current_month": "Dec",
-        "current_month_avg_return": 0.4269,
+        "current_month_avg_return": 0.4298,
         "current_month_positive_rate": 66.6667,
         "monthly_avg_returns": {
           "Jan": -0.1095,
@@ -14508,7 +14508,7 @@
           "Sep": -0.6323,
           "Oct": 1.24,
           "Nov": 2.6409,
-          "Dec": 0.4269
+          "Dec": 0.4298
         },
         "monthly_positive_rate": {
           "Jan": 60.0,
@@ -14526,7 +14526,7 @@
         }
       },
       "annual_return_stats": {
-        "average": 8.5106,
+        "average": 8.5139,
         "median": 11.0271,
         "best": 28.0929,
         "worst": -27.0845,
@@ -14534,7 +14534,7 @@
         "years_count": 21
       },
       "annual_returns_by_year": {
-        "2026": 11.7407,
+        "2026": 11.8087,
         "2025": 12.7713,
         "2024": 15.1467,
         "2023": 12.2678,
@@ -14569,7 +14569,7 @@
           "Sep": -3.227,
           "Oct": 6.0934,
           "Nov": -1.2246,
-          "Dec": 0.4605
+          "Dec": 0.5217
         },
         "2025": {
           "Jan": 3.7611,
@@ -14849,35 +14849,35 @@
         }
       },
       "drawdown": {
-        "current_drawdown_pct": -2.4535,
+        "current_drawdown_pct": -2.3941,
         "max_drawdown_pct": -48.2028,
         "peak_date": "2026-11-04",
         "peak_close": 252.7,
-        "days_since_peak": 28,
-        "recovery_needed_pct": 2.5152,
+        "days_since_peak": 29,
+        "recovery_needed_pct": 2.4529,
         "drawdown_bucket": "mild"
       }
     },
     "XSUS.TO": {
       "symbol": "XSUS.TO",
       "market_group": "US Markets",
-      "last_close": 55.68,
+      "last_close": 55.94,
       "returns": {
-        "daily": -0.2687,
-        "mtd": -0.2687,
-        "ytd": 12.3487,
-        "r1m": -0.5004,
-        "r3m": -0.6956,
-        "r6m": 0.2521,
-        "r1y": 8.9271,
-        "weekly": 3.1493,
-        "monthly": -0.5004,
-        "annual": 8.9271
+        "daily": 0.467,
+        "mtd": 0.197,
+        "ytd": 12.8733,
+        "r1m": -1.1835,
+        "r3m": -0.9561,
+        "r6m": 0.3228,
+        "r1y": 9.3055,
+        "weekly": 2.5857,
+        "monthly": -1.1835,
+        "annual": 9.3055
       },
       "seasonality": {
         "current_month": "Dec",
-        "current_month_avg_return": -0.7724,
-        "current_month_positive_rate": 50.0,
+        "current_month_avg_return": -0.7141,
+        "current_month_positive_rate": 62.5,
         "monthly_avg_returns": {
           "Jan": 1.3741,
           "Feb": -1.9696,
@@ -14890,7 +14890,7 @@
           "Sep": -0.0319,
           "Oct": 1.3662,
           "Nov": 3.8514,
-          "Dec": -0.7724
+          "Dec": -0.7141
         },
         "monthly_positive_rate": {
           "Jan": 71.4286,
@@ -14904,19 +14904,19 @@
           "Sep": 50.0,
           "Oct": 62.5,
           "Nov": 75.0,
-          "Dec": 50.0
+          "Dec": 62.5
         }
       },
       "annual_return_stats": {
-        "average": 14.0458,
-        "median": 15.0255,
+        "average": 14.1114,
+        "median": 15.1934,
         "best": 31.1436,
         "worst": -16.3604,
         "positive_rate": 87.5,
         "years_count": 8
       },
       "annual_returns_by_year": {
-        "2026": 12.3487,
+        "2026": 12.8733,
         "2025": 8.6927,
         "2024": 31.1436,
         "2023": 20.4324,
@@ -14938,7 +14938,7 @@
           "Sep": 2.4973,
           "Oct": -3.1674,
           "Nov": -0.5915,
-          "Dec": -0.2687
+          "Dec": 0.197
         },
         "2025": {
           "Jan": 3.8805,
@@ -15038,34 +15038,34 @@
         }
       },
       "drawdown": {
-        "current_drawdown_pct": -5.3705,
+        "current_drawdown_pct": -4.9286,
         "max_drawdown_pct": -28.323,
         "peak_date": "2026-10-09",
         "peak_close": 58.84,
-        "days_since_peak": 54,
-        "recovery_needed_pct": 5.6753,
-        "drawdown_bucket": "moderate"
+        "days_since_peak": 55,
+        "recovery_needed_pct": 5.1841,
+        "drawdown_bucket": "mild"
       }
     },
     "ZLU.TO": {
       "symbol": "ZLU.TO",
       "market_group": "US Markets",
-      "last_close": 69.06,
+      "last_close": 69.68,
       "returns": {
-        "daily": 0.8764,
-        "mtd": 0.8764,
-        "ytd": 20.6078,
-        "r1m": 4.2415,
-        "r3m": 6.9289,
-        "r6m": 10.7796,
-        "r1y": 12.5544,
-        "weekly": 1.3056,
-        "monthly": 4.2415,
-        "annual": 12.5544
+        "daily": 0.8978,
+        "mtd": 1.7821,
+        "ytd": 21.6905,
+        "r1m": 3.6442,
+        "r3m": 7.6305,
+        "r6m": 10.7262,
+        "r1y": 14.5195,
+        "weekly": 1.4708,
+        "monthly": 3.6442,
+        "annual": 14.5195
       },
       "seasonality": {
         "current_month": "Dec",
-        "current_month_avg_return": -0.1028,
+        "current_month_avg_return": -0.0381,
         "current_month_positive_rate": 50.0,
         "monthly_avg_returns": {
           "Jan": 1.8388,
@@ -15079,7 +15079,7 @@
           "Sep": -1.0821,
           "Oct": 2.426,
           "Nov": 3.1146,
-          "Dec": -0.1028
+          "Dec": -0.0381
         },
         "monthly_positive_rate": {
           "Jan": 69.2308,
@@ -15097,7 +15097,7 @@
         }
       },
       "annual_return_stats": {
-        "average": 11.8448,
+        "average": 11.9221,
         "median": 10.5919,
         "best": 36.3427,
         "worst": -6.5067,
@@ -15105,7 +15105,7 @@
         "years_count": 14
       },
       "annual_returns_by_year": {
-        "2026": 20.6078,
+        "2026": 21.6905,
         "2025": 0.2668,
         "2024": 16.7804,
         "2023": -6.5067,
@@ -15133,7 +15133,7 @@
           "Sep": -4.6716,
           "Oct": 6.9442,
           "Nov": 3.1489,
-          "Dec": 0.8764
+          "Dec": 1.7821
         },
         "2025": {
           "Jan": 3.8947,
@@ -15316,34 +15316,34 @@
         }
       },
       "drawdown": {
-        "current_drawdown_pct": -0.029,
+        "current_drawdown_pct": 0.0,
         "max_drawdown_pct": -25.486,
-        "peak_date": "2026-11-16",
-        "peak_close": 69.08,
-        "days_since_peak": 16,
-        "recovery_needed_pct": 0.029,
+        "peak_date": "2026-12-03",
+        "peak_close": 69.68,
+        "days_since_peak": 0,
+        "recovery_needed_pct": 0.0,
         "drawdown_bucket": "mild"
       }
     },
     "UUP": {
       "symbol": "UUP",
       "market_group": "US Markets",
-      "last_close": 29.96,
+      "last_close": 30.04,
       "returns": {
-        "daily": 0.1672,
-        "mtd": 0.1672,
-        "ytd": 10.5127,
-        "r1m": 3.453,
-        "r3m": 6.3543,
-        "r6m": 7.5377,
-        "r1y": 6.2411,
-        "weekly": 1.1137,
-        "monthly": 3.453,
-        "annual": 6.2411
+        "daily": 0.267,
+        "mtd": 0.4346,
+        "ytd": 10.8078,
+        "r1m": 3.5505,
+        "r3m": 7.2474,
+        "r6m": 7.9023,
+        "r1y": 6.5626,
+        "weekly": 1.4865,
+        "monthly": 3.5505,
+        "annual": 6.5626
       },
       "seasonality": {
         "current_month": "Dec",
-        "current_month_avg_return": -1.2406,
+        "current_month_avg_return": -1.2273,
         "current_month_positive_rate": 25.0,
         "monthly_avg_returns": {
           "Jan": 0.0272,
@@ -15357,7 +15357,7 @@
           "Sep": 0.3144,
           "Oct": 0.6372,
           "Nov": 0.485,
-          "Dec": -1.2406
+          "Dec": -1.2273
         },
         "monthly_positive_rate": {
           "Jan": 47.3684,
@@ -15375,15 +15375,15 @@
         }
       },
       "annual_return_stats": {
-        "average": 0.8109,
+        "average": 0.8256,
         "median": 0.1854,
-        "best": 10.7159,
+        "best": 10.8078,
         "worst": -10.0,
         "positive_rate": 50.0,
         "years_count": 20
       },
       "annual_returns_by_year": {
-        "2026": 10.5127,
+        "2026": 10.8078,
         "2025": -8.8979,
         "2024": 7.6867,
         "2023": -3.6286,
@@ -15417,7 +15417,7 @@
           "Sep": 1.9851,
           "Oct": 0.1381,
           "Nov": 3.0041,
-          "Dec": 0.1672
+          "Dec": 0.4346
         },
         "2025": {
           "Jan": -0.5393,
@@ -15685,35 +15685,35 @@
         }
       },
       "drawdown": {
-        "current_drawdown_pct": -2.315,
+        "current_drawdown_pct": -2.0541,
         "max_drawdown_pct": -22.7105,
         "peak_date": "2022-09-27",
         "peak_close": 30.67,
-        "days_since_peak": 1527,
-        "recovery_needed_pct": 2.3698,
+        "days_since_peak": 1528,
+        "recovery_needed_pct": 2.0972,
         "drawdown_bucket": "mild"
       }
     },
     "IHI": {
       "symbol": "IHI",
       "market_group": "US Markets",
-      "last_close": 56.95,
+      "last_close": 55.91,
       "returns": {
-        "daily": 0.7608,
-        "mtd": 0.7608,
-        "ytd": -7.9819,
-        "r1m": 0.7786,
-        "r3m": 4.649,
-        "r6m": 17.3501,
-        "r1y": -10.4841,
-        "weekly": -0.9221,
-        "monthly": 0.7786,
-        "annual": -10.4841
+        "daily": -1.8262,
+        "mtd": -1.0793,
+        "ytd": -9.6623,
+        "r1m": -0.9215,
+        "r3m": 3.7099,
+        "r6m": 12.1115,
+        "r1y": -11.4928,
+        "weekly": -3.3034,
+        "monthly": -0.9215,
+        "annual": -11.4928
       },
       "seasonality": {
         "current_month": "Dec",
-        "current_month_avg_return": 1.3374,
-        "current_month_positive_rate": 71.4286,
+        "current_month_avg_return": 1.2498,
+        "current_month_positive_rate": 66.6667,
         "monthly_avg_returns": {
           "Jan": 2.3365,
           "Feb": -0.3603,
@@ -15726,7 +15726,7 @@
           "Sep": -0.8928,
           "Oct": 0.1519,
           "Nov": 1.8023,
-          "Dec": 1.3374
+          "Dec": 1.2498
         },
         "monthly_positive_rate": {
           "Jan": 70.0,
@@ -15740,11 +15740,11 @@
           "Sep": 47.619,
           "Oct": 57.1429,
           "Nov": 85.7143,
-          "Dec": 71.4286
+          "Dec": 66.6667
         }
       },
       "annual_return_stats": {
-        "average": 11.1617,
+        "average": 11.0817,
         "median": 11.5813,
         "best": 35.9111,
         "worst": -36.1361,
@@ -15752,7 +15752,7 @@
         "years_count": 21
       },
       "annual_returns_by_year": {
-        "2026": -7.9819,
+        "2026": -9.6623,
         "2025": 6.5672,
         "2024": 8.801,
         "2023": 2.5656,
@@ -15787,7 +15787,7 @@
           "Sep": -5.7838,
           "Oct": 7.7789,
           "Nov": 1.2741,
-          "Dec": 0.7608
+          "Dec": -1.0793
         },
         "2025": {
           "Jan": 9.4136,
@@ -16067,34 +16067,34 @@
         }
       },
       "drawdown": {
-        "current_drawdown_pct": -15.1899,
+        "current_drawdown_pct": -16.7386,
         "max_drawdown_pct": -49.6984,
         "peak_date": "2021-09-08",
         "peak_close": 67.15,
-        "days_since_peak": 1911,
-        "recovery_needed_pct": 17.9104,
+        "days_since_peak": 1912,
+        "recovery_needed_pct": 20.1037,
         "drawdown_bucket": "deep"
       }
     },
     "ITA": {
       "symbol": "ITA",
       "market_group": "US Markets",
-      "last_close": 72.71,
+      "last_close": 73.74,
       "returns": {
-        "daily": 0.8041,
-        "mtd": 0.8041,
-        "ytd": -1.7477,
-        "r1m": 1.607,
-        "r3m": -2.3459,
-        "r6m": -3.0059,
-        "r1y": 9.481,
-        "weekly": 6.7381,
-        "monthly": 1.607,
-        "annual": 9.481
+        "daily": 1.4166,
+        "mtd": 2.2321,
+        "ytd": -0.3558,
+        "r1m": 2.3361,
+        "r3m": -2.1064,
+        "r6m": -4.4695,
+        "r1y": 9.8902,
+        "weekly": 7.227,
+        "monthly": 2.3361,
+        "annual": 9.8902
       },
       "seasonality": {
         "current_month": "Dec",
-        "current_month_avg_return": 1.3854,
+        "current_month_avg_return": 1.4534,
         "current_month_positive_rate": 66.6667,
         "monthly_avg_returns": {
           "Jan": 0.9398,
@@ -16108,7 +16108,7 @@
           "Sep": -0.2393,
           "Oct": 1.2497,
           "Nov": 2.758,
-          "Dec": 1.3854
+          "Dec": 1.4534
         },
         "monthly_positive_rate": {
           "Jan": 50.0,
@@ -16126,7 +16126,7 @@
         }
       },
       "annual_return_stats": {
-        "average": 12.0537,
+        "average": 12.1199,
         "median": 12.6316,
         "best": 51.274,
         "worst": -38.0738,
@@ -16134,7 +16134,7 @@
         "years_count": 21
       },
       "annual_returns_by_year": {
-        "2026": -1.7477,
+        "2026": -0.3558,
         "2025": 48.2052,
         "2024": 15.8721,
         "2023": 13.5732,
@@ -16169,7 +16169,7 @@
           "Sep": -8.1079,
           "Oct": 0.8171,
           "Nov": -0.517,
-          "Dec": 0.8041
+          "Dec": 2.2321
         },
         "2025": {
           "Jan": 8.0906,
@@ -16449,34 +16449,34 @@
         }
       },
       "drawdown": {
-        "current_drawdown_pct": -13.8575,
+        "current_drawdown_pct": -12.6372,
         "max_drawdown_pct": -60.1645,
         "peak_date": "2026-08-14",
         "peak_close": 84.4067,
-        "days_since_peak": 110,
-        "recovery_needed_pct": 16.0867,
+        "days_since_peak": 111,
+        "recovery_needed_pct": 14.4652,
         "drawdown_bucket": "moderate"
       }
     },
     "IYT": {
       "symbol": "IYT",
       "market_group": "US Markets",
-      "last_close": 84.09,
+      "last_close": 84.41,
       "returns": {
-        "daily": 0.55,
-        "mtd": 0.55,
-        "ytd": 11.6436,
-        "r1m": 1.2157,
-        "r3m": 0.9241,
-        "r6m": 0.6343,
-        "r1y": 15.4448,
-        "weekly": 4.4726,
-        "monthly": 1.2157,
-        "annual": 15.4448
+        "daily": 0.3806,
+        "mtd": 0.9327,
+        "ytd": 12.0685,
+        "r1m": 2.0924,
+        "r3m": 0.9689,
+        "r6m": 0.0237,
+        "r1y": 14.9843,
+        "weekly": 3.2286,
+        "monthly": 2.0924,
+        "annual": 14.9843
       },
       "seasonality": {
         "current_month": "Dec",
-        "current_month_avg_return": 0.1127,
+        "current_month_avg_return": 0.1294,
         "current_month_positive_rate": 69.5652,
         "monthly_avg_returns": {
           "Jan": -0.2556,
@@ -16490,7 +16490,7 @@
           "Sep": -0.5573,
           "Oct": 1.9804,
           "Nov": 3.565,
-          "Dec": 0.1127
+          "Dec": 0.1294
         },
         "monthly_positive_rate": {
           "Jan": 52.1739,
@@ -16508,15 +16508,15 @@
         }
       },
       "annual_return_stats": {
-        "average": 9.3961,
-        "median": 11.6436,
+        "average": 9.4146,
+        "median": 11.8697,
         "best": 36.4718,
         "worst": -22.5539,
         "positive_rate": 73.913,
         "years_count": 23
       },
       "annual_returns_by_year": {
-        "2026": 11.6436,
+        "2026": 12.0685,
         "2025": 10.1079,
         "2024": 4.6016,
         "2023": 22.6423,
@@ -16553,7 +16553,7 @@
           "Sep": -5.3177,
           "Oct": 3.2515,
           "Nov": -0.7102,
-          "Dec": 0.55
+          "Dec": 0.9327
         },
         "2025": {
           "Jan": 3.6796,
@@ -16865,35 +16865,35 @@
         }
       },
       "drawdown": {
-        "current_drawdown_pct": -6.5771,
+        "current_drawdown_pct": -6.2215,
         "max_drawdown_pct": -60.7361,
         "peak_date": "2026-07-16",
         "peak_close": 90.01,
-        "days_since_peak": 139,
-        "recovery_needed_pct": 7.0401,
+        "days_since_peak": 140,
+        "recovery_needed_pct": 6.6343,
         "drawdown_bucket": "moderate"
       }
     },
     "KIE": {
       "symbol": "KIE",
       "market_group": "US Markets",
-      "last_close": 65.06,
+      "last_close": 64.19,
       "returns": {
-        "daily": 0.4322,
-        "mtd": 0.4322,
-        "ytd": 9.3445,
-        "r1m": 0.3084,
-        "r3m": 2.2634,
-        "r6m": 19.9484,
-        "r1y": 9.1794,
-        "weekly": -0.4894,
-        "monthly": 0.3084,
-        "annual": 9.1794
+        "daily": -1.3372,
+        "mtd": -0.9108,
+        "ytd": 7.8824,
+        "r1m": -0.2796,
+        "r3m": -0.9414,
+        "r6m": 16.16,
+        "r1y": 8.6125,
+        "weekly": -2.8308,
+        "monthly": -0.2796,
+        "annual": 8.6125
       },
       "seasonality": {
         "current_month": "Dec",
-        "current_month_avg_return": 1.1798,
-        "current_month_positive_rate": 63.6364,
+        "current_month_avg_return": 1.1187,
+        "current_month_positive_rate": 59.0909,
         "monthly_avg_returns": {
           "Jan": -0.7141,
           "Feb": 0.0259,
@@ -16906,7 +16906,7 @@
           "Sep": -0.6479,
           "Oct": 1.0705,
           "Nov": 2.4846,
-          "Dec": 1.1798
+          "Dec": 1.1187
         },
         "monthly_positive_rate": {
           "Jan": 38.0952,
@@ -16920,19 +16920,19 @@
           "Sep": 52.381,
           "Oct": 66.6667,
           "Nov": 81.8182,
-          "Dec": 63.6364
+          "Dec": 59.0909
         }
       },
       "annual_return_stats": {
-        "average": 7.9755,
-        "median": 8.9,
+        "average": 7.9091,
+        "median": 8.169,
         "best": 40.0755,
         "worst": -46.5751,
         "positive_rate": 72.7273,
         "years_count": 22
       },
       "annual_returns_by_year": {
-        "2026": 9.3445,
+        "2026": 7.8824,
         "2025": 7.1619,
         "2024": 24.1925,
         "2023": 10.4543,
@@ -16968,7 +16968,7 @@
           "Sep": -7.2459,
           "Oct": 7.5832,
           "Nov": 0.9096,
-          "Dec": 0.4322
+          "Dec": -0.9108
         },
         "2025": {
           "Jan": 3.0109,
@@ -17256,34 +17256,34 @@
         }
       },
       "drawdown": {
-        "current_drawdown_pct": -2.0918,
+        "current_drawdown_pct": -3.401,
         "max_drawdown_pct": -76.1657,
         "peak_date": "2026-07-28",
         "peak_close": 66.45,
-        "days_since_peak": 127,
-        "recovery_needed_pct": 2.1365,
+        "days_since_peak": 128,
+        "recovery_needed_pct": 3.5208,
         "drawdown_bucket": "mild"
       }
     },
     "PAVE": {
       "symbol": "PAVE",
       "market_group": "US Markets",
-      "last_close": 53.85,
+      "last_close": 54.54,
       "returns": {
-        "daily": 0.0743,
-        "mtd": 0.0743,
-        "ytd": 10.2354,
-        "r1m": -1.1019,
-        "r3m": -0.7922,
-        "r6m": -6.0045,
-        "r1y": 12.2811,
-        "weekly": 6.0248,
-        "monthly": -1.1019,
-        "annual": 12.2811
+        "daily": 1.2813,
+        "mtd": 1.3566,
+        "ytd": 11.6479,
+        "r1m": -0.5289,
+        "r3m": -0.2743,
+        "r6m": -5.3289,
+        "r1y": 13.7672,
+        "weekly": 6.1503,
+        "monthly": -0.5289,
+        "annual": 13.7672
       },
       "seasonality": {
         "current_month": "Dec",
-        "current_month_avg_return": -0.5419,
+        "current_month_avg_return": -0.4137,
         "current_month_positive_rate": 60.0,
         "monthly_avg_returns": {
           "Jan": 2.1652,
@@ -17297,7 +17297,7 @@
           "Sep": -0.3177,
           "Oct": 1.1323,
           "Nov": 3.9755,
-          "Dec": -0.5419
+          "Dec": -0.4137
         },
         "monthly_positive_rate": {
           "Jan": 66.6667,
@@ -17315,7 +17315,7 @@
         }
       },
       "annual_return_stats": {
-        "average": 15.1926,
+        "average": 15.3338,
         "median": 18.6013,
         "best": 37.6853,
         "worst": -20.8701,
@@ -17323,7 +17323,7 @@
         "years_count": 10
       },
       "annual_returns_by_year": {
-        "2026": 10.2354,
+        "2026": 11.6479,
         "2025": 18.7329,
         "2024": 18.4697,
         "2023": 30.0377,
@@ -17347,7 +17347,7 @@
           "Sep": -2.6335,
           "Oct": 0.905,
           "Nov": -3.5445,
-          "Dec": 0.0743
+          "Dec": 1.3566
         },
         "2025": {
           "Jan": 5.0683,
@@ -17475,34 +17475,34 @@
         }
       },
       "drawdown": {
-        "current_drawdown_pct": -10.235,
+        "current_drawdown_pct": -9.0848,
         "max_drawdown_pct": -44.0848,
         "peak_date": "2026-06-25",
         "peak_close": 59.99,
-        "days_since_peak": 160,
-        "recovery_needed_pct": 11.402,
+        "days_since_peak": 161,
+        "recovery_needed_pct": 9.9927,
         "drawdown_bucket": "moderate"
       }
     },
     "PEJ": {
       "symbol": "PEJ",
       "market_group": "US Markets",
-      "last_close": 68.86,
+      "last_close": 68.89,
       "returns": {
-        "daily": 0.5255,
-        "mtd": 0.5255,
-        "ytd": 12.1316,
-        "r1m": 2.2876,
-        "r3m": 5.5649,
-        "r6m": 10.6896,
-        "r1y": 16.3372,
-        "weekly": 2.4855,
-        "monthly": 2.2876,
-        "annual": 16.3372
+        "daily": 0.0436,
+        "mtd": 0.5693,
+        "ytd": 12.1804,
+        "r1m": 2.8977,
+        "r3m": 6.1316,
+        "r6m": 9.7674,
+        "r1y": 16.035,
+        "weekly": 2.1046,
+        "monthly": 2.8977,
+        "annual": 16.035
       },
       "seasonality": {
         "current_month": "Dec",
-        "current_month_avg_return": 2.2418,
+        "current_month_avg_return": 2.2438,
         "current_month_positive_rate": 72.7273,
         "monthly_avg_returns": {
           "Jan": 0.6136,
@@ -17516,7 +17516,7 @@
           "Sep": 0.2395,
           "Oct": 0.662,
           "Nov": 2.5799,
-          "Dec": 2.2418
+          "Dec": 2.2438
         },
         "monthly_positive_rate": {
           "Jan": 57.1429,
@@ -17534,15 +17534,15 @@
         }
       },
       "annual_return_stats": {
-        "average": 9.2091,
-        "median": 12.1477,
+        "average": 9.2113,
+        "median": 12.1721,
         "best": 44.2283,
         "worst": -38.9105,
         "positive_rate": 77.2727,
         "years_count": 22
       },
       "annual_returns_by_year": {
-        "2026": 12.1316,
+        "2026": 12.1804,
         "2025": 17.0197,
         "2024": 26.5761,
         "2023": 15.5415,
@@ -17578,7 +17578,7 @@
           "Sep": -4.1299,
           "Oct": 7.3924,
           "Nov": 1.3963,
-          "Dec": 0.5255
+          "Dec": 0.5693
         },
         "2025": {
           "Jan": 6.5827,
@@ -17871,35 +17871,35 @@
         }
       },
       "drawdown": {
-        "current_drawdown_pct": -0.821,
+        "current_drawdown_pct": -0.7778,
         "max_drawdown_pct": -67.3206,
         "peak_date": "2026-11-04",
         "peak_close": 69.43,
-        "days_since_peak": 28,
-        "recovery_needed_pct": 0.8278,
+        "days_since_peak": 29,
+        "recovery_needed_pct": 0.7839,
         "drawdown_bucket": "mild"
       }
     },
     "SOXX": {
       "symbol": "SOXX",
       "market_group": "US Markets",
-      "last_close": 141.16,
+      "last_close": 147.3,
       "returns": {
-        "daily": -2.5542,
-        "mtd": -2.5542,
-        "ytd": -55.0002,
-        "r1m": -6.6505,
-        "r3m": -71.8491,
-        "r6m": -77.0725,
-        "r1y": -52.4586,
-        "weekly": 9.7497,
-        "monthly": -6.6505,
-        "annual": -52.4586
+        "daily": 4.3497,
+        "mtd": 1.6844,
+        "ytd": -53.0428,
+        "r1m": -4.9677,
+        "r3m": -70.6691,
+        "r6m": -75.5608,
+        "r1y": -51.3605,
+        "weekly": 15.0961,
+        "monthly": -4.9677,
+        "annual": -51.3605
       },
       "seasonality": {
         "current_month": "Dec",
-        "current_month_avg_return": 0.0802,
-        "current_month_positive_rate": 50.0,
+        "current_month_avg_return": 0.2432,
+        "current_month_positive_rate": 53.8462,
         "monthly_avg_returns": {
           "Jan": 0.3313,
           "Feb": 1.1779,
@@ -17912,7 +17912,7 @@
           "Sep": -1.1226,
           "Oct": -0.0399,
           "Nov": 3.7191,
-          "Dec": 0.0802
+          "Dec": 0.2432
         },
         "monthly_positive_rate": {
           "Jan": 60.0,
@@ -17926,19 +17926,19 @@
           "Sep": 50.0,
           "Oct": 50.0,
           "Nov": 69.2308,
-          "Dec": 50.0
+          "Dec": 53.8462
         }
       },
       "annual_return_stats": {
-        "average": 12.8349,
+        "average": 12.9102,
         "median": 13.5176,
         "best": 69.6863,
-        "worst": -55.0002,
+        "worst": -53.0428,
         "positive_rate": 57.6923,
         "years_count": 26
       },
       "annual_returns_by_year": {
-        "2026": -55.0002,
+        "2026": -53.0428,
         "2025": 38.894,
         "2024": 16.4077,
         "2023": 67.1842,
@@ -17978,7 +17978,7 @@
           "Sep": 13.6575,
           "Oct": -72.7292,
           "Nov": -8.7997,
-          "Dec": -2.5542
+          "Dec": 1.6844
         },
         "2025": {
           "Jan": 0.6042,
@@ -18326,34 +18326,34 @@
         }
       },
       "drawdown": {
-        "current_drawdown_pct": -78.4492,
+        "current_drawdown_pct": -77.5118,
         "max_drawdown_pct": -81.1606,
         "peak_date": "2026-06-22",
         "peak_close": 655.01,
-        "days_since_peak": 163,
-        "recovery_needed_pct": 364.0195,
+        "days_since_peak": 164,
+        "recovery_needed_pct": 344.6775,
         "drawdown_bucket": "severe"
       }
     },
     "XBI": {
       "symbol": "XBI",
       "market_group": "US Markets",
-      "last_close": 164.29,
+      "last_close": 164.62,
       "returns": {
-        "daily": 2.4507,
-        "mtd": 2.4507,
-        "ytd": 35.1959,
-        "r1m": 8.05,
-        "r3m": -0.6531,
-        "r6m": 26.5424,
-        "r1y": 37.0797,
-        "weekly": 4.7634,
-        "monthly": 8.05,
-        "annual": 37.0797
+        "daily": 0.2009,
+        "mtd": 2.6565,
+        "ytd": 35.4674,
+        "r1m": 6.227,
+        "r3m": 0.146,
+        "r6m": 23.3848,
+        "r1y": 38.9667,
+        "weekly": 5.1213,
+        "monthly": 6.227,
+        "annual": 38.9667
       },
       "seasonality": {
         "current_month": "Dec",
-        "current_month_avg_return": 1.1954,
+        "current_month_avg_return": 1.2052,
         "current_month_positive_rate": 52.381,
         "monthly_avg_returns": {
           "Jan": 1.6789,
@@ -18367,7 +18367,7 @@
           "Sep": -0.9449,
           "Oct": -0.6832,
           "Nov": 3.7411,
-          "Dec": 1.1954
+          "Dec": 1.2052
         },
         "monthly_positive_rate": {
           "Jan": 65.0,
@@ -18385,7 +18385,7 @@
         }
       },
       "annual_return_stats": {
-        "average": 13.4438,
+        "average": 13.4567,
         "median": 11.7775,
         "best": 48.6903,
         "worst": -28.1012,
@@ -18393,7 +18393,7 @@
         "years_count": 21
       },
       "annual_returns_by_year": {
-        "2026": 35.1959,
+        "2026": 35.4674,
         "2025": 33.2132,
         "2024": -0.1884,
         "2023": 9.518,
@@ -18428,7 +18428,7 @@
           "Sep": -3.5006,
           "Oct": 0.9514,
           "Nov": 5.3995,
-          "Dec": 2.4507
+          "Dec": 2.6565
         },
         "2025": {
           "Jan": 1.2455,
@@ -18711,35 +18711,35 @@
         }
       },
       "drawdown": {
-        "current_drawdown_pct": -5.575,
+        "current_drawdown_pct": -5.3854,
         "max_drawdown_pct": -63.9002,
         "peak_date": "2021-02-08",
         "peak_close": 173.99,
-        "days_since_peak": 2123,
-        "recovery_needed_pct": 5.9042,
+        "days_since_peak": 2124,
+        "recovery_needed_pct": 5.6919,
         "drawdown_bucket": "moderate"
       }
     },
     "XLB": {
       "symbol": "XLB",
       "market_group": "US Markets",
-      "last_close": 51.56,
+      "last_close": 52.2,
       "returns": {
-        "daily": -0.2708,
-        "mtd": -0.2708,
-        "ytd": 11.7953,
-        "r1m": -3.9314,
-        "r3m": -2.6251,
-        "r6m": -0.1356,
-        "r1y": 15.6313,
-        "weekly": 2.7706,
-        "monthly": -3.9314,
-        "annual": 15.6313
+        "daily": 1.2413,
+        "mtd": 0.9671,
+        "ytd": 13.183,
+        "r1m": -0.7416,
+        "r3m": -0.7982,
+        "r6m": 1.1236,
+        "r1y": 18.1396,
+        "weekly": 1.9332,
+        "monthly": -0.7416,
+        "annual": 18.1396
       },
       "seasonality": {
         "current_month": "Dec",
-        "current_month_avg_return": 1.0829,
-        "current_month_positive_rate": 58.6207,
+        "current_month_avg_return": 1.1256,
+        "current_month_positive_rate": 62.069,
         "monthly_avg_returns": {
           "Jan": -1.122,
           "Feb": 0.5284,
@@ -18752,7 +18752,7 @@
           "Sep": -2.8786,
           "Oct": 1.8702,
           "Nov": 3.1454,
-          "Dec": 1.0829
+          "Dec": 1.1256
         },
         "monthly_positive_rate": {
           "Jan": 39.2857,
@@ -18766,11 +18766,11 @@
           "Sep": 32.1429,
           "Oct": 60.7143,
           "Nov": 75.0,
-          "Dec": 58.6207
+          "Dec": 62.069
         }
       },
       "annual_return_stats": {
-        "average": 7.0675,
+        "average": 7.1154,
         "median": 10.232,
         "best": 39.9661,
         "worst": -44.9395,
@@ -18778,7 +18778,7 @@
         "years_count": 29
       },
       "annual_returns_by_year": {
-        "2026": 11.7953,
+        "2026": 13.183,
         "2025": 9.0013,
         "2024": -1.4639,
         "2023": 10.232,
@@ -18821,7 +18821,7 @@
           "Sep": -6.4721,
           "Oct": 8.6527,
           "Nov": -3.4097,
-          "Dec": -0.2708
+          "Dec": 0.9671
         },
         "2025": {
           "Jan": 6.7059,
@@ -19206,34 +19206,34 @@
         }
       },
       "drawdown": {
-        "current_drawdown_pct": -4.3414,
+        "current_drawdown_pct": -3.154,
         "max_drawdown_pct": -60.7213,
         "peak_date": "2026-11-04",
         "peak_close": 53.9,
-        "days_since_peak": 28,
-        "recovery_needed_pct": 4.5384,
+        "days_since_peak": 29,
+        "recovery_needed_pct": 3.2567,
         "drawdown_bucket": "mild"
       }
     },
     "XLC": {
       "symbol": "XLC",
       "market_group": "US Markets",
-      "last_close": 110.57,
+      "last_close": 108.63,
       "returns": {
-        "daily": -0.2886,
-        "mtd": -0.2886,
-        "ytd": -5.4149,
-        "r1m": 10.2833,
-        "r3m": -1.6456,
-        "r6m": -1.3473,
-        "r1y": -3.7266,
-        "weekly": 5.8593,
-        "monthly": 10.2833,
-        "annual": -3.7266
+        "daily": -1.7545,
+        "mtd": -2.0381,
+        "ytd": -7.0744,
+        "r1m": 7.0879,
+        "r3m": -4.1895,
+        "r6m": -3.9607,
+        "r1y": -5.7277,
+        "weekly": 3.0841,
+        "monthly": 7.0879,
+        "annual": -5.7277
       },
       "seasonality": {
         "current_month": "Dec",
-        "current_month_avg_return": -0.2489,
+        "current_month_avg_return": -0.4433,
         "current_month_positive_rate": 55.5556,
         "monthly_avg_returns": {
           "Jan": 3.8843,
@@ -19247,7 +19247,7 @@
           "Sep": -1.6594,
           "Oct": -2.076,
           "Nov": 3.9361,
-          "Dec": -0.2489
+          "Dec": -0.4433
         },
         "monthly_positive_rate": {
           "Jan": 75.0,
@@ -19265,7 +19265,7 @@
         }
       },
       "annual_return_stats": {
-        "average": 12.4961,
+        "average": 12.3117,
         "median": 21.0115,
         "best": 49.4754,
         "worst": -38.6474,
@@ -19273,7 +19273,7 @@
         "years_count": 9
       },
       "annual_returns_by_year": {
-        "2026": -5.4149,
+        "2026": -7.0744,
         "2025": 21.0115,
         "2024": 33.9931,
         "2023": 49.4754,
@@ -19296,7 +19296,7 @@
           "Sep": 0.0812,
           "Oct": -9.1323,
           "Nov": 8.9767,
-          "Dec": -0.2886
+          "Dec": -2.0381
         },
         "2025": {
           "Jan": 5.2426,
@@ -19407,35 +19407,35 @@
         }
       },
       "drawdown": {
-        "current_drawdown_pct": -7.9197,
+        "current_drawdown_pct": -9.5353,
         "max_drawdown_pct": -47.2284,
         "peak_date": "2026-01-30",
         "peak_close": 120.08,
-        "days_since_peak": 306,
-        "recovery_needed_pct": 8.6009,
+        "days_since_peak": 307,
+        "recovery_needed_pct": 10.5404,
         "drawdown_bucket": "moderate"
       }
     },
     "XLE": {
       "symbol": "XLE",
       "market_group": "US Markets",
-      "last_close": 63.64,
+      "last_close": 62.83,
       "returns": {
-        "daily": 0.8718,
-        "mtd": 0.8718,
-        "ytd": 39.4085,
-        "r1m": -5.368,
-        "r3m": -2.2427,
-        "r6m": 8.3972,
-        "r1y": 39.378,
-        "weekly": 5.2771,
-        "monthly": -5.368,
-        "annual": 39.378
+        "daily": -1.2728,
+        "mtd": -0.4121,
+        "ytd": 37.6342,
+        "r1m": -5.7738,
+        "r3m": -2.77,
+        "r6m": 6.9447,
+        "r1y": 39.4054,
+        "weekly": 3.1691,
+        "monthly": -5.7738,
+        "annual": 39.4054
       },
       "seasonality": {
         "current_month": "Dec",
-        "current_month_avg_return": 0.1067,
-        "current_month_positive_rate": 51.7241,
+        "current_month_avg_return": 0.0625,
+        "current_month_positive_rate": 48.2759,
         "monthly_avg_returns": {
           "Jan": 0.4146,
           "Feb": 1.2887,
@@ -19448,7 +19448,7 @@
           "Sep": -1.3044,
           "Oct": 1.2193,
           "Nov": 1.2138,
-          "Dec": 0.1067
+          "Dec": 0.0625
         },
         "monthly_positive_rate": {
           "Jan": 50.0,
@@ -19462,11 +19462,11 @@
           "Sep": 46.4286,
           "Oct": 42.8571,
           "Nov": 57.1429,
-          "Dec": 51.7241
+          "Dec": 48.2759
         }
       },
       "annual_return_stats": {
-        "average": 8.2018,
+        "average": 8.1406,
         "median": 3.1849,
         "best": 52.8661,
         "worst": -39.9119,
@@ -19474,7 +19474,7 @@
         "years_count": 29
       },
       "annual_returns_by_year": {
-        "2026": 39.4085,
+        "2026": 37.6342,
         "2025": 3.1849,
         "2024": 1.0857,
         "2023": -0.6635,
@@ -19517,7 +19517,7 @@
           "Sep": -5.0486,
           "Oct": 11.6746,
           "Nov": -7.4796,
-          "Dec": 0.8718
+          "Dec": -0.4121
         },
         "2025": {
           "Jan": 1.1309,
@@ -19902,35 +19902,35 @@
         }
       },
       "drawdown": {
-        "current_drawdown_pct": -9.1117,
+        "current_drawdown_pct": -10.2685,
         "max_drawdown_pct": -76.7302,
         "peak_date": "2026-10-30",
         "peak_close": 70.02,
-        "days_since_peak": 33,
-        "recovery_needed_pct": 10.0251,
+        "days_since_peak": 34,
+        "recovery_needed_pct": 11.4436,
         "drawdown_bucket": "moderate"
       }
     },
     "XLF": {
       "symbol": "XLF",
       "market_group": "US Markets",
-      "last_close": 57.21,
+      "last_close": 56.6,
       "returns": {
-        "daily": 0.6509,
-        "mtd": 0.6509,
-        "ytd": 4.1507,
-        "r1m": -0.6081,
-        "r3m": -0.7804,
-        "r6m": 12.4631,
-        "r1y": 8.1679,
-        "weekly": 1.9604,
-        "monthly": -0.6081,
-        "annual": 8.1679
+        "daily": -1.0662,
+        "mtd": -0.4222,
+        "ytd": 3.0402,
+        "r1m": -1.0316,
+        "r3m": -3.347,
+        "r6m": 8.4499,
+        "r1y": 7.1158,
+        "weekly": 0.1593,
+        "monthly": -1.0316,
+        "annual": 7.1158
       },
       "seasonality": {
         "current_month": "Dec",
-        "current_month_avg_return": 1.2278,
-        "current_month_positive_rate": 68.9655,
+        "current_month_avg_return": 1.1908,
+        "current_month_positive_rate": 65.5172,
         "monthly_avg_returns": {
           "Jan": -0.4821,
           "Feb": -1.4229,
@@ -19943,7 +19943,7 @@
           "Sep": -1.46,
           "Oct": 1.9847,
           "Nov": 1.8674,
-          "Dec": 1.2278
+          "Dec": 1.1908
         },
         "monthly_positive_rate": {
           "Jan": 50.0,
@@ -19957,11 +19957,11 @@
           "Sep": 39.2857,
           "Oct": 64.2857,
           "Nov": 64.2857,
-          "Dec": 68.9655
+          "Dec": 65.5172
         }
       },
       "annual_return_stats": {
-        "average": 5.8408,
+        "average": 5.8025,
         "median": 8.6864,
         "best": 34.2847,
         "worst": -55.8533,
@@ -19969,7 +19969,7 @@
         "years_count": 29
       },
       "annual_returns_by_year": {
-        "2026": 4.1507,
+        "2026": 3.0402,
         "2025": 13.6071,
         "2024": 27.9926,
         "2023": 9.5571,
@@ -20012,7 +20012,7 @@
           "Sep": -6.6434,
           "Oct": 5.7052,
           "Nov": -1.1988,
-          "Dec": 0.6509
+          "Dec": -0.4222
         },
         "2025": {
           "Jan": 6.7621,
@@ -20397,34 +20397,34 @@
         }
       },
       "drawdown": {
-        "current_drawdown_pct": -3.3615,
+        "current_drawdown_pct": -4.3919,
         "max_drawdown_pct": -83.7454,
         "peak_date": "2026-11-04",
         "peak_close": 59.2,
-        "days_since_peak": 28,
-        "recovery_needed_pct": 3.4784,
+        "days_since_peak": 29,
+        "recovery_needed_pct": 4.5936,
         "drawdown_bucket": "mild"
       }
     },
     "XLI": {
       "symbol": "XLI",
       "market_group": "US Markets",
-      "last_close": 170.88,
+      "last_close": 172.3,
       "returns": {
-        "daily": 0.5058,
-        "mtd": 0.5058,
-        "ytd": 8.1656,
-        "r1m": 0.6894,
-        "r3m": -1.0997,
-        "r6m": -1.8213,
-        "r1y": 12.8368,
-        "weekly": 5.736,
-        "monthly": 0.6894,
-        "annual": 12.8368
+        "daily": 0.831,
+        "mtd": 1.341,
+        "ytd": 9.0644,
+        "r1m": 0.572,
+        "r3m": -1.2947,
+        "r6m": -2.1912,
+        "r1y": 12.7913,
+        "weekly": 5.738,
+        "monthly": 0.572,
+        "annual": 12.7913
       },
       "seasonality": {
         "current_month": "Dec",
-        "current_month_avg_return": 1.1171,
+        "current_month_avg_return": 1.1459,
         "current_month_positive_rate": 68.9655,
         "monthly_avg_returns": {
           "Jan": -0.4851,
@@ -20438,7 +20438,7 @@
           "Sep": -1.3574,
           "Oct": 1.1145,
           "Nov": 3.0687,
-          "Dec": 1.1171
+          "Dec": 1.1459
         },
         "monthly_positive_rate": {
           "Jan": 50.0,
@@ -20456,7 +20456,7 @@
         }
       },
       "annual_return_stats": {
-        "average": 8.4322,
+        "average": 8.4632,
         "median": 10.6861,
         "best": 34.656,
         "worst": -39.1846,
@@ -20464,7 +20464,7 @@
         "years_count": 29
       },
       "annual_returns_by_year": {
-        "2026": 8.1656,
+        "2026": 9.0644,
         "2025": 18.1417,
         "2024": 16.7671,
         "2023": 15.82,
@@ -20507,7 +20507,7 @@
           "Sep": -3.3289,
           "Oct": -0.7353,
           "Nov": -1.6263,
-          "Dec": 0.5058
+          "Dec": 1.341
         },
         "2025": {
           "Jan": 5.3694,
@@ -20892,35 +20892,35 @@
         }
       },
       "drawdown": {
-        "current_drawdown_pct": -8.3802,
+        "current_drawdown_pct": -7.6189,
         "max_drawdown_pct": -63.3413,
         "peak_date": "2026-08-14",
         "peak_close": 186.51,
-        "days_since_peak": 110,
-        "recovery_needed_pct": 9.1468,
+        "days_since_peak": 111,
+        "recovery_needed_pct": 8.2472,
         "drawdown_bucket": "moderate"
       }
     },
     "XLK": {
       "symbol": "XLK",
       "market_group": "US Markets",
-      "last_close": 164.07,
+      "last_close": 167.09,
       "returns": {
-        "daily": -0.888,
-        "mtd": -0.888,
-        "ytd": 13.7006,
-        "r1m": -5.826,
-        "r3m": -10.6373,
-        "r6m": -16.3889,
-        "r1y": 14.594,
-        "weekly": 4.4433,
-        "monthly": -5.826,
-        "annual": 14.594
+        "daily": 1.8407,
+        "mtd": 0.9363,
+        "ytd": 15.7935,
+        "r1m": -5.3368,
+        "r3m": -10.1522,
+        "r6m": -13.5011,
+        "r1y": 15.5133,
+        "weekly": 7.2534,
+        "monthly": -5.3368,
+        "annual": 15.5133
       },
       "seasonality": {
         "current_month": "Dec",
-        "current_month_avg_return": 0.0152,
-        "current_month_positive_rate": 51.7241,
+        "current_month_avg_return": 0.0781,
+        "current_month_positive_rate": 55.1724,
         "monthly_avg_returns": {
           "Jan": 0.6312,
           "Feb": -1.5646,
@@ -20933,7 +20933,7 @@
           "Sep": -1.5042,
           "Oct": 2.2536,
           "Nov": 1.8991,
-          "Dec": 0.0152
+          "Dec": 0.0781
         },
         "monthly_positive_rate": {
           "Jan": 50.0,
@@ -20947,19 +20947,19 @@
           "Sep": 57.1429,
           "Oct": 67.8571,
           "Nov": 64.2857,
-          "Dec": 51.7241
+          "Dec": 55.1724
         }
       },
       "annual_return_stats": {
-        "average": 11.5878,
-        "median": 13.7006,
+        "average": 11.66,
+        "median": 14.2735,
         "best": 63.2576,
         "worst": -43.5175,
         "positive_rate": 72.4138,
         "years_count": 29
       },
       "annual_returns_by_year": {
-        "2026": 13.7006,
+        "2026": 15.7935,
         "2025": 24.1281,
         "2024": 24.0504,
         "2023": 56.1577,
@@ -21002,7 +21002,7 @@
           "Sep": 6.5944,
           "Oct": -9.2513,
           "Nov": -7.1002,
-          "Dec": -0.888
+          "Dec": 0.9363
         },
         "2025": {
           "Jan": -0.5001,
@@ -21387,34 +21387,34 @@
         }
       },
       "drawdown": {
-        "current_drawdown_pct": -18.7772,
+        "current_drawdown_pct": -17.2822,
         "max_drawdown_pct": -82.0465,
         "peak_date": "2026-10-06",
         "peak_close": 202.0,
-        "days_since_peak": 57,
-        "recovery_needed_pct": 23.1182,
+        "days_since_peak": 58,
+        "recovery_needed_pct": 20.8929,
         "drawdown_bucket": "deep"
       }
     },
     "XLP": {
       "symbol": "XLP",
       "market_group": "US Markets",
-      "last_close": 91.67,
+      "last_close": 91.7,
       "returns": {
-        "daily": 1.2704,
-        "mtd": 1.2704,
-        "ytd": 17.9946,
-        "r1m": 0.9248,
-        "r3m": 7.1788,
-        "r6m": 11.575,
-        "r1y": 15.6136,
-        "weekly": -0.2286,
-        "monthly": 0.9248,
-        "annual": 15.6136
+        "daily": 0.0327,
+        "mtd": 1.3036,
+        "ytd": 18.0332,
+        "r1m": 3.0916,
+        "r3m": 7.5534,
+        "r6m": 11.7747,
+        "r1y": 16.4149,
+        "weekly": -0.6501,
+        "monthly": 3.0916,
+        "annual": 16.4149
       },
       "seasonality": {
         "current_month": "Dec",
-        "current_month_avg_return": 0.1631,
+        "current_month_avg_return": 0.1642,
         "current_month_positive_rate": 58.6207,
         "monthly_avg_returns": {
           "Jan": -0.4002,
@@ -21428,7 +21428,7 @@
           "Sep": -1.5019,
           "Oct": 1.5913,
           "Nov": 1.8013,
-          "Dec": 0.1631
+          "Dec": 0.1642
         },
         "monthly_positive_rate": {
           "Jan": 46.4286,
@@ -21446,7 +21446,7 @@
         }
       },
       "annual_return_stats": {
-        "average": 5.1428,
+        "average": 5.1442,
         "median": 7.517,
         "best": 25.5495,
         "worst": -21.2169,
@@ -21454,7 +21454,7 @@
         "years_count": 29
       },
       "annual_returns_by_year": {
-        "2026": 17.9946,
+        "2026": 18.0332,
         "2025": -0.8804,
         "2024": 7.9215,
         "2023": -3.016,
@@ -21497,7 +21497,7 @@
           "Sep": -5.4545,
           "Oct": 11.3158,
           "Nov": 0.4184,
-          "Dec": 1.2704
+          "Dec": 1.3036
         },
         "2025": {
           "Jan": 0.7784,
@@ -21882,34 +21882,34 @@
         }
       },
       "drawdown": {
-        "current_drawdown_pct": -1.0898,
+        "current_drawdown_pct": -1.0574,
         "max_drawdown_pct": -37.8146,
         "peak_date": "2026-11-27",
         "peak_close": 92.68,
-        "days_since_peak": 5,
-        "recovery_needed_pct": 1.1018,
+        "days_since_peak": 6,
+        "recovery_needed_pct": 1.0687,
         "drawdown_bucket": "mild"
       }
     },
     "XLRE": {
       "symbol": "XLRE",
       "market_group": "US Markets",
-      "last_close": 43.79,
+      "last_close": 43.89,
       "returns": {
-        "daily": 0.528,
-        "mtd": 0.528,
-        "ytd": 8.4448,
-        "r1m": 0.3437,
-        "r3m": 0.1372,
-        "r6m": 0.6435,
-        "r1y": 6.5709,
-        "weekly": 0.7593,
-        "monthly": 0.3437,
-        "annual": 6.5709
+        "daily": 0.2284,
+        "mtd": 0.7576,
+        "ytd": 8.6924,
+        "r1m": 0.5038,
+        "r3m": -0.8136,
+        "r6m": -1.1487,
+        "r1y": 7.0749,
+        "weekly": 0.0684,
+        "monthly": 0.5038,
+        "annual": 7.0749
       },
       "seasonality": {
         "current_month": "Dec",
-        "current_month_avg_return": -0.4102,
+        "current_month_avg_return": -0.391,
         "current_month_positive_rate": 41.6667,
         "monthly_avg_returns": {
           "Jan": 1.3957,
@@ -21923,7 +21923,7 @@
           "Sep": -4.0265,
           "Oct": 0.1017,
           "Nov": 2.8714,
-          "Dec": -0.4102
+          "Dec": -0.391
         },
         "monthly_positive_rate": {
           "Jan": 54.5455,
@@ -21941,7 +21941,7 @@
         }
       },
       "annual_return_stats": {
-        "average": 5.3807,
+        "average": 5.4013,
         "median": 2.0881,
         "best": 46.4387,
         "worst": -28.0538,
@@ -21949,7 +21949,7 @@
         "years_count": 12
       },
       "annual_returns_by_year": {
-        "2026": 8.4448,
+        "2026": 8.6924,
         "2025": 0.1489,
         "2024": 0.5936,
         "2023": 8.0658,
@@ -21975,7 +21975,7 @@
           "Sep": -7.1072,
           "Oct": 6.1209,
           "Nov": 0.1146,
-          "Dec": 0.528
+          "Dec": 0.7576
         },
         "2025": {
           "Jan": 2.8047,
@@ -22124,34 +22124,34 @@
         }
       },
       "drawdown": {
-        "current_drawdown_pct": -15.4796,
+        "current_drawdown_pct": -15.2866,
         "max_drawdown_pct": -39.2798,
         "peak_date": "2021-12-31",
         "peak_close": 51.81,
-        "days_since_peak": 1797,
-        "recovery_needed_pct": 18.3147,
+        "days_since_peak": 1798,
+        "recovery_needed_pct": 18.0451,
         "drawdown_bucket": "deep"
       }
     },
     "XLU": {
       "symbol": "XLU",
       "market_group": "US Markets",
-      "last_close": 44.5,
+      "last_close": 44.65,
       "returns": {
-        "daily": 1.3898,
-        "mtd": 1.3898,
-        "ytd": 3.057,
-        "r1m": 1.9006,
-        "r3m": 4.2887,
-        "r6m": 1.8074,
-        "r1y": 0.5536,
-        "weekly": 2.5346,
-        "monthly": 1.9006,
-        "annual": 0.5536
+        "daily": 0.3371,
+        "mtd": 1.7316,
+        "ytd": 3.4044,
+        "r1m": 2.8328,
+        "r3m": 3.7648,
+        "r6m": 1.6158,
+        "r1y": 1.6158,
+        "weekly": 2.3848,
+        "monthly": 2.8328,
+        "annual": 1.6158
       },
       "seasonality": {
         "current_month": "Dec",
-        "current_month_avg_return": 0.4272,
+        "current_month_avg_return": 0.439,
         "current_month_positive_rate": 55.1724,
         "monthly_avg_returns": {
           "Jan": -0.0503,
@@ -22165,7 +22165,7 @@
           "Sep": -1.1019,
           "Oct": 1.4873,
           "Nov": 0.8879,
-          "Dec": 0.4272
+          "Dec": 0.439
         },
         "monthly_positive_rate": {
           "Jan": 53.5714,
@@ -22183,7 +22183,7 @@
         }
       },
       "annual_return_stats": {
-        "average": 5.114,
+        "average": 5.1259,
         "median": 6.7773,
         "best": 26.2905,
         "worst": -32.6416,
@@ -22191,7 +22191,7 @@
         "years_count": 29
       },
       "annual_returns_by_year": {
-        "2026": 3.057,
+        "2026": 3.4044,
         "2025": 11.9444,
         "2024": 17.8055,
         "2023": -10.1702,
@@ -22234,7 +22234,7 @@
           "Sep": -7.3308,
           "Oct": 9.4506,
           "Nov": -0.2519,
-          "Dec": 1.3898
+          "Dec": 1.7316
         },
         "2025": {
           "Jan": 2.1109,
@@ -22619,34 +22619,34 @@
         }
       },
       "drawdown": {
-        "current_drawdown_pct": -6.7672,
+        "current_drawdown_pct": -6.453,
         "max_drawdown_pct": -55.6744,
         "peak_date": "2026-02-27",
         "peak_close": 47.73,
-        "days_since_peak": 278,
-        "recovery_needed_pct": 7.2584,
+        "days_since_peak": 279,
+        "recovery_needed_pct": 6.8981,
         "drawdown_bucket": "moderate"
       }
     },
     "XLV": {
       "symbol": "XLV",
       "market_group": "US Markets",
-      "last_close": 183.84,
+      "last_close": 182.52,
       "returns": {
-        "daily": 1.687,
-        "mtd": 1.687,
-        "ytd": 18.2175,
-        "r1m": -0.4117,
-        "r3m": 6.2966,
-        "r6m": 24.595,
-        "r1y": 18.385,
-        "weekly": -0.4764,
-        "monthly": -0.4117,
-        "annual": 18.385
+        "daily": -0.718,
+        "mtd": 0.9569,
+        "ytd": 17.3687,
+        "r1m": -0.8151,
+        "r3m": 5.3446,
+        "r6m": 20.0158,
+        "r1y": 18.2431,
+        "weekly": -0.6315,
+        "monthly": -0.8151,
+        "annual": 18.2431
       },
       "seasonality": {
         "current_month": "Dec",
-        "current_month_avg_return": 1.1922,
+        "current_month_avg_return": 1.167,
         "current_month_positive_rate": 62.069,
         "monthly_avg_returns": {
           "Jan": 0.8071,
@@ -22660,7 +22660,7 @@
           "Sep": -1.4666,
           "Oct": 0.8176,
           "Nov": 2.0808,
-          "Dec": 1.1922
+          "Dec": 1.167
         },
         "monthly_positive_rate": {
           "Jan": 53.5714,
@@ -22678,7 +22678,7 @@
         }
       },
       "annual_return_stats": {
-        "average": 7.6216,
+        "average": 7.5924,
         "median": 5.403,
         "best": 36.3167,
         "worst": -24.0126,
@@ -22686,7 +22686,7 @@
         "years_count": 29
       },
       "annual_returns_by_year": {
-        "2026": 18.2175,
+        "2026": 17.3687,
         "2025": 12.4918,
         "2024": -0.8719,
         "2023": 0.6792,
@@ -22729,7 +22729,7 @@
           "Sep": -1.8932,
           "Oct": 11.2335,
           "Nov": -0.7042,
-          "Dec": 1.687
+          "Dec": 0.9569
         },
         "2025": {
           "Jan": 6.7292,
@@ -23114,34 +23114,34 @@
         }
       },
       "drawdown": {
-        "current_drawdown_pct": -3.0687,
+        "current_drawdown_pct": -3.7646,
         "max_drawdown_pct": -40.5758,
         "peak_date": "2026-11-04",
         "peak_close": 189.66,
-        "days_since_peak": 28,
-        "recovery_needed_pct": 3.1658,
+        "days_since_peak": 29,
+        "recovery_needed_pct": 3.9119,
         "drawdown_bucket": "mild"
       }
     },
     "XLY": {
       "symbol": "XLY",
       "market_group": "US Markets",
-      "last_close": 121.36,
+      "last_close": 120.77,
       "returns": {
-        "daily": -0.0412,
-        "mtd": -0.0412,
-        "ytd": 2.5433,
-        "r1m": 2.7082,
-        "r3m": 5.6591,
-        "r6m": 3.9664,
-        "r1y": 2.5866,
-        "weekly": 3.0921,
-        "monthly": 2.7082,
-        "annual": 2.5866
+        "daily": -0.4862,
+        "mtd": -0.5271,
+        "ytd": 2.0448,
+        "r1m": 2.9319,
+        "r3m": 3.7008,
+        "r6m": 2.9933,
+        "r1y": 2.157,
+        "weekly": 2.7917,
+        "monthly": 2.9319,
+        "annual": 2.157
       },
       "seasonality": {
         "current_month": "Dec",
-        "current_month_avg_return": 0.8756,
+        "current_month_avg_return": 0.8589,
         "current_month_positive_rate": 72.4138,
         "monthly_avg_returns": {
           "Jan": 0.3556,
@@ -23155,7 +23155,7 @@
           "Sep": -1.1691,
           "Oct": 1.5695,
           "Nov": 2.6335,
-          "Dec": 0.8756
+          "Dec": 0.8589
         },
         "monthly_positive_rate": {
           "Jan": 57.1429,
@@ -23173,7 +23173,7 @@
         }
       },
       "annual_return_stats": {
-        "average": 9.804,
+        "average": 9.7868,
         "median": 11.9511,
         "best": 39.271,
         "worst": -38.5859,
@@ -23181,7 +23181,7 @@
         "years_count": 29
       },
       "annual_returns_by_year": {
-        "2026": 2.5433,
+        "2026": 2.0448,
         "2025": 7.8681,
         "2024": 26.6441,
         "2023": 39.271,
@@ -23224,7 +23224,7 @@
           "Sep": -5.0179,
           "Oct": 6.038,
           "Nov": 1.8026,
-          "Dec": -0.0412
+          "Dec": -0.5271
         },
         "2025": {
           "Jan": 4.8645,
@@ -23609,35 +23609,35 @@
         }
       },
       "drawdown": {
-        "current_drawdown_pct": -2.5377,
+        "current_drawdown_pct": -3.0116,
         "max_drawdown_pct": -60.1336,
         "peak_date": "2026-01-12",
         "peak_close": 124.52,
-        "days_since_peak": 324,
-        "recovery_needed_pct": 2.6038,
+        "days_since_peak": 325,
+        "recovery_needed_pct": 3.1051,
         "drawdown_bucket": "mild"
       }
     },
     "TQSM.TO": {
       "symbol": "TQSM.TO",
       "market_group": "US Markets",
-      "last_close": 29.3,
+      "last_close": 29.44,
       "returns": {
-        "daily": -0.0682,
-        "mtd": -0.0682,
-        "ytd": 15.6731,
-        "r1m": -1.4795,
-        "r3m": -0.7453,
-        "r6m": 3.2781,
-        "r1y": 14.4531,
-        "weekly": 2.055,
-        "monthly": -1.4795,
-        "annual": 14.4531
+        "daily": 0.4778,
+        "mtd": 0.4093,
+        "ytd": 16.2258,
+        "r1m": -0.9754,
+        "r3m": -0.8754,
+        "r6m": 2.9731,
+        "r1y": 15.0899,
+        "weekly": 1.8685,
+        "monthly": -0.9754,
+        "annual": 15.0899
       },
       "seasonality": {
         "current_month": "Dec",
-        "current_month_avg_return": -0.5504,
-        "current_month_positive_rate": 37.5,
+        "current_month_avg_return": -0.4907,
+        "current_month_positive_rate": 50.0,
         "monthly_avg_returns": {
           "Jan": 0.548,
           "Feb": -0.7749,
@@ -23650,7 +23650,7 @@
           "Sep": -1.3723,
           "Oct": 1.0381,
           "Nov": 3.3629,
-          "Dec": -0.5504
+          "Dec": -0.4907
         },
         "monthly_positive_rate": {
           "Jan": 71.4286,
@@ -23664,19 +23664,19 @@
           "Sep": 42.8571,
           "Oct": 57.1429,
           "Nov": 75.0,
-          "Dec": 37.5
+          "Dec": 50.0
         }
       },
       "annual_return_stats": {
-        "average": 8.8666,
-        "median": 8.0367,
+        "average": 8.9357,
+        "median": 8.3131,
         "best": 24.6367,
         "worst": -3.4574,
         "positive_rate": 62.5,
         "years_count": 8
       },
       "annual_returns_by_year": {
-        "2026": 15.6731,
+        "2026": 16.2258,
         "2025": 0.4003,
         "2024": 18.8688,
         "2023": 16.7038,
@@ -23698,7 +23698,7 @@
           "Sep": 0.5435,
           "Oct": -1.1694,
           "Nov": -1.9839,
-          "Dec": -0.0682
+          "Dec": 0.4093
         },
         "2025": {
           "Jan": 3.803,
@@ -23790,34 +23790,34 @@
         }
       },
       "drawdown": {
-        "current_drawdown_pct": -5.0551,
+        "current_drawdown_pct": -4.6014,
         "max_drawdown_pct": -33.0293,
         "peak_date": "2026-08-04",
         "peak_close": 30.86,
-        "days_since_peak": 120,
-        "recovery_needed_pct": 5.3242,
-        "drawdown_bucket": "moderate"
+        "days_since_peak": 121,
+        "recovery_needed_pct": 4.8234,
+        "drawdown_bucket": "mild"
       }
     },
     "XMC.TO": {
       "symbol": "XMC.TO",
       "market_group": "US Markets",
-      "last_close": 40.18,
+      "last_close": 40.6,
       "returns": {
-        "daily": 0.0249,
-        "mtd": 0.0249,
-        "ytd": 14.0829,
-        "r1m": 0.727,
-        "r3m": 0.9548,
-        "r6m": 1.8246,
-        "r1y": 12.7701,
-        "weekly": 2.6571,
-        "monthly": 0.727,
-        "annual": 12.7701
+        "daily": 1.0453,
+        "mtd": 1.0705,
+        "ytd": 15.2754,
+        "r1m": 1.5,
+        "r3m": 1.5,
+        "r6m": 2.603,
+        "r1y": 13.4078,
+        "weekly": 2.5511,
+        "monthly": 1.5,
+        "annual": 13.4078
       },
       "seasonality": {
         "current_month": "Dec",
-        "current_month_avg_return": -0.9655,
+        "current_month_avg_return": -0.8784,
         "current_month_positive_rate": 50.0,
         "monthly_avg_returns": {
           "Jan": 0.8727,
@@ -23831,7 +23831,7 @@
           "Sep": -0.5807,
           "Oct": 1.2419,
           "Nov": 4.3505,
-          "Dec": -0.9655
+          "Dec": -0.8784
         },
         "monthly_positive_rate": {
           "Jan": 54.5455,
@@ -23849,7 +23849,7 @@
         }
       },
       "annual_return_stats": {
-        "average": 9.1315,
+        "average": 9.2309,
         "median": 10.6798,
         "best": 24.0757,
         "worst": -9.7807,
@@ -23857,7 +23857,7 @@
         "years_count": 12
       },
       "annual_returns_by_year": {
-        "2026": 14.0829,
+        "2026": 15.2754,
         "2025": 1.2536,
         "2024": 21.7098,
         "2023": 11.5644,
@@ -23883,7 +23883,7 @@
           "Sep": -0.8814,
           "Oct": -0.9567,
           "Nov": 0.3023,
-          "Dec": 0.0249
+          "Dec": 1.0705
         },
         "2025": {
           "Jan": 5.0729,
@@ -24034,34 +24034,34 @@
         }
       },
       "drawdown": {
-        "current_drawdown_pct": -4.1736,
+        "current_drawdown_pct": -3.172,
         "max_drawdown_pct": -36.3764,
         "peak_date": "2026-06-30",
         "peak_close": 41.93,
-        "days_since_peak": 155,
-        "recovery_needed_pct": 4.3554,
+        "days_since_peak": 156,
+        "recovery_needed_pct": 3.2759,
         "drawdown_bucket": "mild"
       }
     },
     "XSU.TO": {
       "symbol": "XSU.TO",
       "market_group": "US Markets",
-      "last_close": 51.62,
+      "last_close": 51.52,
       "returns": {
-        "daily": 0.5454,
-        "mtd": 0.5454,
-        "ytd": 9.4572,
-        "r1m": -1.1679,
-        "r3m": -6.1625,
-        "r6m": -4.4958,
-        "r1y": 10.4171,
-        "weekly": 2.8697,
-        "monthly": -1.1679,
-        "annual": 10.4171
+        "daily": -0.1937,
+        "mtd": 0.3506,
+        "ytd": 9.2451,
+        "r1m": -2.8291,
+        "r3m": -6.6667,
+        "r6m": -6.1567,
+        "r1y": 10.4158,
+        "weekly": 2.2222,
+        "monthly": -2.8291,
+        "annual": 10.4158
       },
       "seasonality": {
         "current_month": "Dec",
-        "current_month_avg_return": 1.1386,
+        "current_month_avg_return": 1.1288,
         "current_month_positive_rate": 65.0,
         "monthly_avg_returns": {
           "Jan": -0.4225,
@@ -24075,7 +24075,7 @@
           "Sep": -0.6237,
           "Oct": 0.2309,
           "Nov": 2.4594,
-          "Dec": 1.1386
+          "Dec": 1.1288
         },
         "monthly_positive_rate": {
           "Jan": 42.1053,
@@ -24093,7 +24093,7 @@
         }
       },
       "annual_return_stats": {
-        "average": 6.3291,
+        "average": 6.3185,
         "median": 10.7753,
         "best": 33.6544,
         "worst": -37.3407,
@@ -24101,7 +24101,7 @@
         "years_count": 20
       },
       "annual_returns_by_year": {
-        "2026": 9.4572,
+        "2026": 9.2451,
         "2025": 9.4534,
         "2024": 9.5397,
         "2023": 14.0448,
@@ -24135,7 +24135,7 @@
           "Sep": -4.3238,
           "Oct": 0.0767,
           "Nov": -1.898,
-          "Dec": 0.5454
+          "Dec": 0.3506
         },
         "2025": {
           "Jan": 2.2988,
@@ -24401,34 +24401,34 @@
         }
       },
       "drawdown": {
-        "current_drawdown_pct": -9.5497,
+        "current_drawdown_pct": -9.7249,
         "max_drawdown_pct": -63.4708,
         "peak_date": "2026-08-14",
         "peak_close": 57.07,
-        "days_since_peak": 110,
-        "recovery_needed_pct": 10.5579,
+        "days_since_peak": 111,
+        "recovery_needed_pct": 10.7725,
         "drawdown_bucket": "moderate"
       }
     },
     "AIPO": {
       "symbol": "AIPO",
       "market_group": "US Markets",
-      "last_close": 24.0,
+      "last_close": 24.38,
       "returns": {
-        "daily": 0.7557,
-        "mtd": 0.7557,
-        "ytd": 3.6717,
-        "r1m": -0.9492,
-        "r3m": -13.9168,
-        "r6m": -28.6351,
-        "r1y": 5.4018,
-        "weekly": 13.1542,
-        "monthly": -0.9492,
-        "annual": 5.4018
+        "daily": 1.5833,
+        "mtd": 2.351,
+        "ytd": 5.3132,
+        "r1m": -3.4838,
+        "r3m": -14.366,
+        "r6m": -26.9623,
+        "r1y": 6.4629,
+        "weekly": 15.5998,
+        "monthly": -3.4838,
+        "annual": 6.4629
       },
       "seasonality": {
         "current_month": "Dec",
-        "current_month_avg_return": -1.0494,
+        "current_month_avg_return": -0.2518,
         "current_month_positive_rate": 50.0,
         "monthly_avg_returns": {
           "Jan": 6.0475,
@@ -24442,7 +24442,7 @@
           "Sep": 8.0934,
           "Oct": -1.8552,
           "Nov": -7.2183,
-          "Dec": -1.0494
+          "Dec": -0.2518
         },
         "monthly_positive_rate": {
           "Jan": 100.0,
@@ -24460,15 +24460,15 @@
         }
       },
       "annual_return_stats": {
-        "average": 6.1687,
-        "median": 6.1687,
+        "average": 6.9894,
+        "median": 6.9894,
         "best": 8.6657,
-        "worst": 3.6717,
+        "worst": 5.3132,
         "positive_rate": 100.0,
         "years_count": 2
       },
       "annual_returns_by_year": {
-        "2026": 3.6717,
+        "2026": 5.3132,
         "2025": 8.6657
       },
       "monthly_returns_by_year": {
@@ -24484,7 +24484,7 @@
           "Sep": 1.9523,
           "Oct": -13.3345,
           "Nov": -6.9336,
-          "Dec": 0.7557
+          "Dec": 2.351
         },
         "2025": {
           "Jul": 1.1004,
@@ -24496,35 +24496,35 @@
         }
       },
       "drawdown": {
-        "current_drawdown_pct": -30.975,
+        "current_drawdown_pct": -29.8821,
         "max_drawdown_pct": -41.2425,
         "peak_date": "2026-06-22",
         "peak_close": 34.77,
-        "days_since_peak": 163,
-        "recovery_needed_pct": 44.875,
-        "drawdown_bucket": "severe"
+        "days_since_peak": 164,
+        "recovery_needed_pct": 42.6169,
+        "drawdown_bucket": "deep"
       }
     },
     "CIAI.TO": {
       "symbol": "CIAI.TO",
       "market_group": "US Markets",
-      "last_close": 34.95,
+      "last_close": 35.41,
       "returns": {
-        "daily": -1.2154,
-        "mtd": -1.2154,
-        "ytd": 7.937,
-        "r1m": -3.7985,
-        "r3m": -9.315,
-        "r6m": -17.2585,
-        "r1y": 5.8129,
-        "weekly": 9.7331,
-        "monthly": -3.7985,
-        "annual": 5.8129
+        "daily": 1.3162,
+        "mtd": 0.0848,
+        "ytd": 9.3576,
+        "r1m": -0.5337,
+        "r3m": -9.5068,
+        "r6m": -15.4489,
+        "r1y": 6.0497,
+        "weekly": 10.0373,
+        "monthly": -0.5337,
+        "annual": 6.0497
       },
       "seasonality": {
         "current_month": "Dec",
-        "current_month_avg_return": 0.2467,
-        "current_month_positive_rate": 33.3333,
+        "current_month_avg_return": 0.6801,
+        "current_month_positive_rate": 66.6667,
         "monthly_avg_returns": {
           "Jan": 1.4932,
           "Feb": -5.8516,
@@ -24537,7 +24537,7 @@
           "Sep": 9.1391,
           "Oct": -0.0215,
           "Nov": -1.5517,
-          "Dec": 0.2467
+          "Dec": 0.6801
         },
         "monthly_positive_rate": {
           "Jan": 100.0,
@@ -24551,19 +24551,19 @@
           "Sep": 100.0,
           "Oct": 66.6667,
           "Nov": 33.3333,
-          "Dec": 33.3333
+          "Dec": 66.6667
         }
       },
       "annual_return_stats": {
-        "average": 18.5944,
+        "average": 19.0679,
         "median": 17.928,
         "best": 29.9182,
-        "worst": 7.937,
+        "worst": 9.3576,
         "positive_rate": 100.0,
         "years_count": 3
       },
       "annual_returns_by_year": {
-        "2026": 7.937,
+        "2026": 9.3576,
         "2025": 17.928,
         "2024": 29.9182
       },
@@ -24580,7 +24580,7 @@
           "Sep": 9.8686,
           "Oct": -14.9184,
           "Nov": -3.5513,
-          "Dec": -1.2154
+          "Dec": 0.0848
         },
         "2025": {
           "Jan": 2.4614,
@@ -24608,34 +24608,34 @@
         }
       },
       "drawdown": {
-        "current_drawdown_pct": -20.6764,
+        "current_drawdown_pct": -19.6323,
         "max_drawdown_pct": -31.2153,
         "peak_date": "2026-10-06",
         "peak_close": 44.06,
-        "days_since_peak": 57,
-        "recovery_needed_pct": 26.0658,
+        "days_since_peak": 58,
+        "recovery_needed_pct": 24.4281,
         "drawdown_bucket": "deep"
       }
     },
     "CIBR.TO": {
       "symbol": "CIBR.TO",
       "market_group": "US Markets",
-      "last_close": 84.24,
+      "last_close": 91.46,
       "returns": {
-        "daily": 0.4651,
-        "mtd": 0.4651,
-        "ytd": 49.4677,
-        "r1m": 7.0666,
-        "r3m": 12.335,
-        "r6m": 14.1463,
-        "r1y": 42.5381,
-        "weekly": 7.7513,
-        "monthly": 7.0666,
-        "annual": 42.5381
+        "daily": 8.5708,
+        "mtd": 9.0757,
+        "ytd": 62.2782,
+        "r1m": 16.0955,
+        "r3m": 20.2472,
+        "r6m": 25.1676,
+        "r1y": 53.766,
+        "weekly": 15.9924,
+        "monthly": 16.0955,
+        "annual": 53.766
       },
       "seasonality": {
         "current_month": "Dec",
-        "current_month_avg_return": -0.7238,
+        "current_month_avg_return": -0.0614,
         "current_month_positive_rate": 61.5385,
         "monthly_avg_returns": {
           "Jan": 1.1885,
@@ -24649,7 +24649,7 @@
           "Sep": -0.0092,
           "Oct": 1.2657,
           "Nov": 3.5694,
-          "Dec": -0.7238
+          "Dec": -0.0614
         },
         "monthly_positive_rate": {
           "Jan": 58.3333,
@@ -24667,15 +24667,15 @@
         }
       },
       "annual_return_stats": {
-        "average": 13.136,
+        "average": 14.1214,
         "median": 7.3656,
-        "best": 49.4677,
+        "best": 62.2782,
         "worst": -19.2165,
         "positive_rate": 76.9231,
         "years_count": 13
       },
       "annual_returns_by_year": {
-        "2026": 49.4677,
+        "2026": 62.2782,
         "2025": 7.3656,
         "2024": 30.7559,
         "2023": 34.574,
@@ -24702,7 +24702,7 @@
           "Sep": 9.3589,
           "Oct": -4.3941,
           "Nov": 6.967,
-          "Dec": 0.4651
+          "Dec": 9.0757
         },
         "2025": {
           "Jan": 7.3844,
@@ -24863,34 +24863,34 @@
         }
       },
       "drawdown": {
-        "current_drawdown_pct": -7.8135,
+        "current_drawdown_pct": 0.0,
         "max_drawdown_pct": -43.7609,
-        "peak_date": "2026-10-09",
-        "peak_close": 91.38,
-        "days_since_peak": 54,
-        "recovery_needed_pct": 8.4758,
-        "drawdown_bucket": "moderate"
+        "peak_date": "2026-12-03",
+        "peak_close": 91.46,
+        "days_since_peak": 0,
+        "recovery_needed_pct": 0.0,
+        "drawdown_bucket": "mild"
       }
     },
     "DATA.TO": {
       "symbol": "DATA.TO",
       "market_group": "US Markets",
-      "last_close": 30.83,
+      "last_close": 31.54,
       "returns": {
-        "daily": 0.0649,
-        "mtd": 0.0649,
-        "ytd": 7.6091,
-        "r1m": -1.5016,
-        "r3m": -9.3502,
-        "r6m": -14.1704,
-        "r1y": 5.2218,
-        "weekly": 7.0858,
-        "monthly": -1.5016,
-        "annual": 5.2218
+        "daily": 2.303,
+        "mtd": 2.3694,
+        "ytd": 10.0873,
+        "r1m": -1.7445,
+        "r3m": -7.3987,
+        "r6m": -12.0468,
+        "r1y": 6.4462,
+        "weekly": 8.7961,
+        "monthly": -1.7445,
+        "annual": 6.4462
       },
       "seasonality": {
         "current_month": "Dec",
-        "current_month_avg_return": -0.9765,
+        "current_month_avg_return": -0.5924,
         "current_month_positive_rate": 66.6667,
         "monthly_avg_returns": {
           "Jan": 1.942,
@@ -24904,7 +24904,7 @@
           "Sep": -0.3868,
           "Oct": 1.6712,
           "Nov": 1.5652,
-          "Dec": -0.9765
+          "Dec": -0.5924
         },
         "monthly_positive_rate": {
           "Jan": 50.0,
@@ -24922,15 +24922,15 @@
         }
       },
       "annual_return_stats": {
-        "average": 12.8584,
-        "median": 13.392,
+        "average": 13.2715,
+        "median": 14.6311,
         "best": 49.2978,
         "worst": -40.2707,
         "positive_rate": 83.3333,
         "years_count": 6
       },
       "annual_returns_by_year": {
-        "2026": 7.6091,
+        "2026": 10.0873,
         "2025": 7.5885,
         "2024": 33.7512,
         "2023": 49.2978,
@@ -24950,7 +24950,7 @@
           "Sep": 3.9062,
           "Oct": -6.1281,
           "Nov": -4.1836,
-          "Dec": 0.0649
+          "Dec": 2.3694
         },
         "2025": {
           "Jan": 5.2536,
@@ -25024,34 +25024,34 @@
         }
       },
       "drawdown": {
-        "current_drawdown_pct": -17.7428,
+        "current_drawdown_pct": -15.8484,
         "max_drawdown_pct": -49.8152,
         "peak_date": "2026-06-01",
         "peak_close": 37.48,
-        "days_since_peak": 184,
-        "recovery_needed_pct": 21.5699,
+        "days_since_peak": 185,
+        "recovery_needed_pct": 18.8332,
         "drawdown_bucket": "deep"
       }
     },
     "HERO.TO": {
       "symbol": "HERO.TO",
       "market_group": "US Markets",
-      "last_close": 42.48,
+      "last_close": 41.67,
       "returns": {
-        "daily": -0.6548,
-        "mtd": -0.6548,
-        "ytd": -4.3028,
-        "r1m": 11.0008,
-        "r3m": 10.5386,
-        "r6m": 17.1862,
-        "r1y": -8.8216,
-        "weekly": 0.5206,
-        "monthly": 11.0008,
-        "annual": -8.8216
+        "daily": -1.9068,
+        "mtd": -2.5491,
+        "ytd": -6.1275,
+        "r1m": 3.5279,
+        "r3m": 8.4874,
+        "r6m": 15.1105,
+        "r1y": -9.7857,
+        "weekly": -1.6521,
+        "monthly": 3.5279,
+        "annual": -9.7857
       },
       "seasonality": {
         "current_month": "Dec",
-        "current_month_avg_return": 0.4099,
+        "current_month_avg_return": 0.1732,
         "current_month_positive_rate": 50.0,
         "monthly_avg_returns": {
           "Jan": 0.8145,
@@ -25065,7 +25065,7 @@
           "Sep": -1.77,
           "Oct": -0.5733,
           "Nov": 3.719,
-          "Dec": 0.4099
+          "Dec": 0.1732
         },
         "monthly_positive_rate": {
           "Jan": 57.1429,
@@ -25083,7 +25083,7 @@
         }
       },
       "annual_return_stats": {
-        "average": 13.0942,
+        "average": 12.8661,
         "median": 15.2844,
         "best": 64.3582,
         "worst": -28.7053,
@@ -25091,7 +25091,7 @@
         "years_count": 8
       },
       "annual_returns_by_year": {
-        "2026": -4.3028,
+        "2026": -6.1275,
         "2025": 26.2948,
         "2024": 22.486,
         "2023": 18.408,
@@ -25113,7 +25113,7 @@
           "Sep": -3.4809,
           "Oct": 0.3151,
           "Nov": 11.3089,
-          "Dec": -0.6548
+          "Dec": -2.5491
         },
         "2025": {
           "Jan": 3.4434,
@@ -25210,34 +25210,34 @@
         }
       },
       "drawdown": {
-        "current_drawdown_pct": -13.921,
+        "current_drawdown_pct": -15.5623,
         "max_drawdown_pct": -46.0762,
         "peak_date": "2025-09-30",
         "peak_close": 49.35,
-        "days_since_peak": 428,
-        "recovery_needed_pct": 16.1723,
-        "drawdown_bucket": "moderate"
+        "days_since_peak": 429,
+        "recovery_needed_pct": 18.4305,
+        "drawdown_bucket": "deep"
       }
     },
     "RBOT.TO": {
       "symbol": "RBOT.TO",
       "market_group": "US Markets",
-      "last_close": 28.14,
+      "last_close": 28.0,
       "returns": {
-        "daily": 0.3566,
-        "mtd": 0.0,
-        "ytd": -17.635,
-        "r1m": -5.7602,
-        "r3m": -12.4728,
-        "r6m": -24.5981,
-        "r1y": -13.6545,
-        "weekly": 3.8376,
-        "monthly": -5.7602,
-        "annual": -13.6545
+        "daily": -0.4975,
+        "mtd": -0.4975,
+        "ytd": -18.0448,
+        "r1m": -5.0526,
+        "r3m": -13.1244,
+        "r6m": -24.2014,
+        "r1y": -14.1894,
+        "weekly": 4.9475,
+        "monthly": -5.0526,
+        "annual": -14.1894
       },
       "seasonality": {
         "current_month": "Dec",
-        "current_month_avg_return": -1.0459,
+        "current_month_avg_return": -1.0956,
         "current_month_positive_rate": 40.0,
         "monthly_avg_returns": {
           "Jan": 2.3816,
@@ -25251,7 +25251,7 @@
           "Sep": -0.1051,
           "Oct": -1.5914,
           "Nov": 1.8816,
-          "Dec": -1.0459
+          "Dec": -1.0956
         },
         "monthly_positive_rate": {
           "Jan": 77.7778,
@@ -25269,7 +25269,7 @@
         }
       },
       "annual_return_stats": {
-        "average": 5.2884,
+        "average": 5.2474,
         "median": 9.0114,
         "best": 46.0772,
         "worst": -43.9934,
@@ -25277,7 +25277,7 @@
         "years_count": 10
       },
       "annual_returns_by_year": {
-        "2026": -17.635,
+        "2026": -18.0448,
         "2025": 9.4634,
         "2024": 15.4532,
         "2023": 36.1002,
@@ -25301,7 +25301,7 @@
           "Sep": -0.2488,
           "Oct": -9.0233,
           "Nov": -6.0951,
-          "Dec": 0.0
+          "Dec": -0.4975
         },
         "2025": {
           "Jan": 3.0894,
@@ -25421,34 +25421,34 @@
         }
       },
       "drawdown": {
-        "current_drawdown_pct": -30.5014,
+        "current_drawdown_pct": -30.8471,
         "max_drawdown_pct": -56.8782,
         "peak_date": "2021-11-04",
         "peak_close": 40.49,
-        "days_since_peak": 1853,
-        "recovery_needed_pct": 43.8877,
+        "days_since_peak": 1854,
+        "recovery_needed_pct": 44.6071,
         "drawdown_bucket": "severe"
       }
     },
     "TECH.TO": {
       "symbol": "TECH.TO",
       "market_group": "US Markets",
-      "last_close": 20.34,
+      "last_close": 20.05,
       "returns": {
-        "daily": -0.5865,
-        "mtd": -0.5865,
-        "ytd": -0.4892,
-        "r1m": 1.3958,
-        "r3m": -5.3953,
-        "r6m": -2.4928,
-        "r1y": -4.7307,
-        "weekly": 2.7792,
-        "monthly": 1.3958,
-        "annual": -4.7307
+        "daily": -1.4258,
+        "mtd": -2.0039,
+        "ytd": -1.908,
+        "r1m": -5.6471,
+        "r3m": -8.1118,
+        "r6m": -4.841,
+        "r1y": -6.5704,
+        "weekly": 0.7032,
+        "monthly": -5.6471,
+        "annual": -6.5704
       },
       "seasonality": {
         "current_month": "Dec",
-        "current_month_avg_return": -1.2571,
+        "current_month_avg_return": -1.4934,
         "current_month_positive_rate": 33.3333,
         "monthly_avg_returns": {
           "Jan": 3.8252,
@@ -25462,7 +25462,7 @@
           "Sep": -1.6701,
           "Oct": -0.1511,
           "Nov": 3.8881,
-          "Dec": -1.2571
+          "Dec": -1.4934
         },
         "monthly_positive_rate": {
           "Jan": 80.0,
@@ -25480,7 +25480,7 @@
         }
       },
       "annual_return_stats": {
-        "average": 19.1014,
+        "average": 18.865,
         "median": 19.1993,
         "best": 76.3006,
         "worst": -43.4057,
@@ -25488,7 +25488,7 @@
         "years_count": 6
       },
       "annual_returns_by_year": {
-        "2026": -0.4892,
+        "2026": -1.908,
         "2025": 18.4783,
         "2024": 43.8044,
         "2023": 76.3006,
@@ -25508,7 +25508,7 @@
           "Sep": 1.6886,
           "Oct": -7.967,
           "Nov": 2.049,
-          "Dec": -0.5865
+          "Dec": -2.0039
         },
         "2025": {
           "Jan": 6.0641,
@@ -25578,34 +25578,34 @@
         }
       },
       "drawdown": {
-        "current_drawdown_pct": -9.7604,
+        "current_drawdown_pct": -11.047,
         "max_drawdown_pct": -48.0645,
         "peak_date": "2026-10-13",
         "peak_close": 22.54,
-        "days_since_peak": 50,
-        "recovery_needed_pct": 10.8161,
+        "days_since_peak": 51,
+        "recovery_needed_pct": 12.419,
         "drawdown_bucket": "moderate"
       }
     },
     "XDNA.TO": {
       "symbol": "XDNA.TO",
       "market_group": "US Markets",
-      "last_close": 61.5,
+      "last_close": 61.46,
       "returns": {
-        "daily": 1.8718,
-        "mtd": 1.8718,
-        "ytd": 64.7027,
-        "r1m": 0.2282,
-        "r3m": 5.6701,
-        "r6m": 49.5259,
-        "r1y": 58.7916,
-        "weekly": 4.255,
-        "monthly": 0.2282,
-        "annual": 58.7916
+        "daily": -0.065,
+        "mtd": 1.8055,
+        "ytd": 64.5956,
+        "r1m": -2.2116,
+        "r3m": 7.335,
+        "r6m": 44.0356,
+        "r1y": 63.4575,
+        "weekly": 4.5238,
+        "monthly": -2.2116,
+        "annual": 63.4575
       },
       "seasonality": {
         "current_month": "Dec",
-        "current_month_avg_return": -1.6399,
+        "current_month_avg_return": -1.6532,
         "current_month_positive_rate": 40.0,
         "monthly_avg_returns": {
           "Jan": 3.4854,
@@ -25619,7 +25619,7 @@
           "Sep": 0.6304,
           "Oct": 0.6427,
           "Nov": 3.5008,
-          "Dec": -1.6399
+          "Dec": -1.6532
         },
         "monthly_positive_rate": {
           "Jan": 75.0,
@@ -25637,15 +25637,15 @@
         }
       },
       "annual_return_stats": {
-        "average": 11.6134,
+        "average": 11.592,
         "median": 6.2003,
-        "best": 64.7027,
+        "best": 64.5956,
         "worst": -15.1143,
         "positive_rate": 60.0,
         "years_count": 5
       },
       "annual_returns_by_year": {
-        "2026": 64.7027,
+        "2026": 64.5956,
         "2025": 11.3303,
         "2024": 6.2003,
         "2023": -9.0518,
@@ -25664,7 +25664,7 @@
           "Sep": 11.4646,
           "Oct": 0.4552,
           "Nov": -1.7327,
-          "Dec": 1.8718
+          "Dec": 1.8055
         },
         "2025": {
           "Jan": 2.3019,
@@ -25720,12 +25720,12 @@
         }
       },
       "drawdown": {
-        "current_drawdown_pct": -3.3627,
+        "current_drawdown_pct": -3.4255,
         "max_drawdown_pct": -46.1084,
         "peak_date": "2026-11-09",
         "peak_close": 63.64,
-        "days_since_peak": 23,
-        "recovery_needed_pct": 3.4797,
+        "days_since_peak": 24,
+        "recovery_needed_pct": 3.547,
         "drawdown_bucket": "mild"
       }
     },
@@ -25874,22 +25874,22 @@
     "ZJG.TO": {
       "symbol": "ZJG.TO",
       "market_group": "US Markets",
-      "last_close": 21.23,
+      "last_close": 21.8,
       "returns": {
-        "daily": 1.0471,
-        "mtd": 1.0471,
-        "ytd": -6.796,
-        "r1m": 3.4096,
-        "r3m": -20.8722,
-        "r6m": -9.3935,
-        "r1y": -4.3478,
-        "weekly": 9.0395,
-        "monthly": 3.4096,
-        "annual": -4.3478
+        "daily": 2.6849,
+        "mtd": 3.7601,
+        "ytd": -4.2936,
+        "r1m": -2.1544,
+        "r3m": -20.9572,
+        "r6m": -8.4726,
+        "r1y": 0.7673,
+        "weekly": 10.3239,
+        "monthly": -2.1544,
+        "annual": 0.7673
       },
       "seasonality": {
         "current_month": "Dec",
-        "current_month_avg_return": -0.0389,
+        "current_month_avg_return": 0.1207,
         "current_month_positive_rate": 47.0588,
         "monthly_avg_returns": {
           "Jan": 1.0268,
@@ -25903,7 +25903,7 @@
           "Sep": -3.148,
           "Oct": -0.4695,
           "Nov": -0.7266,
-          "Dec": -0.0389
+          "Dec": 0.1207
         },
         "monthly_positive_rate": {
           "Jan": 47.0588,
@@ -25921,7 +25921,7 @@
         }
       },
       "annual_return_stats": {
-        "average": 11.5292,
+        "average": 11.6764,
         "median": -1.6079,
         "best": 141.9077,
         "worst": -57.083,
@@ -25929,7 +25929,7 @@
         "years_count": 17
       },
       "annual_returns_by_year": {
-        "2026": -6.796,
+        "2026": -4.2936,
         "2025": 141.9077,
         "2024": 35.1154,
         "2023": 1.378,
@@ -25960,7 +25960,7 @@
           "Sep": -3.5094,
           "Oct": -16.7006,
           "Nov": 0.0955,
-          "Dec": 1.0471
+          "Dec": 3.7601
         },
         "2025": {
           "Jan": 7.9665,
@@ -26188,12 +26188,12 @@
         }
       },
       "drawdown": {
-        "current_drawdown_pct": -35.0765,
+        "current_drawdown_pct": -33.3333,
         "max_drawdown_pct": -81.8365,
         "peak_date": "2026-03-02",
         "peak_close": 32.7,
-        "days_since_peak": 275,
-        "recovery_needed_pct": 54.0273,
+        "days_since_peak": 276,
+        "recovery_needed_pct": 50.0,
         "drawdown_bucket": "severe"
       }
     },

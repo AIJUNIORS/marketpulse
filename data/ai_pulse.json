@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
   "report_type": "incremental_regional_comprehensive_ai_pulse",
-  "generated_at": "2026-12-04T03:08:13.156038+00:00",
+  "generated_at": "2026-12-04T03:23:56.903526+00:00",
   "data_generated_at": null,
   "snapshot_type": "mixed_regional_snapshots",
   "source_timestamps": {
@@ -9,6 +9,12 @@
       "market_pulse": "2026-12-04T03:00:09+00:00",
       "technical_summary": "2026-12-04T03:00:07+00:00",
       "vsa": "2026-12-04T03:00:09+00:00",
+      "rotation": null
+    },
+    "west_us": {
+      "market_pulse": "2026-12-04T03:16:52+00:00",
+      "technical_summary": "2026-12-04T03:16:50+00:00",
+      "vsa": "2026-12-04T03:16:53+00:00",
       "rotation": null
     }
   },
@@ -3657,6 +3663,3658 @@
           "reason": "No sourced news feed is connected to this workflow; no news catalyst claims are made."
         }
       }
+    },
+    "west_us": {
+      "bucket": "west_us",
+      "label": "West US",
+      "status": "complete",
+      "generated_at": "2026-12-04T03:23:56+00:00",
+      "data_generated_at": "2026-12-04T03:16:52+00:00",
+      "source_timestamps": {
+        "market_pulse": "2026-12-04T03:16:52+00:00",
+        "technical_summary": "2026-12-04T03:16:50+00:00",
+        "vsa": "2026-12-04T03:16:53+00:00",
+        "rotation": null
+      },
+      "asof": "2026-12-03",
+      "instrument_count": 48,
+      "full_data_count": 0,
+      "limited_data_count": 48,
+      "confidence": "low",
+      "model": "openai/gpt-oss-120b",
+      "ai": {
+        "schema_version": "1.1",
+        "prompt_version": "ai-pulse-v3.2-regional-hierarchical",
+        "bucket": "west_us",
+        "generated_at": "2026-12-04T03:23:56+00:00",
+        "data_generated_at": "2026-12-04T03:16:52+00:00",
+        "source_timestamps": {
+          "market_pulse": "2026-12-04T03:16:52+00:00",
+          "technical_summary": "2026-12-04T03:16:50+00:00",
+          "vsa": "2026-12-04T03:16:53+00:00",
+          "rotation": null
+        },
+        "asof": "2026-12-03",
+        "model": "openai/gpt-oss-120b",
+        "meta": {
+          "data_generated_at": "2026-12-04T03:16:52+00:00",
+          "asof": "2026-12-03",
+          "universe_count": 48,
+          "full_data_count": 0,
+          "limited_data_count": 48,
+          "source": "data/output/market_pulse_west_us.json + regional technical/VSA/RRG inputs",
+          "bucket": "west_us",
+          "source_timestamps": {
+            "market_pulse": "2026-12-04T03:16:52+00:00",
+            "technical_summary": "2026-12-04T03:16:50+00:00",
+            "vsa": "2026-12-04T03:16:53+00:00",
+            "rotation": null
+          }
+        },
+        "coverage": {
+          "daily_ma18": 48,
+          "weekly_ma18": 48,
+          "daily_pivot": 48,
+          "weekly_pivot": 48,
+          "daily_rrg": 0,
+          "weekly_rrg": 0,
+          "daily_vsa": 47,
+          "weekly_vsa": 48,
+          "technical_symbols": 48,
+          "rotation_instruments": null
+        },
+        "market_overview": "On the daily timeframe 42 of 48 instruments sit above the MA18, the daily score mean is +1.62 and VSA is largely neutral or strength‑oriented with no adverse counts. The weekly view is softer: only 25 of 48 instruments remain above the MA18, the weekly score mean is +1.0, VSA is mostly neutral with a few no‑demand or upthrust signals, and there are also no adverse counts. Top‑ranked candidates (e.g., CIBR.TO, JGRO.TO) score 3 on both daily and weekly evidence, but RRG data is unavailable for all.",
+        "market_regime": "mixed",
+        "executive_conclusion": "The US market exhibits a mixed regime: daily metrics show strong bullish bias, while weekly metrics are weaker and more neutral, leaving medium‑term direction uncertain.",
+        "group_analysis": [
+          {
+            "group": "US Markets",
+            "regime": "mixed",
+            "interpretation": "The US market shows strong daily bullish bias—most instruments trade above the daily MA18, risk‑on signals dominate, and VSA is largely neutral or strength‑oriented. However, weekly metrics are weaker, with only half the instruments above the weekly MA18, a modest weekly score mean, and mixed VSA signals (upthrust, no demand). The overall outlook is therefore mixed, leaning bullish on the short‑term but uncertain on the medium‑term.",
+            "strengths": [
+              "42 of 48 instruments above daily MA18",
+              "Daily risk‑on signals across candidates",
+              "Neutral or strength‑coming‑in VSA dominates daily distribution",
+              "No adverse daily or weekly counts",
+              "Daily score mean 1.62 indicates positive momentum"
+            ],
+            "weaknesses": [
+              "Only 25 of 48 instruments above weekly MA18",
+              "Weekly score mean 1.0 is modest",
+              "Weekly VSA largely neutral with some no‑demand/upthrust signals",
+              "RRG data unavailable for both timeframes",
+              "Volume‑spread evidence missing for several candidates"
+            ],
+            "what_to_watch": [
+              "Weekly price relative to MA18 and any shift above the line",
+              "Emergence of adverse weekly VSA patterns (e.g., upthrust, no demand)",
+              "Release of daily/weekly RRG data",
+              "Changes in weekly score mean or adverse count",
+              "New candidates achieving higher evidence scores"
+            ]
+          }
+        ],
+        "full_data_analysis": [],
+        "limited_data_analysis": [
+          {
+            "symbol": "^GSPC",
+            "view": "Price 0.62% above daily MA18 and 2.51% below weekly MA18; risk‑on pivot signals bullish bias but daily VSA \"No Demand\" indicates short‑term weakness.",
+            "available_evidence": [
+              "daily_ma18",
+              "weekly_ma18",
+              "daily_pivot",
+              "weekly_pivot",
+              "daily_vsa",
+              "weekly_vsa"
+            ],
+            "limitations": [
+              "Daily Rrg",
+              "Weekly Rrg"
+            ]
+          },
+          {
+            "symbol": "XQQ.TO",
+            "view": "Price 2.04% above daily MA18 and 4.97% below weekly MA18; risk‑on pivots and neutral VSA support a bullish outlook, monthly \"Good Buy\" reinforces view.",
+            "available_evidence": [
+              "daily_ma18",
+              "weekly_ma18",
+              "daily_pivot",
+              "weekly_pivot",
+              "daily_vsa",
+              "weekly_vsa"
+            ],
+            "limitations": [
+              "Daily Rrg",
+              "Weekly Rrg"
+            ]
+          },
+          {
+            "symbol": "XUU.TO",
+            "view": "Price 0.89% above daily MA18 and 0.96% below weekly MA18; risk‑on pivots and neutral VSA suggest modest upside potential.",
+            "available_evidence": [
+              "daily_ma18",
+              "weekly_ma18",
+              "daily_pivot",
+              "weekly_pivot",
+              "daily_vsa",
+              "weekly_vsa"
+            ],
+            "limitations": [
+              "Daily Rrg",
+              "Weekly Rrg"
+            ]
+          },
+          {
+            "symbol": "ZUE.TO",
+            "view": "Price 0.69% above daily MA18 and 2.96% below weekly MA18; risk‑on pivots but daily VSA \"No Demand\" adds a mixed signal.",
+            "available_evidence": [
+              "daily_ma18",
+              "weekly_ma18",
+              "daily_pivot",
+              "weekly_pivot",
+              "daily_vsa",
+              "weekly_vsa"
+            ],
+            "limitations": [
+              "Daily Rrg",
+              "Weekly Rrg"
+            ]
+          },
+          {
+            "symbol": "COWZ",
+            "view": "Price 0.77% above daily MA18 and 0.13% below weekly MA18; risk‑on pivots and neutral VSA indicate modest bullish bias.",
+            "available_evidence": [
+              "daily_ma18",
+              "weekly_ma18",
+              "daily_pivot",
+              "weekly_pivot",
+              "daily_vsa",
+              "weekly_vsa"
+            ],
+            "limitations": [
+              "Daily Rrg",
+              "Weekly Rrg"
+            ]
+          },
+          {
+            "symbol": "EQL.TO",
+            "view": "Price 1.16% above daily MA18 and 2.92% above weekly MA18; risk‑on pivots but weekly MA above price and daily VSA \"No Demand\" weaken bullish case.",
+            "available_evidence": [
+              "daily_ma18",
+              "weekly_ma18",
+              "daily_pivot",
+              "weekly_pivot",
+              "daily_vsa",
+              "weekly_vsa"
+            ],
+            "limitations": [
+              "Daily Rrg",
+              "Weekly Rrg"
+            ]
+          },
+          {
+            "symbol": "FCUQ.TO",
+            "view": "Price 0.50% above daily MA18 and 0.83% below weekly MA18; risk‑on pivots but weekly VSA \"No Demand\" introduces downside risk.",
+            "available_evidence": [
+              "daily_ma18",
+              "weekly_ma18",
+              "daily_pivot",
+              "weekly_pivot",
+              "daily_vsa",
+              "weekly_vsa"
+            ],
+            "limitations": [
+              "Daily Rrg",
+              "Weekly Rrg"
+            ]
+          },
+          {
+            "symbol": "FCUV.TO",
+            "view": "Price 0.06% above daily MA18 and 2.47% below weekly MA18; risk‑on pivots and neutral VSA give a slight bullish edge.",
+            "available_evidence": [
+              "daily_ma18",
+              "weekly_ma18",
+              "daily_pivot",
+              "weekly_pivot",
+              "daily_vsa",
+              "weekly_vsa"
+            ],
+            "limitations": [
+              "Daily Rrg",
+              "Weekly Rrg"
+            ]
+          },
+          {
+            "symbol": "JGRO.TO",
+            "view": "Price 2.45% above daily MA18 and 2.92% below weekly MA18; daily pivot shows risk‑on above pivot; VSA daily signals strength coming in and weekly buying pressure; monthly good buy.",
+            "available_evidence": [
+              "daily_ma18",
+              "weekly_ma18",
+              "daily_pivot",
+              "weekly_pivot",
+              "daily_vsa",
+              "weekly_vsa"
+            ],
+            "limitations": [
+              "Daily Rrg",
+              "Weekly Rrg"
+            ]
+          },
+          {
+            "symbol": "QMOM",
+            "view": "Price 2.90% above daily MA18 and 4.61% below weekly MA18; risk‑on above daily and weekly pivots; VSA neutral on both timeframes; monthly good buy.",
+            "available_evidence": [
+              "daily_ma18",
+              "weekly_ma18",
+              "daily_pivot",
+              "weekly_pivot",
+              "daily_vsa",
+              "weekly_vsa"
+            ],
+            "limitations": [
+              "Daily Rrg",
+              "Weekly Rrg"
+            ]
+          },
+          {
+            "symbol": "SPHB",
+            "view": "Price 5.13% above daily MA18 and 3.89% below weekly MA18; risk‑on above pivots; VSA neutral; monthly good buy, annual risk‑on.",
+            "available_evidence": [
+              "daily_ma18",
+              "weekly_ma18",
+              "daily_pivot",
+              "weekly_pivot",
+              "daily_vsa",
+              "weekly_vsa"
+            ],
+            "limitations": [
+              "Daily Rrg",
+              "Weekly Rrg"
+            ]
+          },
+          {
+            "symbol": "USMV",
+            "view": "Price 1.04% above daily MA18 and 2.22% above weekly MA18; risk‑on above pivots; VSA daily shows no demand, weekly neutral; monthly better buy, annual risk‑on.",
+            "available_evidence": [
+              "daily_ma18",
+              "weekly_ma18",
+              "daily_pivot",
+              "weekly_pivot",
+              "daily_vsa",
+              "weekly_vsa"
+            ],
+            "limitations": [
+              "Daily Rrg",
+              "Weekly Rrg"
+            ]
+          },
+          {
+            "symbol": "VIG",
+            "view": "Price 0.31% above daily MA18 and 1.71% above weekly MA18; risk‑on above pivots; VSA neutral; monthly better buy, annual risk‑on.",
+            "available_evidence": [
+              "daily_ma18",
+              "weekly_ma18",
+              "daily_pivot",
+              "weekly_pivot",
+              "daily_vsa",
+              "weekly_vsa"
+            ],
+            "limitations": [
+              "Daily Rrg",
+              "Weekly Rrg"
+            ]
+          },
+          {
+            "symbol": "XSUS.TO",
+            "view": "Price 0.98% above daily MA18 and 0.83% below weekly MA18; risk‑on above pivots; VSA daily no demand, weekly neutral; monthly better buy, annual risk‑on.",
+            "available_evidence": [
+              "daily_ma18",
+              "weekly_ma18",
+              "daily_pivot",
+              "weekly_pivot",
+              "daily_vsa",
+              "weekly_vsa"
+            ],
+            "limitations": [
+              "Daily Rrg",
+              "Weekly Rrg"
+            ]
+          },
+          {
+            "symbol": "ZLU.TO",
+            "view": "Price 1.78% above daily MA18 and 6.21% above weekly MA18; risk‑on above pivots; VSA neutral; monthly good buy, annual risk‑on.",
+            "available_evidence": [
+              "daily_ma18",
+              "weekly_ma18",
+              "daily_pivot",
+              "weekly_pivot",
+              "daily_vsa",
+              "weekly_vsa"
+            ],
+            "limitations": [
+              "Daily Rrg",
+              "Weekly Rrg"
+            ]
+          },
+          {
+            "symbol": "UUP",
+            "view": "Price 1.46% above daily MA18 and 4.16% above weekly MA18; risk‑on above pivots; VSA neutral; monthly better buy, annual risk‑on.",
+            "available_evidence": [
+              "daily_ma18",
+              "weekly_ma18",
+              "daily_pivot",
+              "weekly_pivot",
+              "daily_vsa",
+              "weekly_vsa"
+            ],
+            "limitations": [
+              "Daily Rrg",
+              "Weekly Rrg"
+            ]
+          },
+          {
+            "symbol": "IHI",
+            "view": "Daily pivot signals a Good Buy between S1‑Pivot while price sits below the daily MA18; weekly MA18 is supportive and VSA is neutral.",
+            "available_evidence": [
+              "daily_ma18",
+              "weekly_ma18",
+              "daily_pivot",
+              "weekly_pivot",
+              "daily_vsa",
+              "weekly_vsa"
+            ],
+            "limitations": [
+              "Daily Rrg",
+              "Weekly Rrg"
+            ]
+          },
+          {
+            "symbol": "ITA",
+            "view": "Price is above both daily and weekly MA18s with Risk‑On pivot signals; VSA remains neutral.",
+            "available_evidence": [
+              "daily_ma18",
+              "weekly_ma18",
+              "daily_pivot",
+              "weekly_pivot",
+              "daily_vsa",
+              "weekly_vsa"
+            ],
+            "limitations": [
+              "Daily Rrg",
+              "Weekly Rrg"
+            ]
+          },
+          {
+            "symbol": "IYT",
+            "view": "Strong bullish bias: price above both MA18s, Risk‑On pivots above pivot, and neutral VSA.",
+            "available_evidence": [
+              "daily_ma18",
+              "weekly_ma18",
+              "daily_pivot",
+              "weekly_pivot",
+              "daily_vsa",
+              "weekly_vsa"
+            ],
+            "limitations": [
+              "Daily Rrg",
+              "Weekly Rrg"
+            ]
+          },
+          {
+            "symbol": "KIE",
+            "view": "Mixed MA18 positioning (below daily, above weekly) with a Good Buy daily pivot and Risk‑On weekly pivot; VSA neutral.",
+            "available_evidence": [
+              "daily_ma18",
+              "weekly_ma18",
+              "daily_pivot",
+              "weekly_pivot",
+              "daily_vsa",
+              "weekly_vsa"
+            ],
+            "limitations": [
+              "Daily Rrg",
+              "Weekly Rrg"
+            ]
+          },
+          {
+            "symbol": "PAVE",
+            "view": "Consistently above both MA18s, Risk‑On pivots, and neutral VSA suggest bullish momentum.",
+            "available_evidence": [
+              "daily_ma18",
+              "weekly_ma18",
+              "daily_pivot",
+              "weekly_pivot",
+              "daily_vsa",
+              "weekly_vsa"
+            ],
+            "limitations": [
+              "Daily Rrg",
+              "Weekly Rrg"
+            ]
+          },
+          {
+            "symbol": "PEJ",
+            "view": "Above MA18s with Risk‑On pivots, but VSA shows No Demand on both horizons, indicating weak buying pressure.",
+            "available_evidence": [
+              "daily_ma18",
+              "weekly_ma18",
+              "daily_pivot",
+              "weekly_pivot",
+              "daily_vsa",
+              "weekly_vsa"
+            ],
+            "limitations": [
+              "Daily Rrg",
+              "Weekly Rrg"
+            ]
+          },
+          {
+            "symbol": "SOXX",
+            "view": "Daily price above MA18 but weekly MA18 far below price; weekly pivot shows Better Buy range, VSA weekly shows Buying Pressure but daily neutral.",
+            "available_evidence": [
+              "daily_ma18",
+              "weekly_ma18",
+              "daily_pivot",
+              "weekly_pivot",
+              "daily_vsa",
+              "weekly_vsa"
+            ],
+            "limitations": [
+              "Daily Rrg",
+              "Weekly Rrg"
+            ]
+          },
+          {
+            "symbol": "XBI",
+            "view": "Above MA18s with Risk‑On pivots; daily VSA indicates No Demand, suggesting caution despite bullish technicals.",
+            "available_evidence": [
+              "daily_ma18",
+              "weekly_ma18",
+              "daily_pivot",
+              "weekly_pivot",
+              "daily_vsa",
+              "weekly_vsa"
+            ],
+            "limitations": [
+              "Daily Rrg",
+              "Weekly Rrg"
+            ]
+          },
+          {
+            "symbol": "XLB",
+            "view": "Price above both daily and weekly MA18, daily pivot above, monthly \"Good Buy\" and annual \"Risk On\"; VSA neutral.",
+            "available_evidence": [
+              "daily_ma18",
+              "weekly_ma18",
+              "daily_pivot",
+              "weekly_pivot",
+              "daily_vsa",
+              "weekly_vsa"
+            ],
+            "limitations": [
+              "Daily Rrg",
+              "Weekly Rrg"
+            ]
+          },
+          {
+            "symbol": "XLC",
+            "view": "Daily MA18 above, weekly MA18 below, daily VSA shows \"No Supply\" suggesting upward pressure; monthly \"Good Buy\" but annual \"Watch\".",
+            "available_evidence": [
+              "daily_ma18",
+              "weekly_ma18",
+              "daily_pivot",
+              "weekly_pivot",
+              "daily_vsa",
+              "weekly_vsa"
+            ],
+            "limitations": [
+              "Daily Rrg",
+              "Weekly Rrg"
+            ]
+          },
+          {
+            "symbol": "XLE",
+            "view": "Daily MA18 above, weekly MA18 below, daily pivot between S1‑Pivot, monthly \"Better Buy\"; VSA neutral.",
+            "available_evidence": [
+              "daily_ma18",
+              "weekly_ma18",
+              "daily_pivot",
+              "weekly_pivot",
+              "daily_vsa",
+              "weekly_vsa"
+            ],
+            "limitations": [
+              "Daily Rrg",
+              "Weekly Rrg"
+            ]
+          },
+          {
+            "symbol": "XLF",
+            "view": "Daily MA18 below, weekly MA18 above, daily pivot between S1‑Pivot, monthly \"Good Buy\"; VSA neutral.",
+            "available_evidence": [
+              "daily_ma18",
+              "weekly_ma18",
+              "daily_pivot",
+              "weekly_pivot",
+              "daily_vsa",
+              "weekly_vsa"
+            ],
+            "limitations": [
+              "Daily Rrg",
+              "Weekly Rrg"
+            ]
+          },
+          {
+            "symbol": "XLI",
+            "view": "Strongly above both daily and weekly MA18, daily pivot above, monthly \"Good Buy\"; VSA neutral.",
+            "available_evidence": [
+              "daily_ma18",
+              "weekly_ma18",
+              "daily_pivot",
+              "weekly_pivot",
+              "daily_vsa",
+              "weekly_vsa"
+            ],
+            "limitations": [
+              "Daily Rrg",
+              "Weekly Rrg"
+            ]
+          },
+          {
+            "symbol": "XLK",
+            "view": "Daily MA18 above but weekly MA18 well below, daily pivot above, monthly \"Good Buy\"; VSA neutral with weekly volume ratio >1.",
+            "available_evidence": [
+              "daily_ma18",
+              "weekly_ma18",
+              "daily_pivot",
+              "weekly_pivot",
+              "daily_vsa",
+              "weekly_vsa"
+            ],
+            "limitations": [
+              "Daily Rrg",
+              "Weekly Rrg"
+            ]
+          },
+          {
+            "symbol": "XLP",
+            "view": "Above both daily and weekly MA18, daily pivot above, monthly \"Good Buy\"; VSA neutral with weekly volume ratio >1.",
+            "available_evidence": [
+              "daily_ma18",
+              "weekly_ma18",
+              "daily_pivot",
+              "weekly_pivot",
+              "daily_vsa",
+              "weekly_vsa"
+            ],
+            "limitations": [
+              "Daily Rrg",
+              "Weekly Rrg"
+            ]
+          },
+          {
+            "symbol": "XLRE",
+            "view": "Above both daily and weekly MA18, daily pivot above, monthly \"Better Buy\"; VSA neutral.",
+            "available_evidence": [
+              "daily_ma18",
+              "weekly_ma18",
+              "daily_pivot",
+              "weekly_pivot",
+              "daily_vsa",
+              "weekly_vsa"
+            ],
+            "limitations": [
+              "Daily Rrg",
+              "Weekly Rrg"
+            ]
+          },
+          {
+            "symbol": "XLU",
+            "view": "Price sits comfortably above daily and weekly MA18 and above both pivots; VSA signals are neutral, supporting the monthly Good Buy outlook.",
+            "available_evidence": [
+              "daily_ma18",
+              "weekly_ma18",
+              "daily_pivot",
+              "weekly_pivot",
+              "daily_vsa",
+              "weekly_vsa"
+            ],
+            "limitations": [
+              "Daily Rrg",
+              "Weekly Rrg"
+            ]
+          },
+          {
+            "symbol": "XLV",
+            "view": "Daily price is slightly below its MA18 while weekly price is above; pivots are supportive and VSA is neutral, yielding a mixed short‑term bias.",
+            "available_evidence": [
+              "daily_ma18",
+              "weekly_ma18",
+              "daily_pivot",
+              "weekly_pivot",
+              "daily_vsa",
+              "weekly_vsa"
+            ],
+            "limitations": [
+              "Daily Rrg",
+              "Weekly Rrg"
+            ]
+          },
+          {
+            "symbol": "XLY",
+            "view": "Price is above both MA18s and pivots, but daily VSA shows No Demand, suggesting potential short‑term weakness despite overall bullish positioning.",
+            "available_evidence": [
+              "daily_ma18",
+              "weekly_ma18",
+              "daily_pivot",
+              "weekly_pivot",
+              "daily_vsa",
+              "weekly_vsa"
+            ],
+            "limitations": [
+              "Daily Rrg",
+              "Weekly Rrg"
+            ]
+          },
+          {
+            "symbol": "TQSM.TO",
+            "view": "Price is above daily MA18 and pivot, with strong Buying Pressure (VSA daily) and Upthrust (weekly VSA), reinforcing a bullish stance.",
+            "available_evidence": [
+              "daily_ma18",
+              "weekly_ma18",
+              "daily_pivot",
+              "weekly_pivot",
+              "daily_vsa",
+              "weekly_vsa"
+            ],
+            "limitations": [
+              "Daily Rrg",
+              "Weekly Rrg"
+            ]
+          },
+          {
+            "symbol": "XMC.TO",
+            "view": "Price comfortably above both MA18s and pivots; VSA is neutral, aligning with a Good Buy monthly signal.",
+            "available_evidence": [
+              "daily_ma18",
+              "weekly_ma18",
+              "daily_pivot",
+              "weekly_pivot",
+              "daily_vsa",
+              "weekly_vsa"
+            ],
+            "limitations": [
+              "Daily Rrg",
+              "Weekly Rrg"
+            ]
+          },
+          {
+            "symbol": "XSU.TO",
+            "view": "Daily price is above MA18 and pivot, but weekly price sits below its MA18, creating a mixed bias; VSA is neutral to No Demand weekly.",
+            "available_evidence": [
+              "daily_ma18",
+              "weekly_ma18",
+              "daily_pivot",
+              "weekly_pivot",
+              "daily_vsa",
+              "weekly_vsa"
+            ],
+            "limitations": [
+              "Daily Rrg",
+              "Weekly Rrg"
+            ]
+          },
+          {
+            "symbol": "AIPO",
+            "view": "Daily price is well above MA18 and pivot, yet weekly price is below its MA18; VSA remains neutral, leading to a cautious outlook.",
+            "available_evidence": [
+              "daily_ma18",
+              "weekly_ma18",
+              "daily_pivot",
+              "weekly_pivot",
+              "daily_vsa",
+              "weekly_vsa"
+            ],
+            "limitations": [
+              "Daily Rrg",
+              "Weekly Rrg"
+            ]
+          },
+          {
+            "symbol": "CIAI.TO",
+            "view": "Daily price sits above MA18 and pivot, but weekly price is below its MA18; VSA signals are neutral, suggesting limited upside momentum.",
+            "available_evidence": [
+              "daily_ma18",
+              "weekly_ma18",
+              "daily_pivot",
+              "weekly_pivot",
+              "daily_vsa",
+              "weekly_vsa"
+            ],
+            "limitations": [
+              "Daily Rrg",
+              "Weekly Rrg"
+            ]
+          },
+          {
+            "symbol": "CIBR.TO",
+            "view": "All available indicators are bullish: price above MA18, above pivot, and strong volume strength.",
+            "available_evidence": [
+              "daily_ma18",
+              "weekly_ma18",
+              "daily_pivot",
+              "weekly_pivot",
+              "daily_vsa",
+              "weekly_vsa"
+            ],
+            "limitations": [
+              "Daily Rrg",
+              "Weekly Rrg"
+            ]
+          },
+          {
+            "symbol": "DATA.TO",
+            "view": "Daily price above MA18 and pivot are bullish, but weekly MA18 is below and volume is neutral, yielding a mixed bias.",
+            "available_evidence": [
+              "daily_ma18",
+              "weekly_ma18",
+              "daily_pivot",
+              "weekly_pivot",
+              "daily_vsa",
+              "weekly_vsa"
+            ],
+            "limitations": [
+              "Daily Rrg",
+              "Weekly Rrg"
+            ]
+          },
+          {
+            "symbol": "HERO.TO",
+            "view": "Weekly MA18 and pivot are bullish, yet daily price sits just below MA18 and an upthrust VSA signal adds caution.",
+            "available_evidence": [
+              "daily_ma18",
+              "weekly_ma18",
+              "daily_pivot",
+              "weekly_pivot",
+              "daily_vsa",
+              "weekly_vsa"
+            ],
+            "limitations": [
+              "Daily Rrg",
+              "Weekly Rrg"
+            ]
+          },
+          {
+            "symbol": "RBOT.TO",
+            "view": "Daily price above MA18 and pivot are bullish, but weekly MA18 is below and stopping‑volume VSA suggests mixed outlook.",
+            "available_evidence": [
+              "daily_ma18",
+              "weekly_ma18",
+              "daily_pivot",
+              "weekly_pivot",
+              "daily_vsa",
+              "weekly_vsa"
+            ],
+            "limitations": [
+              "Daily Rrg",
+              "Weekly Rrg"
+            ]
+          },
+          {
+            "symbol": "TECH.TO",
+            "view": "Daily pivot signals a good buy despite price below MA18 and bearish VSA; weekly pivot remains Risk‑On.",
+            "available_evidence": [
+              "daily_ma18",
+              "weekly_ma18",
+              "daily_pivot",
+              "weekly_pivot",
+              "daily_vsa",
+              "weekly_vsa"
+            ],
+            "limitations": [
+              "Daily Rrg",
+              "Weekly Rrg"
+            ]
+          },
+          {
+            "symbol": "XDNA.TO",
+            "view": "Consistently bullish across MA18, pivots, and neutral VSA, indicating strong upside potential.",
+            "available_evidence": [
+              "daily_ma18",
+              "weekly_ma18",
+              "daily_pivot",
+              "weekly_pivot",
+              "daily_vsa",
+              "weekly_vsa"
+            ],
+            "limitations": [
+              "Daily Rrg",
+              "Weekly Rrg"
+            ]
+          },
+          {
+            "symbol": "XEXP.TO",
+            "view": "Price above MA18 and pivots are bullish; daily VSA unavailable and weekly VSA neutral, overall bullish with a data gap.",
+            "available_evidence": [
+              "daily_ma18",
+              "weekly_ma18",
+              "daily_pivot",
+              "weekly_pivot",
+              "weekly_vsa"
+            ],
+            "limitations": [
+              "Daily Rrg",
+              "Weekly Rrg",
+              "Daily Vsa"
+            ]
+          },
+          {
+            "symbol": "ZJG.TO",
+            "view": "Weekly MA18 below and bearish VSA signals (upthrust, no demand) contrast with price above pivot, creating a mixed‑to‑bearish bias.",
+            "available_evidence": [
+              "daily_ma18",
+              "weekly_ma18",
+              "daily_pivot",
+              "weekly_pivot",
+              "daily_vsa",
+              "weekly_vsa"
+            ],
+            "limitations": [
+              "Daily Rrg",
+              "Weekly Rrg"
+            ]
+          }
+        ],
+        "opportunity_radar": [],
+        "daily_picks": [
+          {
+            "symbol": "CIBR.TO",
+            "group": "US Markets",
+            "region": "United States",
+            "timeframe": "daily",
+            "evidence_score": 3,
+            "available_dimensions": 3,
+            "dimensions": {
+              "trend": 1,
+              "technical_signal": 1,
+              "volume_spread": 1
+            },
+            "evidence": [
+              "Daily MA18: Above MA18",
+              "Daily signal: Risk On",
+              "Daily VSA: Strength Coming In"
+            ],
+            "limitations": [
+              "daily price RRG unavailable"
+            ],
+            "standout": false,
+            "adverse_alignment": false
+          },
+          {
+            "symbol": "JGRO.TO",
+            "group": "US Markets",
+            "region": "United States",
+            "timeframe": "daily",
+            "evidence_score": 3,
+            "available_dimensions": 3,
+            "dimensions": {
+              "trend": 1,
+              "technical_signal": 1,
+              "volume_spread": 1
+            },
+            "evidence": [
+              "Daily MA18: Above MA18",
+              "Daily signal: Risk On",
+              "Daily VSA: Strength Coming In"
+            ],
+            "limitations": [
+              "daily price RRG unavailable"
+            ],
+            "standout": false,
+            "adverse_alignment": false
+          },
+          {
+            "symbol": "RBOT.TO",
+            "group": "US Markets",
+            "region": "United States",
+            "timeframe": "daily",
+            "evidence_score": 3,
+            "available_dimensions": 3,
+            "dimensions": {
+              "trend": 1,
+              "technical_signal": 1,
+              "volume_spread": 1
+            },
+            "evidence": [
+              "Daily MA18: Above MA18",
+              "Daily signal: Risk On",
+              "Daily VSA: Stopping Volume"
+            ],
+            "limitations": [
+              "daily price RRG unavailable"
+            ],
+            "standout": false,
+            "adverse_alignment": false
+          },
+          {
+            "symbol": "TQSM.TO",
+            "group": "US Markets",
+            "region": "United States",
+            "timeframe": "daily",
+            "evidence_score": 3,
+            "available_dimensions": 3,
+            "dimensions": {
+              "trend": 1,
+              "technical_signal": 1,
+              "volume_spread": 1
+            },
+            "evidence": [
+              "Daily MA18: Above MA18",
+              "Daily signal: Risk On",
+              "Daily VSA: Buying Pressure"
+            ],
+            "limitations": [
+              "daily price RRG unavailable"
+            ],
+            "standout": false,
+            "adverse_alignment": false
+          },
+          {
+            "symbol": "XLC",
+            "group": "US Markets",
+            "region": "United States",
+            "timeframe": "daily",
+            "evidence_score": 3,
+            "available_dimensions": 3,
+            "dimensions": {
+              "trend": 1,
+              "technical_signal": 1,
+              "volume_spread": 1
+            },
+            "evidence": [
+              "Daily MA18: Above MA18",
+              "Daily signal: Risk On",
+              "Daily VSA: No Supply"
+            ],
+            "limitations": [
+              "daily price RRG unavailable"
+            ],
+            "standout": false,
+            "adverse_alignment": false
+          },
+          {
+            "symbol": "AIPO",
+            "group": "US Markets",
+            "region": "United States",
+            "timeframe": "daily",
+            "evidence_score": 2,
+            "available_dimensions": 3,
+            "dimensions": {
+              "trend": 1,
+              "technical_signal": 1,
+              "volume_spread": 0
+            },
+            "evidence": [
+              "Daily MA18: Above MA18",
+              "Daily signal: Risk On",
+              "Daily VSA: Neutral"
+            ],
+            "limitations": [
+              "daily price RRG unavailable"
+            ],
+            "standout": false,
+            "adverse_alignment": false
+          },
+          {
+            "symbol": "CIAI.TO",
+            "group": "US Markets",
+            "region": "United States",
+            "timeframe": "daily",
+            "evidence_score": 2,
+            "available_dimensions": 3,
+            "dimensions": {
+              "trend": 1,
+              "technical_signal": 1,
+              "volume_spread": 0
+            },
+            "evidence": [
+              "Daily MA18: Above MA18",
+              "Daily signal: Risk On",
+              "Daily VSA: Neutral"
+            ],
+            "limitations": [
+              "daily price RRG unavailable"
+            ],
+            "standout": false,
+            "adverse_alignment": false
+          },
+          {
+            "symbol": "COWZ",
+            "group": "US Markets",
+            "region": "United States",
+            "timeframe": "daily",
+            "evidence_score": 2,
+            "available_dimensions": 3,
+            "dimensions": {
+              "trend": 1,
+              "technical_signal": 1,
+              "volume_spread": 0
+            },
+            "evidence": [
+              "Daily MA18: Above MA18",
+              "Daily signal: Risk On",
+              "Daily VSA: Neutral"
+            ],
+            "limitations": [
+              "daily price RRG unavailable"
+            ],
+            "standout": false,
+            "adverse_alignment": false
+          },
+          {
+            "symbol": "DATA.TO",
+            "group": "US Markets",
+            "region": "United States",
+            "timeframe": "daily",
+            "evidence_score": 2,
+            "available_dimensions": 3,
+            "dimensions": {
+              "trend": 1,
+              "technical_signal": 1,
+              "volume_spread": 0
+            },
+            "evidence": [
+              "Daily MA18: Above MA18",
+              "Daily signal: Risk On",
+              "Daily VSA: Neutral"
+            ],
+            "limitations": [
+              "daily price RRG unavailable"
+            ],
+            "standout": false,
+            "adverse_alignment": false
+          },
+          {
+            "symbol": "FCUQ.TO",
+            "group": "US Markets",
+            "region": "United States",
+            "timeframe": "daily",
+            "evidence_score": 2,
+            "available_dimensions": 3,
+            "dimensions": {
+              "trend": 1,
+              "technical_signal": 1,
+              "volume_spread": 0
+            },
+            "evidence": [
+              "Daily MA18: Above MA18",
+              "Daily signal: Risk On",
+              "Daily VSA: Neutral"
+            ],
+            "limitations": [
+              "daily price RRG unavailable"
+            ],
+            "standout": false,
+            "adverse_alignment": false
+          },
+          {
+            "symbol": "FCUV.TO",
+            "group": "US Markets",
+            "region": "United States",
+            "timeframe": "daily",
+            "evidence_score": 2,
+            "available_dimensions": 3,
+            "dimensions": {
+              "trend": 1,
+              "technical_signal": 1,
+              "volume_spread": 0
+            },
+            "evidence": [
+              "Daily MA18: Above MA18",
+              "Daily signal: Risk On",
+              "Daily VSA: Neutral"
+            ],
+            "limitations": [
+              "daily price RRG unavailable"
+            ],
+            "standout": false,
+            "adverse_alignment": false
+          },
+          {
+            "symbol": "ITA",
+            "group": "US Markets",
+            "region": "United States",
+            "timeframe": "daily",
+            "evidence_score": 2,
+            "available_dimensions": 3,
+            "dimensions": {
+              "trend": 1,
+              "technical_signal": 1,
+              "volume_spread": 0
+            },
+            "evidence": [
+              "Daily MA18: Above MA18",
+              "Daily signal: Risk On",
+              "Daily VSA: Neutral"
+            ],
+            "limitations": [
+              "daily price RRG unavailable"
+            ],
+            "standout": false,
+            "adverse_alignment": false
+          },
+          {
+            "symbol": "IYT",
+            "group": "US Markets",
+            "region": "United States",
+            "timeframe": "daily",
+            "evidence_score": 2,
+            "available_dimensions": 3,
+            "dimensions": {
+              "trend": 1,
+              "technical_signal": 1,
+              "volume_spread": 0
+            },
+            "evidence": [
+              "Daily MA18: Above MA18",
+              "Daily signal: Risk On",
+              "Daily VSA: Neutral"
+            ],
+            "limitations": [
+              "daily price RRG unavailable"
+            ],
+            "standout": false,
+            "adverse_alignment": false
+          },
+          {
+            "symbol": "PAVE",
+            "group": "US Markets",
+            "region": "United States",
+            "timeframe": "daily",
+            "evidence_score": 2,
+            "available_dimensions": 3,
+            "dimensions": {
+              "trend": 1,
+              "technical_signal": 1,
+              "volume_spread": 0
+            },
+            "evidence": [
+              "Daily MA18: Above MA18",
+              "Daily signal: Risk On",
+              "Daily VSA: Neutral"
+            ],
+            "limitations": [
+              "daily price RRG unavailable"
+            ],
+            "standout": false,
+            "adverse_alignment": false
+          },
+          {
+            "symbol": "QMOM",
+            "group": "US Markets",
+            "region": "United States",
+            "timeframe": "daily",
+            "evidence_score": 2,
+            "available_dimensions": 3,
+            "dimensions": {
+              "trend": 1,
+              "technical_signal": 1,
+              "volume_spread": 0
+            },
+            "evidence": [
+              "Daily MA18: Above MA18",
+              "Daily signal: Risk On",
+              "Daily VSA: Neutral"
+            ],
+            "limitations": [
+              "daily price RRG unavailable"
+            ],
+            "standout": false,
+            "adverse_alignment": false
+          },
+          {
+            "symbol": "SOXX",
+            "group": "US Markets",
+            "region": "United States",
+            "timeframe": "daily",
+            "evidence_score": 2,
+            "available_dimensions": 3,
+            "dimensions": {
+              "trend": 1,
+              "technical_signal": 1,
+              "volume_spread": 0
+            },
+            "evidence": [
+              "Daily MA18: Above MA18",
+              "Daily signal: Risk On",
+              "Daily VSA: Neutral"
+            ],
+            "limitations": [
+              "daily price RRG unavailable"
+            ],
+            "standout": false,
+            "adverse_alignment": false
+          },
+          {
+            "symbol": "SPHB",
+            "group": "US Markets",
+            "region": "United States",
+            "timeframe": "daily",
+            "evidence_score": 2,
+            "available_dimensions": 3,
+            "dimensions": {
+              "trend": 1,
+              "technical_signal": 1,
+              "volume_spread": 0
+            },
+            "evidence": [
+              "Daily MA18: Above MA18",
+              "Daily signal: Risk On",
+              "Daily VSA: Neutral"
+            ],
+            "limitations": [
+              "daily price RRG unavailable"
+            ],
+            "standout": false,
+            "adverse_alignment": false
+          },
+          {
+            "symbol": "UUP",
+            "group": "US Markets",
+            "region": "United States",
+            "timeframe": "daily",
+            "evidence_score": 2,
+            "available_dimensions": 3,
+            "dimensions": {
+              "trend": 1,
+              "technical_signal": 1,
+              "volume_spread": 0
+            },
+            "evidence": [
+              "Daily MA18: Above MA18",
+              "Daily signal: Risk On",
+              "Daily VSA: Neutral"
+            ],
+            "limitations": [
+              "daily price RRG unavailable"
+            ],
+            "standout": false,
+            "adverse_alignment": false
+          },
+          {
+            "symbol": "VIG",
+            "group": "US Markets",
+            "region": "United States",
+            "timeframe": "daily",
+            "evidence_score": 2,
+            "available_dimensions": 3,
+            "dimensions": {
+              "trend": 1,
+              "technical_signal": 1,
+              "volume_spread": 0
+            },
+            "evidence": [
+              "Daily MA18: Above MA18",
+              "Daily signal: Risk On",
+              "Daily VSA: Neutral"
+            ],
+            "limitations": [
+              "daily price RRG unavailable"
+            ],
+            "standout": false,
+            "adverse_alignment": false
+          },
+          {
+            "symbol": "XDNA.TO",
+            "group": "US Markets",
+            "region": "United States",
+            "timeframe": "daily",
+            "evidence_score": 2,
+            "available_dimensions": 3,
+            "dimensions": {
+              "trend": 1,
+              "technical_signal": 1,
+              "volume_spread": 0
+            },
+            "evidence": [
+              "Daily MA18: Above MA18",
+              "Daily signal: Risk On",
+              "Daily VSA: Neutral"
+            ],
+            "limitations": [
+              "daily price RRG unavailable"
+            ],
+            "standout": false,
+            "adverse_alignment": false
+          },
+          {
+            "symbol": "XEXP.TO",
+            "group": "US Markets",
+            "region": "United States",
+            "timeframe": "daily",
+            "evidence_score": 2,
+            "available_dimensions": 3,
+            "dimensions": {
+              "trend": 1,
+              "technical_signal": 1,
+              "volume_spread": 0
+            },
+            "evidence": [
+              "Daily MA18: Above MA18",
+              "Daily signal: Risk On",
+              "Daily VSA: Unavailable"
+            ],
+            "limitations": [
+              "daily price RRG unavailable"
+            ],
+            "standout": false,
+            "adverse_alignment": false
+          },
+          {
+            "symbol": "XLB",
+            "group": "US Markets",
+            "region": "United States",
+            "timeframe": "daily",
+            "evidence_score": 2,
+            "available_dimensions": 3,
+            "dimensions": {
+              "trend": 1,
+              "technical_signal": 1,
+              "volume_spread": 0
+            },
+            "evidence": [
+              "Daily MA18: Above MA18",
+              "Daily signal: Risk On",
+              "Daily VSA: Neutral"
+            ],
+            "limitations": [
+              "daily price RRG unavailable"
+            ],
+            "standout": false,
+            "adverse_alignment": false
+          },
+          {
+            "symbol": "XLE",
+            "group": "US Markets",
+            "region": "United States",
+            "timeframe": "daily",
+            "evidence_score": 2,
+            "available_dimensions": 3,
+            "dimensions": {
+              "trend": 1,
+              "technical_signal": 1,
+              "volume_spread": 0
+            },
+            "evidence": [
+              "Daily MA18: Above MA18",
+              "Daily signal: Good Buy",
+              "Daily VSA: Neutral"
+            ],
+            "limitations": [
+              "daily price RRG unavailable"
+            ],
+            "standout": false,
+            "adverse_alignment": false
+          },
+          {
+            "symbol": "XLI",
+            "group": "US Markets",
+            "region": "United States",
+            "timeframe": "daily",
+            "evidence_score": 2,
+            "available_dimensions": 3,
+            "dimensions": {
+              "trend": 1,
+              "technical_signal": 1,
+              "volume_spread": 0
+            },
+            "evidence": [
+              "Daily MA18: Above MA18",
+              "Daily signal: Risk On",
+              "Daily VSA: Neutral"
+            ],
+            "limitations": [
+              "daily price RRG unavailable"
+            ],
+            "standout": false,
+            "adverse_alignment": false
+          },
+          {
+            "symbol": "XLK",
+            "group": "US Markets",
+            "region": "United States",
+            "timeframe": "daily",
+            "evidence_score": 2,
+            "available_dimensions": 3,
+            "dimensions": {
+              "trend": 1,
+              "technical_signal": 1,
+              "volume_spread": 0
+            },
+            "evidence": [
+              "Daily MA18: Above MA18",
+              "Daily signal: Risk On",
+              "Daily VSA: Neutral"
+            ],
+            "limitations": [
+              "daily price RRG unavailable"
+            ],
+            "standout": false,
+            "adverse_alignment": false
+          },
+          {
+            "symbol": "XLP",
+            "group": "US Markets",
+            "region": "United States",
+            "timeframe": "daily",
+            "evidence_score": 2,
+            "available_dimensions": 3,
+            "dimensions": {
+              "trend": 1,
+              "technical_signal": 1,
+              "volume_spread": 0
+            },
+            "evidence": [
+              "Daily MA18: Above MA18",
+              "Daily signal: Risk On",
+              "Daily VSA: Neutral"
+            ],
+            "limitations": [
+              "daily price RRG unavailable"
+            ],
+            "standout": false,
+            "adverse_alignment": false
+          },
+          {
+            "symbol": "XLRE",
+            "group": "US Markets",
+            "region": "United States",
+            "timeframe": "daily",
+            "evidence_score": 2,
+            "available_dimensions": 3,
+            "dimensions": {
+              "trend": 1,
+              "technical_signal": 1,
+              "volume_spread": 0
+            },
+            "evidence": [
+              "Daily MA18: Above MA18",
+              "Daily signal: Risk On",
+              "Daily VSA: Neutral"
+            ],
+            "limitations": [
+              "daily price RRG unavailable"
+            ],
+            "standout": false,
+            "adverse_alignment": false
+          },
+          {
+            "symbol": "XLU",
+            "group": "US Markets",
+            "region": "United States",
+            "timeframe": "daily",
+            "evidence_score": 2,
+            "available_dimensions": 3,
+            "dimensions": {
+              "trend": 1,
+              "technical_signal": 1,
+              "volume_spread": 0
+            },
+            "evidence": [
+              "Daily MA18: Above MA18",
+              "Daily signal: Risk On",
+              "Daily VSA: Neutral"
+            ],
+            "limitations": [
+              "daily price RRG unavailable"
+            ],
+            "standout": false,
+            "adverse_alignment": false
+          },
+          {
+            "symbol": "XMC.TO",
+            "group": "US Markets",
+            "region": "United States",
+            "timeframe": "daily",
+            "evidence_score": 2,
+            "available_dimensions": 3,
+            "dimensions": {
+              "trend": 1,
+              "technical_signal": 1,
+              "volume_spread": 0
+            },
+            "evidence": [
+              "Daily MA18: Above MA18",
+              "Daily signal: Risk On",
+              "Daily VSA: Neutral"
+            ],
+            "limitations": [
+              "daily price RRG unavailable"
+            ],
+            "standout": false,
+            "adverse_alignment": false
+          },
+          {
+            "symbol": "XQQ.TO",
+            "group": "US Markets",
+            "region": "United States",
+            "timeframe": "daily",
+            "evidence_score": 2,
+            "available_dimensions": 3,
+            "dimensions": {
+              "trend": 1,
+              "technical_signal": 1,
+              "volume_spread": 0
+            },
+            "evidence": [
+              "Daily MA18: Above MA18",
+              "Daily signal: Risk On",
+              "Daily VSA: Neutral"
+            ],
+            "limitations": [
+              "daily price RRG unavailable"
+            ],
+            "standout": false,
+            "adverse_alignment": false
+          },
+          {
+            "symbol": "XSU.TO",
+            "group": "US Markets",
+            "region": "United States",
+            "timeframe": "daily",
+            "evidence_score": 2,
+            "available_dimensions": 3,
+            "dimensions": {
+              "trend": 1,
+              "technical_signal": 1,
+              "volume_spread": 0
+            },
+            "evidence": [
+              "Daily MA18: Above MA18",
+              "Daily signal: Risk On",
+              "Daily VSA: Neutral"
+            ],
+            "limitations": [
+              "daily price RRG unavailable"
+            ],
+            "standout": false,
+            "adverse_alignment": false
+          },
+          {
+            "symbol": "XUU.TO",
+            "group": "US Markets",
+            "region": "United States",
+            "timeframe": "daily",
+            "evidence_score": 2,
+            "available_dimensions": 3,
+            "dimensions": {
+              "trend": 1,
+              "technical_signal": 1,
+              "volume_spread": 0
+            },
+            "evidence": [
+              "Daily MA18: Above MA18",
+              "Daily signal: Risk On",
+              "Daily VSA: Neutral"
+            ],
+            "limitations": [
+              "daily price RRG unavailable"
+            ],
+            "standout": false,
+            "adverse_alignment": false
+          },
+          {
+            "symbol": "ZLU.TO",
+            "group": "US Markets",
+            "region": "United States",
+            "timeframe": "daily",
+            "evidence_score": 2,
+            "available_dimensions": 3,
+            "dimensions": {
+              "trend": 1,
+              "technical_signal": 1,
+              "volume_spread": 0
+            },
+            "evidence": [
+              "Daily MA18: Above MA18",
+              "Daily signal: Risk On",
+              "Daily VSA: Neutral"
+            ],
+            "limitations": [
+              "daily price RRG unavailable"
+            ],
+            "standout": false,
+            "adverse_alignment": false
+          }
+        ],
+        "weekly_picks": [
+          {
+            "symbol": "CIBR.TO",
+            "group": "US Markets",
+            "region": "United States",
+            "timeframe": "weekly",
+            "evidence_score": 3,
+            "available_dimensions": 3,
+            "dimensions": {
+              "trend": 1,
+              "technical_signal": 1,
+              "volume_spread": 1
+            },
+            "evidence": [
+              "Weekly MA18: Above MA18",
+              "Weekly signal: Risk On",
+              "Weekly VSA: Strength Coming In"
+            ],
+            "limitations": [
+              "weekly price RRG unavailable"
+            ],
+            "standout": false,
+            "adverse_alignment": false
+          },
+          {
+            "symbol": "EQL.TO",
+            "group": "US Markets",
+            "region": "United States",
+            "timeframe": "weekly",
+            "evidence_score": 2,
+            "available_dimensions": 3,
+            "dimensions": {
+              "trend": 1,
+              "technical_signal": 1,
+              "volume_spread": 0
+            },
+            "evidence": [
+              "Weekly MA18: Above MA18",
+              "Weekly signal: Better Buy",
+              "Weekly VSA: Neutral"
+            ],
+            "limitations": [
+              "weekly price RRG unavailable"
+            ],
+            "standout": false,
+            "adverse_alignment": false
+          },
+          {
+            "symbol": "HERO.TO",
+            "group": "US Markets",
+            "region": "United States",
+            "timeframe": "weekly",
+            "evidence_score": 2,
+            "available_dimensions": 3,
+            "dimensions": {
+              "trend": 1,
+              "technical_signal": 1,
+              "volume_spread": 0
+            },
+            "evidence": [
+              "Weekly MA18: Above MA18",
+              "Weekly signal: Better Buy",
+              "Weekly VSA: Neutral"
+            ],
+            "limitations": [
+              "weekly price RRG unavailable"
+            ],
+            "standout": false,
+            "adverse_alignment": false
+          },
+          {
+            "symbol": "IHI",
+            "group": "US Markets",
+            "region": "United States",
+            "timeframe": "weekly",
+            "evidence_score": 2,
+            "available_dimensions": 3,
+            "dimensions": {
+              "trend": 1,
+              "technical_signal": 1,
+              "volume_spread": 0
+            },
+            "evidence": [
+              "Weekly MA18: Above MA18",
+              "Weekly signal: Good Buy",
+              "Weekly VSA: Neutral"
+            ],
+            "limitations": [
+              "weekly price RRG unavailable"
+            ],
+            "standout": false,
+            "adverse_alignment": false
+          },
+          {
+            "symbol": "ITA",
+            "group": "US Markets",
+            "region": "United States",
+            "timeframe": "weekly",
+            "evidence_score": 2,
+            "available_dimensions": 3,
+            "dimensions": {
+              "trend": 1,
+              "technical_signal": 1,
+              "volume_spread": 0
+            },
+            "evidence": [
+              "Weekly MA18: Above MA18",
+              "Weekly signal: Risk On",
+              "Weekly VSA: Neutral"
+            ],
+            "limitations": [
+              "weekly price RRG unavailable"
+            ],
+            "standout": false,
+            "adverse_alignment": false
+          },
+          {
+            "symbol": "IYT",
+            "group": "US Markets",
+            "region": "United States",
+            "timeframe": "weekly",
+            "evidence_score": 2,
+            "available_dimensions": 3,
+            "dimensions": {
+              "trend": 1,
+              "technical_signal": 1,
+              "volume_spread": 0
+            },
+            "evidence": [
+              "Weekly MA18: Above MA18",
+              "Weekly signal: Good Buy",
+              "Weekly VSA: Neutral"
+            ],
+            "limitations": [
+              "weekly price RRG unavailable"
+            ],
+            "standout": false,
+            "adverse_alignment": false
+          },
+          {
+            "symbol": "KIE",
+            "group": "US Markets",
+            "region": "United States",
+            "timeframe": "weekly",
+            "evidence_score": 2,
+            "available_dimensions": 3,
+            "dimensions": {
+              "trend": 1,
+              "technical_signal": 1,
+              "volume_spread": 0
+            },
+            "evidence": [
+              "Weekly MA18: Above MA18",
+              "Weekly signal: Good Buy",
+              "Weekly VSA: Neutral"
+            ],
+            "limitations": [
+              "weekly price RRG unavailable"
+            ],
+            "standout": false,
+            "adverse_alignment": false
+          },
+          {
+            "symbol": "PAVE",
+            "group": "US Markets",
+            "region": "United States",
+            "timeframe": "weekly",
+            "evidence_score": 2,
+            "available_dimensions": 3,
+            "dimensions": {
+              "trend": 1,
+              "technical_signal": 1,
+              "volume_spread": 0
+            },
+            "evidence": [
+              "Weekly MA18: Above MA18",
+              "Weekly signal: Good Buy",
+              "Weekly VSA: Neutral"
+            ],
+            "limitations": [
+              "weekly price RRG unavailable"
+            ],
+            "standout": false,
+            "adverse_alignment": false
+          },
+          {
+            "symbol": "USMV",
+            "group": "US Markets",
+            "region": "United States",
+            "timeframe": "weekly",
+            "evidence_score": 2,
+            "available_dimensions": 3,
+            "dimensions": {
+              "trend": 1,
+              "technical_signal": 1,
+              "volume_spread": 0
+            },
+            "evidence": [
+              "Weekly MA18: Above MA18",
+              "Weekly signal: Better Buy",
+              "Weekly VSA: Neutral"
+            ],
+            "limitations": [
+              "weekly price RRG unavailable"
+            ],
+            "standout": false,
+            "adverse_alignment": false
+          },
+          {
+            "symbol": "UUP",
+            "group": "US Markets",
+            "region": "United States",
+            "timeframe": "weekly",
+            "evidence_score": 2,
+            "available_dimensions": 3,
+            "dimensions": {
+              "trend": 1,
+              "technical_signal": 1,
+              "volume_spread": 0
+            },
+            "evidence": [
+              "Weekly MA18: Above MA18",
+              "Weekly signal: Better Buy",
+              "Weekly VSA: Neutral"
+            ],
+            "limitations": [
+              "weekly price RRG unavailable"
+            ],
+            "standout": false,
+            "adverse_alignment": false
+          },
+          {
+            "symbol": "VIG",
+            "group": "US Markets",
+            "region": "United States",
+            "timeframe": "weekly",
+            "evidence_score": 2,
+            "available_dimensions": 3,
+            "dimensions": {
+              "trend": 1,
+              "technical_signal": 1,
+              "volume_spread": 0
+            },
+            "evidence": [
+              "Weekly MA18: Above MA18",
+              "Weekly signal: Better Buy",
+              "Weekly VSA: Neutral"
+            ],
+            "limitations": [
+              "weekly price RRG unavailable"
+            ],
+            "standout": false,
+            "adverse_alignment": false
+          },
+          {
+            "symbol": "XBI",
+            "group": "US Markets",
+            "region": "United States",
+            "timeframe": "weekly",
+            "evidence_score": 2,
+            "available_dimensions": 3,
+            "dimensions": {
+              "trend": 1,
+              "technical_signal": 1,
+              "volume_spread": 0
+            },
+            "evidence": [
+              "Weekly MA18: Above MA18",
+              "Weekly signal: Risk On",
+              "Weekly VSA: Neutral"
+            ],
+            "limitations": [
+              "weekly price RRG unavailable"
+            ],
+            "standout": false,
+            "adverse_alignment": false
+          },
+          {
+            "symbol": "XDNA.TO",
+            "group": "US Markets",
+            "region": "United States",
+            "timeframe": "weekly",
+            "evidence_score": 2,
+            "available_dimensions": 3,
+            "dimensions": {
+              "trend": 1,
+              "technical_signal": 1,
+              "volume_spread": 0
+            },
+            "evidence": [
+              "Weekly MA18: Above MA18",
+              "Weekly signal: Good Buy",
+              "Weekly VSA: Neutral"
+            ],
+            "limitations": [
+              "weekly price RRG unavailable"
+            ],
+            "standout": false,
+            "adverse_alignment": false
+          },
+          {
+            "symbol": "XEXP.TO",
+            "group": "US Markets",
+            "region": "United States",
+            "timeframe": "weekly",
+            "evidence_score": 2,
+            "available_dimensions": 3,
+            "dimensions": {
+              "trend": 1,
+              "technical_signal": 1,
+              "volume_spread": 0
+            },
+            "evidence": [
+              "Weekly MA18: Above MA18",
+              "Weekly signal: Good Buy",
+              "Weekly VSA: Neutral"
+            ],
+            "limitations": [
+              "weekly price RRG unavailable"
+            ],
+            "standout": false,
+            "adverse_alignment": false
+          },
+          {
+            "symbol": "XLB",
+            "group": "US Markets",
+            "region": "United States",
+            "timeframe": "weekly",
+            "evidence_score": 2,
+            "available_dimensions": 3,
+            "dimensions": {
+              "trend": 1,
+              "technical_signal": 1,
+              "volume_spread": 0
+            },
+            "evidence": [
+              "Weekly MA18: Above MA18",
+              "Weekly signal: Good Buy",
+              "Weekly VSA: Neutral"
+            ],
+            "limitations": [
+              "weekly price RRG unavailable"
+            ],
+            "standout": false,
+            "adverse_alignment": false
+          },
+          {
+            "symbol": "XLF",
+            "group": "US Markets",
+            "region": "United States",
+            "timeframe": "weekly",
+            "evidence_score": 2,
+            "available_dimensions": 3,
+            "dimensions": {
+              "trend": 1,
+              "technical_signal": 1,
+              "volume_spread": 0
+            },
+            "evidence": [
+              "Weekly MA18: Above MA18",
+              "Weekly signal: Good Buy",
+              "Weekly VSA: Neutral"
+            ],
+            "limitations": [
+              "weekly price RRG unavailable"
+            ],
+            "standout": false,
+            "adverse_alignment": false
+          },
+          {
+            "symbol": "XLI",
+            "group": "US Markets",
+            "region": "United States",
+            "timeframe": "weekly",
+            "evidence_score": 2,
+            "available_dimensions": 3,
+            "dimensions": {
+              "trend": 1,
+              "technical_signal": 1,
+              "volume_spread": 0
+            },
+            "evidence": [
+              "Weekly MA18: Above MA18",
+              "Weekly signal: Good Buy",
+              "Weekly VSA: Neutral"
+            ],
+            "limitations": [
+              "weekly price RRG unavailable"
+            ],
+            "standout": false,
+            "adverse_alignment": false
+          },
+          {
+            "symbol": "XLP",
+            "group": "US Markets",
+            "region": "United States",
+            "timeframe": "weekly",
+            "evidence_score": 2,
+            "available_dimensions": 3,
+            "dimensions": {
+              "trend": 1,
+              "technical_signal": 1,
+              "volume_spread": 0
+            },
+            "evidence": [
+              "Weekly MA18: Above MA18",
+              "Weekly signal: Good Buy",
+              "Weekly VSA: Neutral"
+            ],
+            "limitations": [
+              "weekly price RRG unavailable"
+            ],
+            "standout": false,
+            "adverse_alignment": false
+          },
+          {
+            "symbol": "XLRE",
+            "group": "US Markets",
+            "region": "United States",
+            "timeframe": "weekly",
+            "evidence_score": 2,
+            "available_dimensions": 3,
+            "dimensions": {
+              "trend": 1,
+              "technical_signal": 1,
+              "volume_spread": 0
+            },
+            "evidence": [
+              "Weekly MA18: Above MA18",
+              "Weekly signal: Good Buy",
+              "Weekly VSA: Neutral"
+            ],
+            "limitations": [
+              "weekly price RRG unavailable"
+            ],
+            "standout": false,
+            "adverse_alignment": false
+          },
+          {
+            "symbol": "XLU",
+            "group": "US Markets",
+            "region": "United States",
+            "timeframe": "weekly",
+            "evidence_score": 2,
+            "available_dimensions": 3,
+            "dimensions": {
+              "trend": 1,
+              "technical_signal": 1,
+              "volume_spread": 0
+            },
+            "evidence": [
+              "Weekly MA18: Above MA18",
+              "Weekly signal: Good Buy",
+              "Weekly VSA: Neutral"
+            ],
+            "limitations": [
+              "weekly price RRG unavailable"
+            ],
+            "standout": false,
+            "adverse_alignment": false
+          },
+          {
+            "symbol": "XLV",
+            "group": "US Markets",
+            "region": "United States",
+            "timeframe": "weekly",
+            "evidence_score": 2,
+            "available_dimensions": 3,
+            "dimensions": {
+              "trend": 1,
+              "technical_signal": 1,
+              "volume_spread": 0
+            },
+            "evidence": [
+              "Weekly MA18: Above MA18",
+              "Weekly signal: Good Buy",
+              "Weekly VSA: Neutral"
+            ],
+            "limitations": [
+              "weekly price RRG unavailable"
+            ],
+            "standout": false,
+            "adverse_alignment": false
+          },
+          {
+            "symbol": "XLY",
+            "group": "US Markets",
+            "region": "United States",
+            "timeframe": "weekly",
+            "evidence_score": 2,
+            "available_dimensions": 3,
+            "dimensions": {
+              "trend": 1,
+              "technical_signal": 1,
+              "volume_spread": 0
+            },
+            "evidence": [
+              "Weekly MA18: Above MA18",
+              "Weekly signal: Good Buy",
+              "Weekly VSA: Neutral"
+            ],
+            "limitations": [
+              "weekly price RRG unavailable"
+            ],
+            "standout": false,
+            "adverse_alignment": false
+          },
+          {
+            "symbol": "XMC.TO",
+            "group": "US Markets",
+            "region": "United States",
+            "timeframe": "weekly",
+            "evidence_score": 2,
+            "available_dimensions": 3,
+            "dimensions": {
+              "trend": 1,
+              "technical_signal": 1,
+              "volume_spread": 0
+            },
+            "evidence": [
+              "Weekly MA18: Above MA18",
+              "Weekly signal: Good Buy",
+              "Weekly VSA: Neutral"
+            ],
+            "limitations": [
+              "weekly price RRG unavailable"
+            ],
+            "standout": false,
+            "adverse_alignment": false
+          },
+          {
+            "symbol": "ZLU.TO",
+            "group": "US Markets",
+            "region": "United States",
+            "timeframe": "weekly",
+            "evidence_score": 2,
+            "available_dimensions": 3,
+            "dimensions": {
+              "trend": 1,
+              "technical_signal": 1,
+              "volume_spread": 0
+            },
+            "evidence": [
+              "Weekly MA18: Above MA18",
+              "Weekly signal: Good Buy",
+              "Weekly VSA: Neutral"
+            ],
+            "limitations": [
+              "weekly price RRG unavailable"
+            ],
+            "standout": false,
+            "adverse_alignment": false
+          }
+        ],
+        "developments": {
+          "status": "unavailable",
+          "reason": "No previous comparable Technical Summary snapshot was supplied to the opportunity engine."
+        },
+        "news_research": {
+          "status": "unavailable",
+          "reason": "No sourced news feed is connected to this workflow; no news catalyst claims are made."
+        },
+        "quantitative_group_analysis": [
+          {
+            "group": "US Markets",
+            "region": "United States",
+            "instrument_count": 48,
+            "daily_above_ma18_count": 42,
+            "weekly_above_ma18_count": 25,
+            "daily_eligible_count": 33,
+            "weekly_eligible_count": 24,
+            "daily_score_mean": 1.62,
+            "weekly_score_mean": 1.0,
+            "daily_rrg_distribution": {},
+            "weekly_rrg_distribution": {},
+            "daily_vsa_distribution": {
+              "no demand": 9,
+              "neutral": 31,
+              "strength coming in": 2,
+              "no supply": 1,
+              "buying pressure": 1,
+              "upthrust": 2,
+              "stopping volume": 1,
+              "unavailable": 1
+            },
+            "weekly_vsa_distribution": {
+              "neutral": 40,
+              "no demand": 4,
+              "buying pressure": 2,
+              "upthrust": 1,
+              "strength coming in": 1
+            },
+            "daily_adverse_count": 0,
+            "weekly_adverse_count": 0
+          }
+        ],
+        "risks": [
+          "Weekly price may slip below the MA18, eroding the modest bullish bias.",
+          "Emergence of adverse weekly VSA patterns such as upthrust or no‑demand.",
+          "Absence of RRG data limits insight into momentum shifts.",
+          "Neutral weekly VSA could turn bearish if demand does not materialise."
+        ],
+        "what_to_watch": [
+          "Weekly price relative to the MA18 and any move above the line.",
+          "Development of adverse weekly VSA signals (upthrust, no‑demand).",
+          "Release of daily and weekly RRG data.",
+          "Changes in weekly score mean or increase in adverse counts.",
+          "New instruments achieving higher evidence scores."
+        ],
+        "confidence": "low",
+        "confidence_notes": [
+          "Full-data coverage: 0/48.",
+          "Instrument batches successful: 6; failed: 0.",
+          "Group syntheses successful: 1/1; failed: 0.",
+          "Executive synthesis: successful.",
+          "Confidence is calculated from evidence coverage and completion of all AI stages; it is not assigned by the language model."
+        ],
+        "ai_batch_status": {
+          "total": 6,
+          "initial_batches": 6,
+          "succeeded": 6,
+          "failed": 0,
+          "failed_batches": []
+        },
+        "ai_group_status": {
+          "total": 1,
+          "succeeded": 1,
+          "failed": 0,
+          "failed_groups": []
+        },
+        "ai_executive_status": "complete",
+        "ai_processing_status": {
+          "instrument_initial_batches": 6,
+          "instrument_leaf_batches": 6,
+          "group_syntheses": 1,
+          "executive_synthesis": "complete"
+        },
+        "ai_status": "complete",
+        "failed_batches": [],
+        "successful_batch_numbers": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "disclaimer": "AI interpretation of supplied regional MarketPulse evidence only, including technical, VSA, RRG, and deterministic Opportunity Engine evidence where available. Python remains authoritative for scores and eligibility. Verify source data; not investment advice."
+      },
+      "opportunity": {
+        "schema_version": "2.0",
+        "generated_at": "2026-12-04T03:16:54.208498+00:00",
+        "source": "regional:west_us",
+        "bucket": "west_us",
+        "source_generated_at": "2026-12-04T03:16:52+00:00",
+        "source_timestamps": {
+          "market_pulse": "2026-12-04T03:16:52+00:00",
+          "technical_summary": "2026-12-04T03:16:50+00:00",
+          "vsa": "2026-12-04T03:16:53+00:00",
+          "rotation": null
+        },
+        "asof": "2026-12-04T03:16:52+00:00",
+        "methodology": "Per-horizon deterministic evidence tally: MA18 trend, technical signal, price RRG and VSA. Each available dimension contributes -1/0/+1. Missing dimensions are excluded, never treated as bearish. Candidate eligibility requires at least 3 available dimensions and score >=2; standout requires score >=4 and positive MA18 trend. Scores are not probabilities or trade instructions.",
+        "universe": {
+          "source_items": 48,
+          "analysed": 48,
+          "excluded": 0,
+          "groups": 1
+        },
+        "group_analysis": [
+          {
+            "group": "US Markets",
+            "region": "United States",
+            "instrument_count": 48,
+            "daily_above_ma18_count": 42,
+            "weekly_above_ma18_count": 25,
+            "daily_eligible_count": 33,
+            "weekly_eligible_count": 24,
+            "daily_score_mean": 1.62,
+            "weekly_score_mean": 1.0,
+            "daily_rrg_distribution": {},
+            "weekly_rrg_distribution": {},
+            "daily_vsa_distribution": {
+              "no demand": 9,
+              "neutral": 31,
+              "strength coming in": 2,
+              "no supply": 1,
+              "buying pressure": 1,
+              "upthrust": 2,
+              "stopping volume": 1,
+              "unavailable": 1
+            },
+            "weekly_vsa_distribution": {
+              "neutral": 40,
+              "no demand": 4,
+              "buying pressure": 2,
+              "upthrust": 1,
+              "strength coming in": 1
+            },
+            "daily_adverse_count": 0,
+            "weekly_adverse_count": 0
+          }
+        ],
+        "opportunity_radar": [],
+        "daily_picks": [
+          {
+            "symbol": "CIBR.TO",
+            "group": "US Markets",
+            "region": "United States",
+            "timeframe": "daily",
+            "evidence_score": 3,
+            "available_dimensions": 3,
+            "dimensions": {
+              "trend": 1,
+              "technical_signal": 1,
+              "volume_spread": 1
+            },
+            "evidence": [
+              "Daily MA18: Above MA18",
+              "Daily signal: Risk On",
+              "Daily VSA: Strength Coming In"
+            ],
+            "limitations": [
+              "daily price RRG unavailable"
+            ],
+            "standout": false,
+            "adverse_alignment": false
+          },
+          {
+            "symbol": "JGRO.TO",
+            "group": "US Markets",
+            "region": "United States",
+            "timeframe": "daily",
+            "evidence_score": 3,
+            "available_dimensions": 3,
+            "dimensions": {
+              "trend": 1,
+              "technical_signal": 1,
+              "volume_spread": 1
+            },
+            "evidence": [
+              "Daily MA18: Above MA18",
+              "Daily signal: Risk On",
+              "Daily VSA: Strength Coming In"
+            ],
+            "limitations": [
+              "daily price RRG unavailable"
+            ],
+            "standout": false,
+            "adverse_alignment": false
+          },
+          {
+            "symbol": "RBOT.TO",
+            "group": "US Markets",
+            "region": "United States",
+            "timeframe": "daily",
+            "evidence_score": 3,
+            "available_dimensions": 3,
+            "dimensions": {
+              "trend": 1,
+              "technical_signal": 1,
+              "volume_spread": 1
+            },
+            "evidence": [
+              "Daily MA18: Above MA18",
+              "Daily signal: Risk On",
+              "Daily VSA: Stopping Volume"
+            ],
+            "limitations": [
+              "daily price RRG unavailable"
+            ],
+            "standout": false,
+            "adverse_alignment": false
+          },
+          {
+            "symbol": "TQSM.TO",
+            "group": "US Markets",
+            "region": "United States",
+            "timeframe": "daily",
+            "evidence_score": 3,
+            "available_dimensions": 3,
+            "dimensions": {
+              "trend": 1,
+              "technical_signal": 1,
+              "volume_spread": 1
+            },
+            "evidence": [
+              "Daily MA18: Above MA18",
+              "Daily signal: Risk On",
+              "Daily VSA: Buying Pressure"
+            ],
+            "limitations": [
+              "daily price RRG unavailable"
+            ],
+            "standout": false,
+            "adverse_alignment": false
+          },
+          {
+            "symbol": "XLC",
+            "group": "US Markets",
+            "region": "United States",
+            "timeframe": "daily",
+            "evidence_score": 3,
+            "available_dimensions": 3,
+            "dimensions": {
+              "trend": 1,
+              "technical_signal": 1,
+              "volume_spread": 1
+            },
+            "evidence": [
+              "Daily MA18: Above MA18",
+              "Daily signal: Risk On",
+              "Daily VSA: No Supply"
+            ],
+            "limitations": [
+              "daily price RRG unavailable"
+            ],
+            "standout": false,
+            "adverse_alignment": false
+          },
+          {
+            "symbol": "AIPO",
+            "group": "US Markets",
+            "region": "United States",
+            "timeframe": "daily",
+            "evidence_score": 2,
+            "available_dimensions": 3,
+            "dimensions": {
+              "trend": 1,
+              "technical_signal": 1,
+              "volume_spread": 0
+            },
+            "evidence": [
+              "Daily MA18: Above MA18",
+              "Daily signal: Risk On",
+              "Daily VSA: Neutral"
+            ],
+            "limitations": [
+              "daily price RRG unavailable"
+            ],
+            "standout": false,
+            "adverse_alignment": false
+          },
+          {
+            "symbol": "CIAI.TO",
+            "group": "US Markets",
+            "region": "United States",
+            "timeframe": "daily",
+            "evidence_score": 2,
+            "available_dimensions": 3,
+            "dimensions": {
+              "trend": 1,
+              "technical_signal": 1,
+              "volume_spread": 0
+            },
+            "evidence": [
+              "Daily MA18: Above MA18",
+              "Daily signal: Risk On",
+              "Daily VSA: Neutral"
+            ],
+            "limitations": [
+              "daily price RRG unavailable"
+            ],
+            "standout": false,
+            "adverse_alignment": false
+          },
+          {
+            "symbol": "COWZ",
+            "group": "US Markets",
+            "region": "United States",
+            "timeframe": "daily",
+            "evidence_score": 2,
+            "available_dimensions": 3,
+            "dimensions": {
+              "trend": 1,
+              "technical_signal": 1,
+              "volume_spread": 0
+            },
+            "evidence": [
+              "Daily MA18: Above MA18",
+              "Daily signal: Risk On",
+              "Daily VSA: Neutral"
+            ],
+            "limitations": [
+              "daily price RRG unavailable"
+            ],
+            "standout": false,
+            "adverse_alignment": false
+          },
+          {
+            "symbol": "DATA.TO",
+            "group": "US Markets",
+            "region": "United States",
+            "timeframe": "daily",
+            "evidence_score": 2,
+            "available_dimensions": 3,
+            "dimensions": {
+              "trend": 1,
+              "technical_signal": 1,
+              "volume_spread": 0
+            },
+            "evidence": [
+              "Daily MA18: Above MA18",
+              "Daily signal: Risk On",
+              "Daily VSA: Neutral"
+            ],
+            "limitations": [
+              "daily price RRG unavailable"
+            ],
+            "standout": false,
+            "adverse_alignment": false
+          },
+          {
+            "symbol": "FCUQ.TO",
+            "group": "US Markets",
+            "region": "United States",
+            "timeframe": "daily",
+            "evidence_score": 2,
+            "available_dimensions": 3,
+            "dimensions": {
+              "trend": 1,
+              "technical_signal": 1,
+              "volume_spread": 0
+            },
+            "evidence": [
+              "Daily MA18: Above MA18",
+              "Daily signal: Risk On",
+              "Daily VSA: Neutral"
+            ],
+            "limitations": [
+              "daily price RRG unavailable"
+            ],
+            "standout": false,
+            "adverse_alignment": false
+          },
+          {
+            "symbol": "FCUV.TO",
+            "group": "US Markets",
+            "region": "United States",
+            "timeframe": "daily",
+            "evidence_score": 2,
+            "available_dimensions": 3,
+            "dimensions": {
+              "trend": 1,
+              "technical_signal": 1,
+              "volume_spread": 0
+            },
+            "evidence": [
+              "Daily MA18: Above MA18",
+              "Daily signal: Risk On",
+              "Daily VSA: Neutral"
+            ],
+            "limitations": [
+              "daily price RRG unavailable"
+            ],
+            "standout": false,
+            "adverse_alignment": false
+          },
+          {
+            "symbol": "ITA",
+            "group": "US Markets",
+            "region": "United States",
+            "timeframe": "daily",
+            "evidence_score": 2,
+            "available_dimensions": 3,
+            "dimensions": {
+              "trend": 1,
+              "technical_signal": 1,
+              "volume_spread": 0
+            },
+            "evidence": [
+              "Daily MA18: Above MA18",
+              "Daily signal: Risk On",
+              "Daily VSA: Neutral"
+            ],
+            "limitations": [
+              "daily price RRG unavailable"
+            ],
+            "standout": false,
+            "adverse_alignment": false
+          },
+          {
+            "symbol": "IYT",
+            "group": "US Markets",
+            "region": "United States",
+            "timeframe": "daily",
+            "evidence_score": 2,
+            "available_dimensions": 3,
+            "dimensions": {
+              "trend": 1,
+              "technical_signal": 1,
+              "volume_spread": 0
+            },
+            "evidence": [
+              "Daily MA18: Above MA18",
+              "Daily signal: Risk On",
+              "Daily VSA: Neutral"
+            ],
+            "limitations": [
+              "daily price RRG unavailable"
+            ],
+            "standout": false,
+            "adverse_alignment": false
+          },
+          {
+            "symbol": "PAVE",
+            "group": "US Markets",
+            "region": "United States",
+            "timeframe": "daily",
+            "evidence_score": 2,
+            "available_dimensions": 3,
+            "dimensions": {
+              "trend": 1,
+              "technical_signal": 1,
+              "volume_spread": 0
+            },
+            "evidence": [
+              "Daily MA18: Above MA18",
+              "Daily signal: Risk On",
+              "Daily VSA: Neutral"
+            ],
+            "limitations": [
+              "daily price RRG unavailable"
+            ],
+            "standout": false,
+            "adverse_alignment": false
+          },
+          {
+            "symbol": "QMOM",
+            "group": "US Markets",
+            "region": "United States",
+            "timeframe": "daily",
+            "evidence_score": 2,
+            "available_dimensions": 3,
+            "dimensions": {
+              "trend": 1,
+              "technical_signal": 1,
+              "volume_spread": 0
+            },
+            "evidence": [
+              "Daily MA18: Above MA18",
+              "Daily signal: Risk On",
+              "Daily VSA: Neutral"
+            ],
+            "limitations": [
+              "daily price RRG unavailable"
+            ],
+            "standout": false,
+            "adverse_alignment": false
+          },
+          {
+            "symbol": "SOXX",
+            "group": "US Markets",
+            "region": "United States",
+            "timeframe": "daily",
+            "evidence_score": 2,
+            "available_dimensions": 3,
+            "dimensions": {
+              "trend": 1,
+              "technical_signal": 1,
+              "volume_spread": 0
+            },
+            "evidence": [
+              "Daily MA18: Above MA18",
+              "Daily signal: Risk On",
+              "Daily VSA: Neutral"
+            ],
+            "limitations": [
+              "daily price RRG unavailable"
+            ],
+            "standout": false,
+            "adverse_alignment": false
+          },
+          {
+            "symbol": "SPHB",
+            "group": "US Markets",
+            "region": "United States",
+            "timeframe": "daily",
+            "evidence_score": 2,
+            "available_dimensions": 3,
+            "dimensions": {
+              "trend": 1,
+              "technical_signal": 1,
+              "volume_spread": 0
+            },
+            "evidence": [
+              "Daily MA18: Above MA18",
+              "Daily signal: Risk On",
+              "Daily VSA: Neutral"
+            ],
+            "limitations": [
+              "daily price RRG unavailable"
+            ],
+            "standout": false,
+            "adverse_alignment": false
+          },
+          {
+            "symbol": "UUP",
+            "group": "US Markets",
+            "region": "United States",
+            "timeframe": "daily",
+            "evidence_score": 2,
+            "available_dimensions": 3,
+            "dimensions": {
+              "trend": 1,
+              "technical_signal": 1,
+              "volume_spread": 0
+            },
+            "evidence": [
+              "Daily MA18: Above MA18",
+              "Daily signal: Risk On",
+              "Daily VSA: Neutral"
+            ],
+            "limitations": [
+              "daily price RRG unavailable"
+            ],
+            "standout": false,
+            "adverse_alignment": false
+          },
+          {
+            "symbol": "VIG",
+            "group": "US Markets",
+            "region": "United States",
+            "timeframe": "daily",
+            "evidence_score": 2,
+            "available_dimensions": 3,
+            "dimensions": {
+              "trend": 1,
+              "technical_signal": 1,
+              "volume_spread": 0
+            },
+            "evidence": [
+              "Daily MA18: Above MA18",
+              "Daily signal: Risk On",
+              "Daily VSA: Neutral"
+            ],
+            "limitations": [
+              "daily price RRG unavailable"
+            ],
+            "standout": false,
+            "adverse_alignment": false
+          },
+          {
+            "symbol": "XDNA.TO",
+            "group": "US Markets",
+            "region": "United States",
+            "timeframe": "daily",
+            "evidence_score": 2,
+            "available_dimensions": 3,
+            "dimensions": {
+              "trend": 1,
+              "technical_signal": 1,
+              "volume_spread": 0
+            },
+            "evidence": [
+              "Daily MA18: Above MA18",
+              "Daily signal: Risk On",
+              "Daily VSA: Neutral"
+            ],
+            "limitations": [
+              "daily price RRG unavailable"
+            ],
+            "standout": false,
+            "adverse_alignment": false
+          },
+          {
+            "symbol": "XEXP.TO",
+            "group": "US Markets",
+            "region": "United States",
+            "timeframe": "daily",
+            "evidence_score": 2,
+            "available_dimensions": 3,
+            "dimensions": {
+              "trend": 1,
+              "technical_signal": 1,
+              "volume_spread": 0
+            },
+            "evidence": [
+              "Daily MA18: Above MA18",
+              "Daily signal: Risk On",
+              "Daily VSA: Unavailable"
+            ],
+            "limitations": [
+              "daily price RRG unavailable"
+            ],
+            "standout": false,
+            "adverse_alignment": false
+          },
+          {
+            "symbol": "XLB",
+            "group": "US Markets",
+            "region": "United States",
+            "timeframe": "daily",
+            "evidence_score": 2,
+            "available_dimensions": 3,
+            "dimensions": {
+              "trend": 1,
+              "technical_signal": 1,
+              "volume_spread": 0
+            },
+            "evidence": [
+              "Daily MA18: Above MA18",
+              "Daily signal: Risk On",
+              "Daily VSA: Neutral"
+            ],
+            "limitations": [
+              "daily price RRG unavailable"
+            ],
+            "standout": false,
+            "adverse_alignment": false
+          },
+          {
+            "symbol": "XLE",
+            "group": "US Markets",
+            "region": "United States",
+            "timeframe": "daily",
+            "evidence_score": 2,
+            "available_dimensions": 3,
+            "dimensions": {
+              "trend": 1,
+              "technical_signal": 1,
+              "volume_spread": 0
+            },
+            "evidence": [
+              "Daily MA18: Above MA18",
+              "Daily signal: Good Buy",
+              "Daily VSA: Neutral"
+            ],
+            "limitations": [
+              "daily price RRG unavailable"
+            ],
+            "standout": false,
+            "adverse_alignment": false
+          },
+          {
+            "symbol": "XLI",
+            "group": "US Markets",
+            "region": "United States",
+            "timeframe": "daily",
+            "evidence_score": 2,
+            "available_dimensions": 3,
+            "dimensions": {
+              "trend": 1,
+              "technical_signal": 1,
+              "volume_spread": 0
+            },
+            "evidence": [
+              "Daily MA18: Above MA18",
+              "Daily signal: Risk On",
+              "Daily VSA: Neutral"
+            ],
+            "limitations": [
+              "daily price RRG unavailable"
+            ],
+            "standout": false,
+            "adverse_alignment": false
+          },
+          {
+            "symbol": "XLK",
+            "group": "US Markets",
+            "region": "United States",
+            "timeframe": "daily",
+            "evidence_score": 2,
+            "available_dimensions": 3,
+            "dimensions": {
+              "trend": 1,
+              "technical_signal": 1,
+              "volume_spread": 0
+            },
+            "evidence": [
+              "Daily MA18: Above MA18",
+              "Daily signal: Risk On",
+              "Daily VSA: Neutral"
+            ],
+            "limitations": [
+              "daily price RRG unavailable"
+            ],
+            "standout": false,
+            "adverse_alignment": false
+          },
+          {
+            "symbol": "XLP",
+            "group": "US Markets",
+            "region": "United States",
+            "timeframe": "daily",
+            "evidence_score": 2,
+            "available_dimensions": 3,
+            "dimensions": {
+              "trend": 1,
+              "technical_signal": 1,
+              "volume_spread": 0
+            },
+            "evidence": [
+              "Daily MA18: Above MA18",
+              "Daily signal: Risk On",
+              "Daily VSA: Neutral"
+            ],
+            "limitations": [
+              "daily price RRG unavailable"
+            ],
+            "standout": false,
+            "adverse_alignment": false
+          },
+          {
+            "symbol": "XLRE",
+            "group": "US Markets",
+            "region": "United States",
+            "timeframe": "daily",
+            "evidence_score": 2,
+            "available_dimensions": 3,
+            "dimensions": {
+              "trend": 1,
+              "technical_signal": 1,
+              "volume_spread": 0
+            },
+            "evidence": [
+              "Daily MA18: Above MA18",
+              "Daily signal: Risk On",
+              "Daily VSA: Neutral"
+            ],
+            "limitations": [
+              "daily price RRG unavailable"
+            ],
+            "standout": false,
+            "adverse_alignment": false
+          },
+          {
+            "symbol": "XLU",
+            "group": "US Markets",
+            "region": "United States",
+            "timeframe": "daily",
+            "evidence_score": 2,
+            "available_dimensions": 3,
+            "dimensions": {
+              "trend": 1,
+              "technical_signal": 1,
+              "volume_spread": 0
+            },
+            "evidence": [
+              "Daily MA18: Above MA18",
+              "Daily signal: Risk On",
+              "Daily VSA: Neutral"
+            ],
+            "limitations": [
+              "daily price RRG unavailable"
+            ],
+            "standout": false,
+            "adverse_alignment": false
+          },
+          {
+            "symbol": "XMC.TO",
+            "group": "US Markets",
+            "region": "United States",
+            "timeframe": "daily",
+            "evidence_score": 2,
+            "available_dimensions": 3,
+            "dimensions": {
+              "trend": 1,
+              "technical_signal": 1,
+              "volume_spread": 0
+            },
+            "evidence": [
+              "Daily MA18: Above MA18",
+              "Daily signal: Risk On",
+              "Daily VSA: Neutral"
+            ],
+            "limitations": [
+              "daily price RRG unavailable"
+            ],
+            "standout": false,
+            "adverse_alignment": false
+          },
+          {
+            "symbol": "XQQ.TO",
+            "group": "US Markets",
+            "region": "United States",
+            "timeframe": "daily",
+            "evidence_score": 2,
+            "available_dimensions": 3,
+            "dimensions": {
+              "trend": 1,
+              "technical_signal": 1,
+              "volume_spread": 0
+            },
+            "evidence": [
+              "Daily MA18: Above MA18",
+              "Daily signal: Risk On",
+              "Daily VSA: Neutral"
+            ],
+            "limitations": [
+              "daily price RRG unavailable"
+            ],
+            "standout": false,
+            "adverse_alignment": false
+          },
+          {
+            "symbol": "XSU.TO",
+            "group": "US Markets",
+            "region": "United States",
+            "timeframe": "daily",
+            "evidence_score": 2,
+            "available_dimensions": 3,
+            "dimensions": {
+              "trend": 1,
+              "technical_signal": 1,
+              "volume_spread": 0
+            },
+            "evidence": [
+              "Daily MA18: Above MA18",
+              "Daily signal: Risk On",
+              "Daily VSA: Neutral"
+            ],
+            "limitations": [
+              "daily price RRG unavailable"
+            ],
+            "standout": false,
+            "adverse_alignment": false
+          },
+          {
+            "symbol": "XUU.TO",
+            "group": "US Markets",
+            "region": "United States",
+            "timeframe": "daily",
+            "evidence_score": 2,
+            "available_dimensions": 3,
+            "dimensions": {
+              "trend": 1,
+              "technical_signal": 1,
+              "volume_spread": 0
+            },
+            "evidence": [
+              "Daily MA18: Above MA18",
+              "Daily signal: Risk On",
+              "Daily VSA: Neutral"
+            ],
+            "limitations": [
+              "daily price RRG unavailable"
+            ],
+            "standout": false,
+            "adverse_alignment": false
+          },
+          {
+            "symbol": "ZLU.TO",
+            "group": "US Markets",
+            "region": "United States",
+            "timeframe": "daily",
+            "evidence_score": 2,
+            "available_dimensions": 3,
+            "dimensions": {
+              "trend": 1,
+              "technical_signal": 1,
+              "volume_spread": 0
+            },
+            "evidence": [
+              "Daily MA18: Above MA18",
+              "Daily signal: Risk On",
+              "Daily VSA: Neutral"
+            ],
+            "limitations": [
+              "daily price RRG unavailable"
+            ],
+            "standout": false,
+            "adverse_alignment": false
+          }
+        ],
+        "weekly_picks": [
+          {
+            "symbol": "CIBR.TO",
+            "group": "US Markets",
+            "region": "United States",
+            "timeframe": "weekly",
+            "evidence_score": 3,
+            "available_dimensions": 3,
+            "dimensions": {
+              "trend": 1,
+              "technical_signal": 1,
+              "volume_spread": 1
+            },
+            "evidence": [
+              "Weekly MA18: Above MA18",
+              "Weekly signal: Risk On",
+              "Weekly VSA: Strength Coming In"
+            ],
+            "limitations": [
+              "weekly price RRG unavailable"
+            ],
+            "standout": false,
+            "adverse_alignment": false
+          },
+          {
+            "symbol": "EQL.TO",
+            "group": "US Markets",
+            "region": "United States",
+            "timeframe": "weekly",
+            "evidence_score": 2,
+            "available_dimensions": 3,
+            "dimensions": {
+              "trend": 1,
+              "technical_signal": 1,
+              "volume_spread": 0
+            },
+            "evidence": [
+              "Weekly MA18: Above MA18",
+              "Weekly signal: Better Buy",
+              "Weekly VSA: Neutral"
+            ],
+            "limitations": [
+              "weekly price RRG unavailable"
+            ],
+            "standout": false,
+            "adverse_alignment": false
+          },
+          {
+            "symbol": "HERO.TO",
+            "group": "US Markets",
+            "region": "United States",
+            "timeframe": "weekly",
+            "evidence_score": 2,
+            "available_dimensions": 3,
+            "dimensions": {
+              "trend": 1,
+              "technical_signal": 1,
+              "volume_spread": 0
+            },
+            "evidence": [
+              "Weekly MA18: Above MA18",
+              "Weekly signal: Better Buy",
+              "Weekly VSA: Neutral"
+            ],
+            "limitations": [
+              "weekly price RRG unavailable"
+            ],
+            "standout": false,
+            "adverse_alignment": false
+          },
+          {
+            "symbol": "IHI",
+            "group": "US Markets",
+            "region": "United States",
+            "timeframe": "weekly",
+            "evidence_score": 2,
+            "available_dimensions": 3,
+            "dimensions": {
+              "trend": 1,
+              "technical_signal": 1,
+              "volume_spread": 0
+            },
+            "evidence": [
+              "Weekly MA18: Above MA18",
+              "Weekly signal: Good Buy",
+              "Weekly VSA: Neutral"
+            ],
+            "limitations": [
+              "weekly price RRG unavailable"
+            ],
+            "standout": false,
+            "adverse_alignment": false
+          },
+          {
+            "symbol": "ITA",
+            "group": "US Markets",
+            "region": "United States",
+            "timeframe": "weekly",
+            "evidence_score": 2,
+            "available_dimensions": 3,
+            "dimensions": {
+              "trend": 1,
+              "technical_signal": 1,
+              "volume_spread": 0
+            },
+            "evidence": [
+              "Weekly MA18: Above MA18",
+              "Weekly signal: Risk On",
+              "Weekly VSA: Neutral"
+            ],
+            "limitations": [
+              "weekly price RRG unavailable"
+            ],
+            "standout": false,
+            "adverse_alignment": false
+          },
+          {
+            "symbol": "IYT",
+            "group": "US Markets",
+            "region": "United States",
+            "timeframe": "weekly",
+            "evidence_score": 2,
+            "available_dimensions": 3,
+            "dimensions": {
+              "trend": 1,
+              "technical_signal": 1,
+              "volume_spread": 0
+            },
+            "evidence": [
+              "Weekly MA18: Above MA18",
+              "Weekly signal: Good Buy",
+              "Weekly VSA: Neutral"
+            ],
+            "limitations": [
+              "weekly price RRG unavailable"
+            ],
+            "standout": false,
+            "adverse_alignment": false
+          },
+          {
+            "symbol": "KIE",
+            "group": "US Markets",
+            "region": "United States",
+            "timeframe": "weekly",
+            "evidence_score": 2,
+            "available_dimensions": 3,
+            "dimensions": {
+              "trend": 1,
+              "technical_signal": 1,
+              "volume_spread": 0
+            },
+            "evidence": [
+              "Weekly MA18: Above MA18",
+              "Weekly signal: Good Buy",
+              "Weekly VSA: Neutral"
+            ],
+            "limitations": [
+              "weekly price RRG unavailable"
+            ],
+            "standout": false,
+            "adverse_alignment": false
+          },
+          {
+            "symbol": "PAVE",
+            "group": "US Markets",
+            "region": "United States",
+            "timeframe": "weekly",
+            "evidence_score": 2,
+            "available_dimensions": 3,
+            "dimensions": {
+              "trend": 1,
+              "technical_signal": 1,
+              "volume_spread": 0
+            },
+            "evidence": [
+              "Weekly MA18: Above MA18",
+              "Weekly signal: Good Buy",
+              "Weekly VSA: Neutral"
+            ],
+            "limitations": [
+              "weekly price RRG unavailable"
+            ],
+            "standout": false,
+            "adverse_alignment": false
+          },
+          {
+            "symbol": "USMV",
+            "group": "US Markets",
+            "region": "United States",
+            "timeframe": "weekly",
+            "evidence_score": 2,
+            "available_dimensions": 3,
+            "dimensions": {
+              "trend": 1,
+              "technical_signal": 1,
+              "volume_spread": 0
+            },
+            "evidence": [
+              "Weekly MA18: Above MA18",
+              "Weekly signal: Better Buy",
+              "Weekly VSA: Neutral"
+            ],
+            "limitations": [
+              "weekly price RRG unavailable"
+            ],
+            "standout": false,
+            "adverse_alignment": false
+          },
+          {
+            "symbol": "UUP",
+            "group": "US Markets",
+            "region": "United States",
+            "timeframe": "weekly",
+            "evidence_score": 2,
+            "available_dimensions": 3,
+            "dimensions": {
+              "trend": 1,
+              "technical_signal": 1,
+              "volume_spread": 0
+            },
+            "evidence": [
+              "Weekly MA18: Above MA18",
+              "Weekly signal: Better Buy",
+              "Weekly VSA: Neutral"
+            ],
+            "limitations": [
+              "weekly price RRG unavailable"
+            ],
+            "standout": false,
+            "adverse_alignment": false
+          },
+          {
+            "symbol": "VIG",
+            "group": "US Markets",
+            "region": "United States",
+            "timeframe": "weekly",
+            "evidence_score": 2,
+            "available_dimensions": 3,
+            "dimensions": {
+              "trend": 1,
+              "technical_signal": 1,
+              "volume_spread": 0
+            },
+            "evidence": [
+              "Weekly MA18: Above MA18",
+              "Weekly signal: Better Buy",
+              "Weekly VSA: Neutral"
+            ],
+            "limitations": [
+              "weekly price RRG unavailable"
+            ],
+            "standout": false,
+            "adverse_alignment": false
+          },
+          {
+            "symbol": "XBI",
+            "group": "US Markets",
+            "region": "United States",
+            "timeframe": "weekly",
+            "evidence_score": 2,
+            "available_dimensions": 3,
+            "dimensions": {
+              "trend": 1,
+              "technical_signal": 1,
+              "volume_spread": 0
+            },
+            "evidence": [
+              "Weekly MA18: Above MA18",
+              "Weekly signal: Risk On",
+              "Weekly VSA: Neutral"
+            ],
+            "limitations": [
+              "weekly price RRG unavailable"
+            ],
+            "standout": false,
+            "adverse_alignment": false
+          },
+          {
+            "symbol": "XDNA.TO",
+            "group": "US Markets",
+            "region": "United States",
+            "timeframe": "weekly",
+            "evidence_score": 2,
+            "available_dimensions": 3,
+            "dimensions": {
+              "trend": 1,
+              "technical_signal": 1,
+              "volume_spread": 0
+            },
+            "evidence": [
+              "Weekly MA18: Above MA18",
+              "Weekly signal: Good Buy",
+              "Weekly VSA: Neutral"
+            ],
+            "limitations": [
+              "weekly price RRG unavailable"
+            ],
+            "standout": false,
+            "adverse_alignment": false
+          },
+          {
+            "symbol": "XEXP.TO",
+            "group": "US Markets",
+            "region": "United States",
+            "timeframe": "weekly",
+            "evidence_score": 2,
+            "available_dimensions": 3,
+            "dimensions": {
+              "trend": 1,
+              "technical_signal": 1,
+              "volume_spread": 0
+            },
+            "evidence": [
+              "Weekly MA18: Above MA18",
+              "Weekly signal: Good Buy",
+              "Weekly VSA: Neutral"
+            ],
+            "limitations": [
+              "weekly price RRG unavailable"
+            ],
+            "standout": false,
+            "adverse_alignment": false
+          },
+          {
+            "symbol": "XLB",
+            "group": "US Markets",
+            "region": "United States",
+            "timeframe": "weekly",
+            "evidence_score": 2,
+            "available_dimensions": 3,
+            "dimensions": {
+              "trend": 1,
+              "technical_signal": 1,
+              "volume_spread": 0
+            },
+            "evidence": [
+              "Weekly MA18: Above MA18",
+              "Weekly signal: Good Buy",
+              "Weekly VSA: Neutral"
+            ],
+            "limitations": [
+              "weekly price RRG unavailable"
+            ],
+            "standout": false,
+            "adverse_alignment": false
+          },
+          {
+            "symbol": "XLF",
+            "group": "US Markets",
+            "region": "United States",
+            "timeframe": "weekly",
+            "evidence_score": 2,
+            "available_dimensions": 3,
+            "dimensions": {
+              "trend": 1,
+              "technical_signal": 1,
+              "volume_spread": 0
+            },
+            "evidence": [
+              "Weekly MA18: Above MA18",
+              "Weekly signal: Good Buy",
+              "Weekly VSA: Neutral"
+            ],
+            "limitations": [
+              "weekly price RRG unavailable"
+            ],
+            "standout": false,
+            "adverse_alignment": false
+          },
+          {
+            "symbol": "XLI",
+            "group": "US Markets",
+            "region": "United States",
+            "timeframe": "weekly",
+            "evidence_score": 2,
+            "available_dimensions": 3,
+            "dimensions": {
+              "trend": 1,
+              "technical_signal": 1,
+              "volume_spread": 0
+            },
+            "evidence": [
+              "Weekly MA18: Above MA18",
+              "Weekly signal: Good Buy",
+              "Weekly VSA: Neutral"
+            ],
+            "limitations": [
+              "weekly price RRG unavailable"
+            ],
+            "standout": false,
+            "adverse_alignment": false
+          },
+          {
+            "symbol": "XLP",
+            "group": "US Markets",
+            "region": "United States",
+            "timeframe": "weekly",
+            "evidence_score": 2,
+            "available_dimensions": 3,
+            "dimensions": {
+              "trend": 1,
+              "technical_signal": 1,
+              "volume_spread": 0
+            },
+            "evidence": [
+              "Weekly MA18: Above MA18",
+              "Weekly signal: Good Buy",
+              "Weekly VSA: Neutral"
+            ],
+            "limitations": [
+              "weekly price RRG unavailable"
+            ],
+            "standout": false,
+            "adverse_alignment": false
+          },
+          {
+            "symbol": "XLRE",
+            "group": "US Markets",
+            "region": "United States",
+            "timeframe": "weekly",
+            "evidence_score": 2,
+            "available_dimensions": 3,
+            "dimensions": {
+              "trend": 1,
+              "technical_signal": 1,
+              "volume_spread": 0
+            },
+            "evidence": [
+              "Weekly MA18: Above MA18",
+              "Weekly signal: Good Buy",
+              "Weekly VSA: Neutral"
+            ],
+            "limitations": [
+              "weekly price RRG unavailable"
+            ],
+            "standout": false,
+            "adverse_alignment": false
+          },
+          {
+            "symbol": "XLU",
+            "group": "US Markets",
+            "region": "United States",
+            "timeframe": "weekly",
+            "evidence_score": 2,
+            "available_dimensions": 3,
+            "dimensions": {
+              "trend": 1,
+              "technical_signal": 1,
+              "volume_spread": 0
+            },
+            "evidence": [
+              "Weekly MA18: Above MA18",
+              "Weekly signal: Good Buy",
+              "Weekly VSA: Neutral"
+            ],
+            "limitations": [
+              "weekly price RRG unavailable"
+            ],
+            "standout": false,
+            "adverse_alignment": false
+          },
+          {
+            "symbol": "XLV",
+            "group": "US Markets",
+            "region": "United States",
+            "timeframe": "weekly",
+            "evidence_score": 2,
+            "available_dimensions": 3,
+            "dimensions": {
+              "trend": 1,
+              "technical_signal": 1,
+              "volume_spread": 0
+            },
+            "evidence": [
+              "Weekly MA18: Above MA18",
+              "Weekly signal: Good Buy",
+              "Weekly VSA: Neutral"
+            ],
+            "limitations": [
+              "weekly price RRG unavailable"
+            ],
+            "standout": false,
+            "adverse_alignment": false
+          },
+          {
+            "symbol": "XLY",
+            "group": "US Markets",
+            "region": "United States",
+            "timeframe": "weekly",
+            "evidence_score": 2,
+            "available_dimensions": 3,
+            "dimensions": {
+              "trend": 1,
+              "technical_signal": 1,
+              "volume_spread": 0
+            },
+            "evidence": [
+              "Weekly MA18: Above MA18",
+              "Weekly signal: Good Buy",
+              "Weekly VSA: Neutral"
+            ],
+            "limitations": [
+              "weekly price RRG unavailable"
+            ],
+            "standout": false,
+            "adverse_alignment": false
+          },
+          {
+            "symbol": "XMC.TO",
+            "group": "US Markets",
+            "region": "United States",
+            "timeframe": "weekly",
+            "evidence_score": 2,
+            "available_dimensions": 3,
+            "dimensions": {
+              "trend": 1,
+              "technical_signal": 1,
+              "volume_spread": 0
+            },
+            "evidence": [
+              "Weekly MA18: Above MA18",
+              "Weekly signal: Good Buy",
+              "Weekly VSA: Neutral"
+            ],
+            "limitations": [
+              "weekly price RRG unavailable"
+            ],
+            "standout": false,
+            "adverse_alignment": false
+          },
+          {
+            "symbol": "ZLU.TO",
+            "group": "US Markets",
+            "region": "United States",
+            "timeframe": "weekly",
+            "evidence_score": 2,
+            "available_dimensions": 3,
+            "dimensions": {
+              "trend": 1,
+              "technical_signal": 1,
+              "volume_spread": 0
+            },
+            "evidence": [
+              "Weekly MA18: Above MA18",
+              "Weekly signal: Good Buy",
+              "Weekly VSA: Neutral"
+            ],
+            "limitations": [
+              "weekly price RRG unavailable"
+            ],
+            "standout": false,
+            "adverse_alignment": false
+          }
+        ],
+        "developments": {
+          "status": "unavailable",
+          "reason": "No previous comparable Technical Summary snapshot was supplied to the opportunity engine."
+        },
+        "news_research": {
+          "status": "unavailable",
+          "reason": "No sourced news feed is connected to this workflow; no news catalyst claims are made."
+        }
+      }
     }
   },
   "regional_status": {
@@ -3669,16 +7327,26 @@
       "instrument_count": 42,
       "confidence": "low",
       "ai_run_local_date": "2026-12-03"
+    },
+    "west_us": {
+      "label": "West US",
+      "status": "complete",
+      "generated_at": "2026-12-04T03:23:56+00:00",
+      "data_generated_at": "2026-12-04T03:16:52+00:00",
+      "asof": "2026-12-03",
+      "instrument_count": 48,
+      "confidence": "low",
+      "ai_run_local_date": "2026-12-03"
     }
   },
-  "regional_count": 1,
+  "regional_count": 2,
   "regional_required": 4,
   "regional_complete": false,
-  "regional_inputs_hash": "e50107c2d5f174542450e0b4c0d93c25fa80ffceca88e617cd9559c469ec0988",
+  "regional_inputs_hash": "52dac67e0b0ae9c6998f7fe0abe672a769bfc096518d5f9b51b8bc63e134d354",
   "global_synthesis": {
     "status": "pending",
     "generated_at": null,
-    "inputs_hash": "e50107c2d5f174542450e0b4c0d93c25fa80ffceca88e617cd9559c469ec0988",
+    "inputs_hash": "52dac67e0b0ae9c6998f7fe0abe672a769bfc096518d5f9b51b8bc63e134d354",
     "reason": "A regional section changed; global synthesis must be refreshed from the current regional outputs."
   },
   "global_synthesis_status": "pending",
@@ -3689,21 +7357,21 @@
   "executive_conclusion": "The report contains the latest completed regional analyses; global alignment has not yet been recalculated.",
   "confidence": "low",
   "confidence_notes": [
-    "Regional AI sections available: 1/4.",
+    "Regional AI sections available: 2/4.",
     "Regional source timestamps are intentionally retained separately; markets do not share one universal close time.",
     "Global synthesis is pending after the latest regional update."
   ],
   "meta": {
-    "universe_count": 42,
+    "universe_count": 90,
     "full_data_count": 0,
-    "limited_data_count": 42,
-    "regions_complete": 1,
+    "limited_data_count": 90,
+    "regions_complete": 2,
     "regions_required": 4,
     "source": "four regional AI Pulse outputs"
   },
   "coverage": {
-    "technical_symbols": 42,
-    "regional_reports": 1
+    "technical_symbols": 90,
+    "regional_reports": 2
   },
   "group_analysis": [
     {
@@ -3731,6 +7399,32 @@
         "Release of RRG data which could confirm or challenge current bias",
         "Pivot level breaches that could trigger reversals",
         "Any shift in daily VSA from 'No Supply' to 'Supply Coming In'"
+      ]
+    },
+    {
+      "group": "US Markets",
+      "regime": "mixed",
+      "interpretation": "The US market shows strong daily bullish bias—most instruments trade above the daily MA18, risk‑on signals dominate, and VSA is largely neutral or strength‑oriented. However, weekly metrics are weaker, with only half the instruments above the weekly MA18, a modest weekly score mean, and mixed VSA signals (upthrust, no demand). The overall outlook is therefore mixed, leaning bullish on the short‑term but uncertain on the medium‑term.",
+      "strengths": [
+        "42 of 48 instruments above daily MA18",
+        "Daily risk‑on signals across candidates",
+        "Neutral or strength‑coming‑in VSA dominates daily distribution",
+        "No adverse daily or weekly counts",
+        "Daily score mean 1.62 indicates positive momentum"
+      ],
+      "weaknesses": [
+        "Only 25 of 48 instruments above weekly MA18",
+        "Weekly score mean 1.0 is modest",
+        "Weekly VSA largely neutral with some no‑demand/upthrust signals",
+        "RRG data unavailable for both timeframes",
+        "Volume‑spread evidence missing for several candidates"
+      ],
+      "what_to_watch": [
+        "Weekly price relative to MA18 and any shift above the line",
+        "Emergence of adverse weekly VSA patterns (e.g., upthrust, no demand)",
+        "Release of daily/weekly RRG data",
+        "Changes in weekly score mean or adverse count",
+        "New candidates achieving higher evidence scores"
       ]
     }
   ],
@@ -3760,6 +7454,38 @@
         "buying pressure": 2,
         "upthrust": 7,
         "selling pressure": 3
+      },
+      "daily_adverse_count": 0,
+      "weekly_adverse_count": 0
+    },
+    {
+      "group": "US Markets",
+      "region": "United States",
+      "instrument_count": 48,
+      "daily_above_ma18_count": 42,
+      "weekly_above_ma18_count": 25,
+      "daily_eligible_count": 33,
+      "weekly_eligible_count": 24,
+      "daily_score_mean": 1.62,
+      "weekly_score_mean": 1.0,
+      "daily_rrg_distribution": {},
+      "weekly_rrg_distribution": {},
+      "daily_vsa_distribution": {
+        "no demand": 9,
+        "neutral": 31,
+        "strength coming in": 2,
+        "no supply": 1,
+        "buying pressure": 1,
+        "upthrust": 2,
+        "stopping volume": 1,
+        "unavailable": 1
+      },
+      "weekly_vsa_distribution": {
+        "neutral": 40,
+        "no demand": 4,
+        "buying pressure": 2,
+        "upthrust": 1,
+        "strength coming in": 1
       },
       "daily_adverse_count": 0,
       "weekly_adverse_count": 0
@@ -4438,10 +8164,801 @@
         "Daily Rrg",
         "Weekly Rrg"
       ]
+    },
+    {
+      "symbol": "^GSPC",
+      "view": "Price 0.62% above daily MA18 and 2.51% below weekly MA18; risk‑on pivot signals bullish bias but daily VSA \"No Demand\" indicates short‑term weakness.",
+      "available_evidence": [
+        "daily_ma18",
+        "weekly_ma18",
+        "daily_pivot",
+        "weekly_pivot",
+        "daily_vsa",
+        "weekly_vsa"
+      ],
+      "limitations": [
+        "Daily Rrg",
+        "Weekly Rrg"
+      ]
+    },
+    {
+      "symbol": "XQQ.TO",
+      "view": "Price 2.04% above daily MA18 and 4.97% below weekly MA18; risk‑on pivots and neutral VSA support a bullish outlook, monthly \"Good Buy\" reinforces view.",
+      "available_evidence": [
+        "daily_ma18",
+        "weekly_ma18",
+        "daily_pivot",
+        "weekly_pivot",
+        "daily_vsa",
+        "weekly_vsa"
+      ],
+      "limitations": [
+        "Daily Rrg",
+        "Weekly Rrg"
+      ]
+    },
+    {
+      "symbol": "XUU.TO",
+      "view": "Price 0.89% above daily MA18 and 0.96% below weekly MA18; risk‑on pivots and neutral VSA suggest modest upside potential.",
+      "available_evidence": [
+        "daily_ma18",
+        "weekly_ma18",
+        "daily_pivot",
+        "weekly_pivot",
+        "daily_vsa",
+        "weekly_vsa"
+      ],
+      "limitations": [
+        "Daily Rrg",
+        "Weekly Rrg"
+      ]
+    },
+    {
+      "symbol": "ZUE.TO",
+      "view": "Price 0.69% above daily MA18 and 2.96% below weekly MA18; risk‑on pivots but daily VSA \"No Demand\" adds a mixed signal.",
+      "available_evidence": [
+        "daily_ma18",
+        "weekly_ma18",
+        "daily_pivot",
+        "weekly_pivot",
+        "daily_vsa",
+        "weekly_vsa"
+      ],
+      "limitations": [
+        "Daily Rrg",
+        "Weekly Rrg"
+      ]
+    },
+    {
+      "symbol": "COWZ",
+      "view": "Price 0.77% above daily MA18 and 0.13% below weekly MA18; risk‑on pivots and neutral VSA indicate modest bullish bias.",
+      "available_evidence": [
+        "daily_ma18",
+        "weekly_ma18",
+        "daily_pivot",
+        "weekly_pivot",
+        "daily_vsa",
+        "weekly_vsa"
+      ],
+      "limitations": [
+        "Daily Rrg",
+        "Weekly Rrg"
+      ]
+    },
+    {
+      "symbol": "EQL.TO",
+      "view": "Price 1.16% above daily MA18 and 2.92% above weekly MA18; risk‑on pivots but weekly MA above price and daily VSA \"No Demand\" weaken bullish case.",
+      "available_evidence": [
+        "daily_ma18",
+        "weekly_ma18",
+        "daily_pivot",
+        "weekly_pivot",
+        "daily_vsa",
+        "weekly_vsa"
+      ],
+      "limitations": [
+        "Daily Rrg",
+        "Weekly Rrg"
+      ]
+    },
+    {
+      "symbol": "FCUQ.TO",
+      "view": "Price 0.50% above daily MA18 and 0.83% below weekly MA18; risk‑on pivots but weekly VSA \"No Demand\" introduces downside risk.",
+      "available_evidence": [
+        "daily_ma18",
+        "weekly_ma18",
+        "daily_pivot",
+        "weekly_pivot",
+        "daily_vsa",
+        "weekly_vsa"
+      ],
+      "limitations": [
+        "Daily Rrg",
+        "Weekly Rrg"
+      ]
+    },
+    {
+      "symbol": "FCUV.TO",
+      "view": "Price 0.06% above daily MA18 and 2.47% below weekly MA18; risk‑on pivots and neutral VSA give a slight bullish edge.",
+      "available_evidence": [
+        "daily_ma18",
+        "weekly_ma18",
+        "daily_pivot",
+        "weekly_pivot",
+        "daily_vsa",
+        "weekly_vsa"
+      ],
+      "limitations": [
+        "Daily Rrg",
+        "Weekly Rrg"
+      ]
+    },
+    {
+      "symbol": "JGRO.TO",
+      "view": "Price 2.45% above daily MA18 and 2.92% below weekly MA18; daily pivot shows risk‑on above pivot; VSA daily signals strength coming in and weekly buying pressure; monthly good buy.",
+      "available_evidence": [
+        "daily_ma18",
+        "weekly_ma18",
+        "daily_pivot",
+        "weekly_pivot",
+        "daily_vsa",
+        "weekly_vsa"
+      ],
+      "limitations": [
+        "Daily Rrg",
+        "Weekly Rrg"
+      ]
+    },
+    {
+      "symbol": "QMOM",
+      "view": "Price 2.90% above daily MA18 and 4.61% below weekly MA18; risk‑on above daily and weekly pivots; VSA neutral on both timeframes; monthly good buy.",
+      "available_evidence": [
+        "daily_ma18",
+        "weekly_ma18",
+        "daily_pivot",
+        "weekly_pivot",
+        "daily_vsa",
+        "weekly_vsa"
+      ],
+      "limitations": [
+        "Daily Rrg",
+        "Weekly Rrg"
+      ]
+    },
+    {
+      "symbol": "SPHB",
+      "view": "Price 5.13% above daily MA18 and 3.89% below weekly MA18; risk‑on above pivots; VSA neutral; monthly good buy, annual risk‑on.",
+      "available_evidence": [
+        "daily_ma18",
+        "weekly_ma18",
+        "daily_pivot",
+        "weekly_pivot",
+        "daily_vsa",
+        "weekly_vsa"
+      ],
+      "limitations": [
+        "Daily Rrg",
+        "Weekly Rrg"
+      ]
+    },
+    {
+      "symbol": "USMV",
+      "view": "Price 1.04% above daily MA18 and 2.22% above weekly MA18; risk‑on above pivots; VSA daily shows no demand, weekly neutral; monthly better buy, annual risk‑on.",
+      "available_evidence": [
+        "daily_ma18",
+        "weekly_ma18",
+        "daily_pivot",
+        "weekly_pivot",
+        "daily_vsa",
+        "weekly_vsa"
+      ],
+      "limitations": [
+        "Daily Rrg",
+        "Weekly Rrg"
+      ]
+    },
+    {
+      "symbol": "VIG",
+      "view": "Price 0.31% above daily MA18 and 1.71% above weekly MA18; risk‑on above pivots; VSA neutral; monthly better buy, annual risk‑on.",
+      "available_evidence": [
+        "daily_ma18",
+        "weekly_ma18",
+        "daily_pivot",
+        "weekly_pivot",
+        "daily_vsa",
+        "weekly_vsa"
+      ],
+      "limitations": [
+        "Daily Rrg",
+        "Weekly Rrg"
+      ]
+    },
+    {
+      "symbol": "XSUS.TO",
+      "view": "Price 0.98% above daily MA18 and 0.83% below weekly MA18; risk‑on above pivots; VSA daily no demand, weekly neutral; monthly better buy, annual risk‑on.",
+      "available_evidence": [
+        "daily_ma18",
+        "weekly_ma18",
+        "daily_pivot",
+        "weekly_pivot",
+        "daily_vsa",
+        "weekly_vsa"
+      ],
+      "limitations": [
+        "Daily Rrg",
+        "Weekly Rrg"
+      ]
+    },
+    {
+      "symbol": "ZLU.TO",
+      "view": "Price 1.78% above daily MA18 and 6.21% above weekly MA18; risk‑on above pivots; VSA neutral; monthly good buy, annual risk‑on.",
+      "available_evidence": [
+        "daily_ma18",
+        "weekly_ma18",
+        "daily_pivot",
+        "weekly_pivot",
+        "daily_vsa",
+        "weekly_vsa"
+      ],
+      "limitations": [
+        "Daily Rrg",
+        "Weekly Rrg"
+      ]
+    },
+    {
+      "symbol": "UUP",
+      "view": "Price 1.46% above daily MA18 and 4.16% above weekly MA18; risk‑on above pivots; VSA neutral; monthly better buy, annual risk‑on.",
+      "available_evidence": [
+        "daily_ma18",
+        "weekly_ma18",
+        "daily_pivot",
+        "weekly_pivot",
+        "daily_vsa",
+        "weekly_vsa"
+      ],
+      "limitations": [
+        "Daily Rrg",
+        "Weekly Rrg"
+      ]
+    },
+    {
+      "symbol": "IHI",
+      "view": "Daily pivot signals a Good Buy between S1‑Pivot while price sits below the daily MA18; weekly MA18 is supportive and VSA is neutral.",
+      "available_evidence": [
+        "daily_ma18",
+        "weekly_ma18",
+        "daily_pivot",
+        "weekly_pivot",
+        "daily_vsa",
+        "weekly_vsa"
+      ],
+      "limitations": [
+        "Daily Rrg",
+        "Weekly Rrg"
+      ]
+    },
+    {
+      "symbol": "ITA",
+      "view": "Price is above both daily and weekly MA18s with Risk‑On pivot signals; VSA remains neutral.",
+      "available_evidence": [
+        "daily_ma18",
+        "weekly_ma18",
+        "daily_pivot",
+        "weekly_pivot",
+        "daily_vsa",
+        "weekly_vsa"
+      ],
+      "limitations": [
+        "Daily Rrg",
+        "Weekly Rrg"
+      ]
+    },
+    {
+      "symbol": "IYT",
+      "view": "Strong bullish bias: price above both MA18s, Risk‑On pivots above pivot, and neutral VSA.",
+      "available_evidence": [
+        "daily_ma18",
+        "weekly_ma18",
+        "daily_pivot",
+        "weekly_pivot",
+        "daily_vsa",
+        "weekly_vsa"
+      ],
+      "limitations": [
+        "Daily Rrg",
+        "Weekly Rrg"
+      ]
+    },
+    {
+      "symbol": "KIE",
+      "view": "Mixed MA18 positioning (below daily, above weekly) with a Good Buy daily pivot and Risk‑On weekly pivot; VSA neutral.",
+      "available_evidence": [
+        "daily_ma18",
+        "weekly_ma18",
+        "daily_pivot",
+        "weekly_pivot",
+        "daily_vsa",
+        "weekly_vsa"
+      ],
+      "limitations": [
+        "Daily Rrg",
+        "Weekly Rrg"
+      ]
+    },
+    {
+      "symbol": "PAVE",
+      "view": "Consistently above both MA18s, Risk‑On pivots, and neutral VSA suggest bullish momentum.",
+      "available_evidence": [
+        "daily_ma18",
+        "weekly_ma18",
+        "daily_pivot",
+        "weekly_pivot",
+        "daily_vsa",
+        "weekly_vsa"
+      ],
+      "limitations": [
+        "Daily Rrg",
+        "Weekly Rrg"
+      ]
+    },
+    {
+      "symbol": "PEJ",
+      "view": "Above MA18s with Risk‑On pivots, but VSA shows No Demand on both horizons, indicating weak buying pressure.",
+      "available_evidence": [
+        "daily_ma18",
+        "weekly_ma18",
+        "daily_pivot",
+        "weekly_pivot",
+        "daily_vsa",
+        "weekly_vsa"
+      ],
+      "limitations": [
+        "Daily Rrg",
+        "Weekly Rrg"
+      ]
+    },
+    {
+      "symbol": "SOXX",
+      "view": "Daily price above MA18 but weekly MA18 far below price; weekly pivot shows Better Buy range, VSA weekly shows Buying Pressure but daily neutral.",
+      "available_evidence": [
+        "daily_ma18",
+        "weekly_ma18",
+        "daily_pivot",
+        "weekly_pivot",
+        "daily_vsa",
+        "weekly_vsa"
+      ],
+      "limitations": [
+        "Daily Rrg",
+        "Weekly Rrg"
+      ]
+    },
+    {
+      "symbol": "XBI",
+      "view": "Above MA18s with Risk‑On pivots; daily VSA indicates No Demand, suggesting caution despite bullish technicals.",
+      "available_evidence": [
+        "daily_ma18",
+        "weekly_ma18",
+        "daily_pivot",
+        "weekly_pivot",
+        "daily_vsa",
+        "weekly_vsa"
+      ],
+      "limitations": [
+        "Daily Rrg",
+        "Weekly Rrg"
+      ]
+    },
+    {
+      "symbol": "XLB",
+      "view": "Price above both daily and weekly MA18, daily pivot above, monthly \"Good Buy\" and annual \"Risk On\"; VSA neutral.",
+      "available_evidence": [
+        "daily_ma18",
+        "weekly_ma18",
+        "daily_pivot",
+        "weekly_pivot",
+        "daily_vsa",
+        "weekly_vsa"
+      ],
+      "limitations": [
+        "Daily Rrg",
+        "Weekly Rrg"
+      ]
+    },
+    {
+      "symbol": "XLC",
+      "view": "Daily MA18 above, weekly MA18 below, daily VSA shows \"No Supply\" suggesting upward pressure; monthly \"Good Buy\" but annual \"Watch\".",
+      "available_evidence": [
+        "daily_ma18",
+        "weekly_ma18",
+        "daily_pivot",
+        "weekly_pivot",
+        "daily_vsa",
+        "weekly_vsa"
+      ],
+      "limitations": [
+        "Daily Rrg",
+        "Weekly Rrg"
+      ]
+    },
+    {
+      "symbol": "XLE",
+      "view": "Daily MA18 above, weekly MA18 below, daily pivot between S1‑Pivot, monthly \"Better Buy\"; VSA neutral.",
+      "available_evidence": [
+        "daily_ma18",
+        "weekly_ma18",
+        "daily_pivot",
+        "weekly_pivot",
+        "daily_vsa",
+        "weekly_vsa"
+      ],
+      "limitations": [
+        "Daily Rrg",
+        "Weekly Rrg"
+      ]
+    },
+    {
+      "symbol": "XLF",
+      "view": "Daily MA18 below, weekly MA18 above, daily pivot between S1‑Pivot, monthly \"Good Buy\"; VSA neutral.",
+      "available_evidence": [
+        "daily_ma18",
+        "weekly_ma18",
+        "daily_pivot",
+        "weekly_pivot",
+        "daily_vsa",
+        "weekly_vsa"
+      ],
+      "limitations": [
+        "Daily Rrg",
+        "Weekly Rrg"
+      ]
+    },
+    {
+      "symbol": "XLI",
+      "view": "Strongly above both daily and weekly MA18, daily pivot above, monthly \"Good Buy\"; VSA neutral.",
+      "available_evidence": [
+        "daily_ma18",
+        "weekly_ma18",
+        "daily_pivot",
+        "weekly_pivot",
+        "daily_vsa",
+        "weekly_vsa"
+      ],
+      "limitations": [
+        "Daily Rrg",
+        "Weekly Rrg"
+      ]
+    },
+    {
+      "symbol": "XLK",
+      "view": "Daily MA18 above but weekly MA18 well below, daily pivot above, monthly \"Good Buy\"; VSA neutral with weekly volume ratio >1.",
+      "available_evidence": [
+        "daily_ma18",
+        "weekly_ma18",
+        "daily_pivot",
+        "weekly_pivot",
+        "daily_vsa",
+        "weekly_vsa"
+      ],
+      "limitations": [
+        "Daily Rrg",
+        "Weekly Rrg"
+      ]
+    },
+    {
+      "symbol": "XLP",
+      "view": "Above both daily and weekly MA18, daily pivot above, monthly \"Good Buy\"; VSA neutral with weekly volume ratio >1.",
+      "available_evidence": [
+        "daily_ma18",
+        "weekly_ma18",
+        "daily_pivot",
+        "weekly_pivot",
+        "daily_vsa",
+        "weekly_vsa"
+      ],
+      "limitations": [
+        "Daily Rrg",
+        "Weekly Rrg"
+      ]
+    },
+    {
+      "symbol": "XLRE",
+      "view": "Above both daily and weekly MA18, daily pivot above, monthly \"Better Buy\"; VSA neutral.",
+      "available_evidence": [
+        "daily_ma18",
+        "weekly_ma18",
+        "daily_pivot",
+        "weekly_pivot",
+        "daily_vsa",
+        "weekly_vsa"
+      ],
+      "limitations": [
+        "Daily Rrg",
+        "Weekly Rrg"
+      ]
+    },
+    {
+      "symbol": "XLU",
+      "view": "Price sits comfortably above daily and weekly MA18 and above both pivots; VSA signals are neutral, supporting the monthly Good Buy outlook.",
+      "available_evidence": [
+        "daily_ma18",
+        "weekly_ma18",
+        "daily_pivot",
+        "weekly_pivot",
+        "daily_vsa",
+        "weekly_vsa"
+      ],
+      "limitations": [
+        "Daily Rrg",
+        "Weekly Rrg"
+      ]
+    },
+    {
+      "symbol": "XLV",
+      "view": "Daily price is slightly below its MA18 while weekly price is above; pivots are supportive and VSA is neutral, yielding a mixed short‑term bias.",
+      "available_evidence": [
+        "daily_ma18",
+        "weekly_ma18",
+        "daily_pivot",
+        "weekly_pivot",
+        "daily_vsa",
+        "weekly_vsa"
+      ],
+      "limitations": [
+        "Daily Rrg",
+        "Weekly Rrg"
+      ]
+    },
+    {
+      "symbol": "XLY",
+      "view": "Price is above both MA18s and pivots, but daily VSA shows No Demand, suggesting potential short‑term weakness despite overall bullish positioning.",
+      "available_evidence": [
+        "daily_ma18",
+        "weekly_ma18",
+        "daily_pivot",
+        "weekly_pivot",
+        "daily_vsa",
+        "weekly_vsa"
+      ],
+      "limitations": [
+        "Daily Rrg",
+        "Weekly Rrg"
+      ]
+    },
+    {
+      "symbol": "TQSM.TO",
+      "view": "Price is above daily MA18 and pivot, with strong Buying Pressure (VSA daily) and Upthrust (weekly VSA), reinforcing a bullish stance.",
+      "available_evidence": [
+        "daily_ma18",
+        "weekly_ma18",
+        "daily_pivot",
+        "weekly_pivot",
+        "daily_vsa",
+        "weekly_vsa"
+      ],
+      "limitations": [
+        "Daily Rrg",
+        "Weekly Rrg"
+      ]
+    },
+    {
+      "symbol": "XMC.TO",
+      "view": "Price comfortably above both MA18s and pivots; VSA is neutral, aligning with a Good Buy monthly signal.",
+      "available_evidence": [
+        "daily_ma18",
+        "weekly_ma18",
+        "daily_pivot",
+        "weekly_pivot",
+        "daily_vsa",
+        "weekly_vsa"
+      ],
+      "limitations": [
+        "Daily Rrg",
+        "Weekly Rrg"
+      ]
+    },
+    {
+      "symbol": "XSU.TO",
+      "view": "Daily price is above MA18 and pivot, but weekly price sits below its MA18, creating a mixed bias; VSA is neutral to No Demand weekly.",
+      "available_evidence": [
+        "daily_ma18",
+        "weekly_ma18",
+        "daily_pivot",
+        "weekly_pivot",
+        "daily_vsa",
+        "weekly_vsa"
+      ],
+      "limitations": [
+        "Daily Rrg",
+        "Weekly Rrg"
+      ]
+    },
+    {
+      "symbol": "AIPO",
+      "view": "Daily price is well above MA18 and pivot, yet weekly price is below its MA18; VSA remains neutral, leading to a cautious outlook.",
+      "available_evidence": [
+        "daily_ma18",
+        "weekly_ma18",
+        "daily_pivot",
+        "weekly_pivot",
+        "daily_vsa",
+        "weekly_vsa"
+      ],
+      "limitations": [
+        "Daily Rrg",
+        "Weekly Rrg"
+      ]
+    },
+    {
+      "symbol": "CIAI.TO",
+      "view": "Daily price sits above MA18 and pivot, but weekly price is below its MA18; VSA signals are neutral, suggesting limited upside momentum.",
+      "available_evidence": [
+        "daily_ma18",
+        "weekly_ma18",
+        "daily_pivot",
+        "weekly_pivot",
+        "daily_vsa",
+        "weekly_vsa"
+      ],
+      "limitations": [
+        "Daily Rrg",
+        "Weekly Rrg"
+      ]
+    },
+    {
+      "symbol": "CIBR.TO",
+      "view": "All available indicators are bullish: price above MA18, above pivot, and strong volume strength.",
+      "available_evidence": [
+        "daily_ma18",
+        "weekly_ma18",
+        "daily_pivot",
+        "weekly_pivot",
+        "daily_vsa",
+        "weekly_vsa"
+      ],
+      "limitations": [
+        "Daily Rrg",
+        "Weekly Rrg"
+      ]
+    },
+    {
+      "symbol": "DATA.TO",
+      "view": "Daily price above MA18 and pivot are bullish, but weekly MA18 is below and volume is neutral, yielding a mixed bias.",
+      "available_evidence": [
+        "daily_ma18",
+        "weekly_ma18",
+        "daily_pivot",
+        "weekly_pivot",
+        "daily_vsa",
+        "weekly_vsa"
+      ],
+      "limitations": [
+        "Daily Rrg",
+        "Weekly Rrg"
+      ]
+    },
+    {
+      "symbol": "HERO.TO",
+      "view": "Weekly MA18 and pivot are bullish, yet daily price sits just below MA18 and an upthrust VSA signal adds caution.",
+      "available_evidence": [
+        "daily_ma18",
+        "weekly_ma18",
+        "daily_pivot",
+        "weekly_pivot",
+        "daily_vsa",
+        "weekly_vsa"
+      ],
+      "limitations": [
+        "Daily Rrg",
+        "Weekly Rrg"
+      ]
+    },
+    {
+      "symbol": "RBOT.TO",
+      "view": "Daily price above MA18 and pivot are bullish, but weekly MA18 is below and stopping‑volume VSA suggests mixed outlook.",
+      "available_evidence": [
+        "daily_ma18",
+        "weekly_ma18",
+        "daily_pivot",
+        "weekly_pivot",
+        "daily_vsa",
+        "weekly_vsa"
+      ],
+      "limitations": [
+        "Daily Rrg",
+        "Weekly Rrg"
+      ]
+    },
+    {
+      "symbol": "TECH.TO",
+      "view": "Daily pivot signals a good buy despite price below MA18 and bearish VSA; weekly pivot remains Risk‑On.",
+      "available_evidence": [
+        "daily_ma18",
+        "weekly_ma18",
+        "daily_pivot",
+        "weekly_pivot",
+        "daily_vsa",
+        "weekly_vsa"
+      ],
+      "limitations": [
+        "Daily Rrg",
+        "Weekly Rrg"
+      ]
+    },
+    {
+      "symbol": "XDNA.TO",
+      "view": "Consistently bullish across MA18, pivots, and neutral VSA, indicating strong upside potential.",
+      "available_evidence": [
+        "daily_ma18",
+        "weekly_ma18",
+        "daily_pivot",
+        "weekly_pivot",
+        "daily_vsa",
+        "weekly_vsa"
+      ],
+      "limitations": [
+        "Daily Rrg",
+        "Weekly Rrg"
+      ]
+    },
+    {
+      "symbol": "XEXP.TO",
+      "view": "Price above MA18 and pivots are bullish; daily VSA unavailable and weekly VSA neutral, overall bullish with a data gap.",
+      "available_evidence": [
+        "daily_ma18",
+        "weekly_ma18",
+        "daily_pivot",
+        "weekly_pivot",
+        "weekly_vsa"
+      ],
+      "limitations": [
+        "Daily Rrg",
+        "Weekly Rrg",
+        "Daily Vsa"
+      ]
+    },
+    {
+      "symbol": "ZJG.TO",
+      "view": "Weekly MA18 below and bearish VSA signals (upthrust, no demand) contrast with price above pivot, creating a mixed‑to‑bearish bias.",
+      "available_evidence": [
+        "daily_ma18",
+        "weekly_ma18",
+        "daily_pivot",
+        "weekly_pivot",
+        "daily_vsa",
+        "weekly_vsa"
+      ],
+      "limitations": [
+        "Daily Rrg",
+        "Weekly Rrg"
+      ]
     }
   ],
   "opportunity_radar": [],
   "daily_picks": [
+    {
+      "symbol": "CIBR.TO",
+      "group": "US Markets",
+      "region": "United States",
+      "timeframe": "daily",
+      "evidence_score": 3,
+      "available_dimensions": 3,
+      "dimensions": {
+        "trend": 1,
+        "technical_signal": 1,
+        "volume_spread": 1
+      },
+      "evidence": [
+        "Daily MA18: Above MA18",
+        "Daily signal: Risk On",
+        "Daily VSA: Strength Coming In"
+      ],
+      "limitations": [
+        "daily price RRG unavailable"
+      ],
+      "standout": false,
+      "adverse_alignment": false
+    },
     {
       "symbol": "HDFCBSE500.NS",
       "group": "India Markets",
@@ -4504,6 +9021,29 @@
         "Daily MA18: Above MA18",
         "Daily signal: Risk On",
         "Daily VSA: No Supply"
+      ],
+      "limitations": [
+        "daily price RRG unavailable"
+      ],
+      "standout": false,
+      "adverse_alignment": false
+    },
+    {
+      "symbol": "JGRO.TO",
+      "group": "US Markets",
+      "region": "United States",
+      "timeframe": "daily",
+      "evidence_score": 3,
+      "available_dimensions": 3,
+      "dimensions": {
+        "trend": 1,
+        "technical_signal": 1,
+        "volume_spread": 1
+      },
+      "evidence": [
+        "Daily MA18: Above MA18",
+        "Daily signal: Risk On",
+        "Daily VSA: Strength Coming In"
       ],
       "limitations": [
         "daily price RRG unavailable"
@@ -4581,6 +9121,75 @@
       "adverse_alignment": false
     },
     {
+      "symbol": "RBOT.TO",
+      "group": "US Markets",
+      "region": "United States",
+      "timeframe": "daily",
+      "evidence_score": 3,
+      "available_dimensions": 3,
+      "dimensions": {
+        "trend": 1,
+        "technical_signal": 1,
+        "volume_spread": 1
+      },
+      "evidence": [
+        "Daily MA18: Above MA18",
+        "Daily signal: Risk On",
+        "Daily VSA: Stopping Volume"
+      ],
+      "limitations": [
+        "daily price RRG unavailable"
+      ],
+      "standout": false,
+      "adverse_alignment": false
+    },
+    {
+      "symbol": "TQSM.TO",
+      "group": "US Markets",
+      "region": "United States",
+      "timeframe": "daily",
+      "evidence_score": 3,
+      "available_dimensions": 3,
+      "dimensions": {
+        "trend": 1,
+        "technical_signal": 1,
+        "volume_spread": 1
+      },
+      "evidence": [
+        "Daily MA18: Above MA18",
+        "Daily signal: Risk On",
+        "Daily VSA: Buying Pressure"
+      ],
+      "limitations": [
+        "daily price RRG unavailable"
+      ],
+      "standout": false,
+      "adverse_alignment": false
+    },
+    {
+      "symbol": "XLC",
+      "group": "US Markets",
+      "region": "United States",
+      "timeframe": "daily",
+      "evidence_score": 3,
+      "available_dimensions": 3,
+      "dimensions": {
+        "trend": 1,
+        "technical_signal": 1,
+        "volume_spread": 1
+      },
+      "evidence": [
+        "Daily MA18: Above MA18",
+        "Daily signal: Risk On",
+        "Daily VSA: No Supply"
+      ],
+      "limitations": [
+        "daily price RRG unavailable"
+      ],
+      "standout": false,
+      "adverse_alignment": false
+    },
+    {
       "symbol": "^CNXMNC",
       "group": "India Markets",
       "region": "India",
@@ -4604,9 +9213,55 @@
       "adverse_alignment": false
     },
     {
+      "symbol": "AIPO",
+      "group": "US Markets",
+      "region": "United States",
+      "timeframe": "daily",
+      "evidence_score": 2,
+      "available_dimensions": 3,
+      "dimensions": {
+        "trend": 1,
+        "technical_signal": 1,
+        "volume_spread": 0
+      },
+      "evidence": [
+        "Daily MA18: Above MA18",
+        "Daily signal: Risk On",
+        "Daily VSA: Neutral"
+      ],
+      "limitations": [
+        "daily price RRG unavailable"
+      ],
+      "standout": false,
+      "adverse_alignment": false
+    },
+    {
       "symbol": "ALPHA.NS",
       "group": "India Markets",
       "region": "India",
+      "timeframe": "daily",
+      "evidence_score": 2,
+      "available_dimensions": 3,
+      "dimensions": {
+        "trend": 1,
+        "technical_signal": 1,
+        "volume_spread": 0
+      },
+      "evidence": [
+        "Daily MA18: Above MA18",
+        "Daily signal: Risk On",
+        "Daily VSA: Neutral"
+      ],
+      "limitations": [
+        "daily price RRG unavailable"
+      ],
+      "standout": false,
+      "adverse_alignment": false
+    },
+    {
+      "symbol": "CIAI.TO",
+      "group": "US Markets",
+      "region": "United States",
       "timeframe": "daily",
       "evidence_score": 2,
       "available_dimensions": 3,
@@ -4650,9 +9305,55 @@
       "adverse_alignment": false
     },
     {
+      "symbol": "COWZ",
+      "group": "US Markets",
+      "region": "United States",
+      "timeframe": "daily",
+      "evidence_score": 2,
+      "available_dimensions": 3,
+      "dimensions": {
+        "trend": 1,
+        "technical_signal": 1,
+        "volume_spread": 0
+      },
+      "evidence": [
+        "Daily MA18: Above MA18",
+        "Daily signal: Risk On",
+        "Daily VSA: Neutral"
+      ],
+      "limitations": [
+        "daily price RRG unavailable"
+      ],
+      "standout": false,
+      "adverse_alignment": false
+    },
+    {
       "symbol": "CPSEETF.NS",
       "group": "India Markets",
       "region": "India",
+      "timeframe": "daily",
+      "evidence_score": 2,
+      "available_dimensions": 3,
+      "dimensions": {
+        "trend": 1,
+        "technical_signal": 1,
+        "volume_spread": 0
+      },
+      "evidence": [
+        "Daily MA18: Above MA18",
+        "Daily signal: Risk On",
+        "Daily VSA: Neutral"
+      ],
+      "limitations": [
+        "daily price RRG unavailable"
+      ],
+      "standout": false,
+      "adverse_alignment": false
+    },
+    {
+      "symbol": "DATA.TO",
+      "group": "US Markets",
+      "region": "United States",
       "timeframe": "daily",
       "evidence_score": 2,
       "available_dimensions": 3,
@@ -4699,6 +9400,52 @@
       "symbol": "ESG.NS",
       "group": "India Markets",
       "region": "India",
+      "timeframe": "daily",
+      "evidence_score": 2,
+      "available_dimensions": 3,
+      "dimensions": {
+        "trend": 1,
+        "technical_signal": 1,
+        "volume_spread": 0
+      },
+      "evidence": [
+        "Daily MA18: Above MA18",
+        "Daily signal: Risk On",
+        "Daily VSA: Neutral"
+      ],
+      "limitations": [
+        "daily price RRG unavailable"
+      ],
+      "standout": false,
+      "adverse_alignment": false
+    },
+    {
+      "symbol": "FCUQ.TO",
+      "group": "US Markets",
+      "region": "United States",
+      "timeframe": "daily",
+      "evidence_score": 2,
+      "available_dimensions": 3,
+      "dimensions": {
+        "trend": 1,
+        "technical_signal": 1,
+        "volume_spread": 0
+      },
+      "evidence": [
+        "Daily MA18: Above MA18",
+        "Daily signal: Risk On",
+        "Daily VSA: Neutral"
+      ],
+      "limitations": [
+        "daily price RRG unavailable"
+      ],
+      "standout": false,
+      "adverse_alignment": false
+    },
+    {
+      "symbol": "FCUV.TO",
+      "group": "US Markets",
+      "region": "United States",
       "timeframe": "daily",
       "evidence_score": 2,
       "available_dimensions": 3,
@@ -4768,6 +9515,52 @@
       "symbol": "HDFCSML250.NS",
       "group": "India Markets",
       "region": "India",
+      "timeframe": "daily",
+      "evidence_score": 2,
+      "available_dimensions": 3,
+      "dimensions": {
+        "trend": 1,
+        "technical_signal": 1,
+        "volume_spread": 0
+      },
+      "evidence": [
+        "Daily MA18: Above MA18",
+        "Daily signal: Risk On",
+        "Daily VSA: Neutral"
+      ],
+      "limitations": [
+        "daily price RRG unavailable"
+      ],
+      "standout": false,
+      "adverse_alignment": false
+    },
+    {
+      "symbol": "ITA",
+      "group": "US Markets",
+      "region": "United States",
+      "timeframe": "daily",
+      "evidence_score": 2,
+      "available_dimensions": 3,
+      "dimensions": {
+        "trend": 1,
+        "technical_signal": 1,
+        "volume_spread": 0
+      },
+      "evidence": [
+        "Daily MA18: Above MA18",
+        "Daily signal: Risk On",
+        "Daily VSA: Neutral"
+      ],
+      "limitations": [
+        "daily price RRG unavailable"
+      ],
+      "standout": false,
+      "adverse_alignment": false
+    },
+    {
+      "symbol": "IYT",
+      "group": "US Markets",
+      "region": "United States",
       "timeframe": "daily",
       "evidence_score": 2,
       "available_dimensions": 3,
@@ -4949,9 +9742,469 @@
       "adverse_alignment": false
     },
     {
+      "symbol": "PAVE",
+      "group": "US Markets",
+      "region": "United States",
+      "timeframe": "daily",
+      "evidence_score": 2,
+      "available_dimensions": 3,
+      "dimensions": {
+        "trend": 1,
+        "technical_signal": 1,
+        "volume_spread": 0
+      },
+      "evidence": [
+        "Daily MA18: Above MA18",
+        "Daily signal: Risk On",
+        "Daily VSA: Neutral"
+      ],
+      "limitations": [
+        "daily price RRG unavailable"
+      ],
+      "standout": false,
+      "adverse_alignment": false
+    },
+    {
       "symbol": "PHARMABEES.NS",
       "group": "India Markets",
       "region": "India",
+      "timeframe": "daily",
+      "evidence_score": 2,
+      "available_dimensions": 3,
+      "dimensions": {
+        "trend": 1,
+        "technical_signal": 1,
+        "volume_spread": 0
+      },
+      "evidence": [
+        "Daily MA18: Above MA18",
+        "Daily signal: Risk On",
+        "Daily VSA: Neutral"
+      ],
+      "limitations": [
+        "daily price RRG unavailable"
+      ],
+      "standout": false,
+      "adverse_alignment": false
+    },
+    {
+      "symbol": "QMOM",
+      "group": "US Markets",
+      "region": "United States",
+      "timeframe": "daily",
+      "evidence_score": 2,
+      "available_dimensions": 3,
+      "dimensions": {
+        "trend": 1,
+        "technical_signal": 1,
+        "volume_spread": 0
+      },
+      "evidence": [
+        "Daily MA18: Above MA18",
+        "Daily signal: Risk On",
+        "Daily VSA: Neutral"
+      ],
+      "limitations": [
+        "daily price RRG unavailable"
+      ],
+      "standout": false,
+      "adverse_alignment": false
+    },
+    {
+      "symbol": "SOXX",
+      "group": "US Markets",
+      "region": "United States",
+      "timeframe": "daily",
+      "evidence_score": 2,
+      "available_dimensions": 3,
+      "dimensions": {
+        "trend": 1,
+        "technical_signal": 1,
+        "volume_spread": 0
+      },
+      "evidence": [
+        "Daily MA18: Above MA18",
+        "Daily signal: Risk On",
+        "Daily VSA: Neutral"
+      ],
+      "limitations": [
+        "daily price RRG unavailable"
+      ],
+      "standout": false,
+      "adverse_alignment": false
+    },
+    {
+      "symbol": "SPHB",
+      "group": "US Markets",
+      "region": "United States",
+      "timeframe": "daily",
+      "evidence_score": 2,
+      "available_dimensions": 3,
+      "dimensions": {
+        "trend": 1,
+        "technical_signal": 1,
+        "volume_spread": 0
+      },
+      "evidence": [
+        "Daily MA18: Above MA18",
+        "Daily signal: Risk On",
+        "Daily VSA: Neutral"
+      ],
+      "limitations": [
+        "daily price RRG unavailable"
+      ],
+      "standout": false,
+      "adverse_alignment": false
+    },
+    {
+      "symbol": "UUP",
+      "group": "US Markets",
+      "region": "United States",
+      "timeframe": "daily",
+      "evidence_score": 2,
+      "available_dimensions": 3,
+      "dimensions": {
+        "trend": 1,
+        "technical_signal": 1,
+        "volume_spread": 0
+      },
+      "evidence": [
+        "Daily MA18: Above MA18",
+        "Daily signal: Risk On",
+        "Daily VSA: Neutral"
+      ],
+      "limitations": [
+        "daily price RRG unavailable"
+      ],
+      "standout": false,
+      "adverse_alignment": false
+    },
+    {
+      "symbol": "VIG",
+      "group": "US Markets",
+      "region": "United States",
+      "timeframe": "daily",
+      "evidence_score": 2,
+      "available_dimensions": 3,
+      "dimensions": {
+        "trend": 1,
+        "technical_signal": 1,
+        "volume_spread": 0
+      },
+      "evidence": [
+        "Daily MA18: Above MA18",
+        "Daily signal: Risk On",
+        "Daily VSA: Neutral"
+      ],
+      "limitations": [
+        "daily price RRG unavailable"
+      ],
+      "standout": false,
+      "adverse_alignment": false
+    },
+    {
+      "symbol": "XDNA.TO",
+      "group": "US Markets",
+      "region": "United States",
+      "timeframe": "daily",
+      "evidence_score": 2,
+      "available_dimensions": 3,
+      "dimensions": {
+        "trend": 1,
+        "technical_signal": 1,
+        "volume_spread": 0
+      },
+      "evidence": [
+        "Daily MA18: Above MA18",
+        "Daily signal: Risk On",
+        "Daily VSA: Neutral"
+      ],
+      "limitations": [
+        "daily price RRG unavailable"
+      ],
+      "standout": false,
+      "adverse_alignment": false
+    },
+    {
+      "symbol": "XEXP.TO",
+      "group": "US Markets",
+      "region": "United States",
+      "timeframe": "daily",
+      "evidence_score": 2,
+      "available_dimensions": 3,
+      "dimensions": {
+        "trend": 1,
+        "technical_signal": 1,
+        "volume_spread": 0
+      },
+      "evidence": [
+        "Daily MA18: Above MA18",
+        "Daily signal: Risk On",
+        "Daily VSA: Unavailable"
+      ],
+      "limitations": [
+        "daily price RRG unavailable"
+      ],
+      "standout": false,
+      "adverse_alignment": false
+    },
+    {
+      "symbol": "XLB",
+      "group": "US Markets",
+      "region": "United States",
+      "timeframe": "daily",
+      "evidence_score": 2,
+      "available_dimensions": 3,
+      "dimensions": {
+        "trend": 1,
+        "technical_signal": 1,
+        "volume_spread": 0
+      },
+      "evidence": [
+        "Daily MA18: Above MA18",
+        "Daily signal: Risk On",
+        "Daily VSA: Neutral"
+      ],
+      "limitations": [
+        "daily price RRG unavailable"
+      ],
+      "standout": false,
+      "adverse_alignment": false
+    },
+    {
+      "symbol": "XLE",
+      "group": "US Markets",
+      "region": "United States",
+      "timeframe": "daily",
+      "evidence_score": 2,
+      "available_dimensions": 3,
+      "dimensions": {
+        "trend": 1,
+        "technical_signal": 1,
+        "volume_spread": 0
+      },
+      "evidence": [
+        "Daily MA18: Above MA18",
+        "Daily signal: Good Buy",
+        "Daily VSA: Neutral"
+      ],
+      "limitations": [
+        "daily price RRG unavailable"
+      ],
+      "standout": false,
+      "adverse_alignment": false
+    },
+    {
+      "symbol": "XLI",
+      "group": "US Markets",
+      "region": "United States",
+      "timeframe": "daily",
+      "evidence_score": 2,
+      "available_dimensions": 3,
+      "dimensions": {
+        "trend": 1,
+        "technical_signal": 1,
+        "volume_spread": 0
+      },
+      "evidence": [
+        "Daily MA18: Above MA18",
+        "Daily signal: Risk On",
+        "Daily VSA: Neutral"
+      ],
+      "limitations": [
+        "daily price RRG unavailable"
+      ],
+      "standout": false,
+      "adverse_alignment": false
+    },
+    {
+      "symbol": "XLK",
+      "group": "US Markets",
+      "region": "United States",
+      "timeframe": "daily",
+      "evidence_score": 2,
+      "available_dimensions": 3,
+      "dimensions": {
+        "trend": 1,
+        "technical_signal": 1,
+        "volume_spread": 0
+      },
+      "evidence": [
+        "Daily MA18: Above MA18",
+        "Daily signal: Risk On",
+        "Daily VSA: Neutral"
+      ],
+      "limitations": [
+        "daily price RRG unavailable"
+      ],
+      "standout": false,
+      "adverse_alignment": false
+    },
+    {
+      "symbol": "XLP",
+      "group": "US Markets",
+      "region": "United States",
+      "timeframe": "daily",
+      "evidence_score": 2,
+      "available_dimensions": 3,
+      "dimensions": {
+        "trend": 1,
+        "technical_signal": 1,
+        "volume_spread": 0
+      },
+      "evidence": [
+        "Daily MA18: Above MA18",
+        "Daily signal: Risk On",
+        "Daily VSA: Neutral"
+      ],
+      "limitations": [
+        "daily price RRG unavailable"
+      ],
+      "standout": false,
+      "adverse_alignment": false
+    },
+    {
+      "symbol": "XLRE",
+      "group": "US Markets",
+      "region": "United States",
+      "timeframe": "daily",
+      "evidence_score": 2,
+      "available_dimensions": 3,
+      "dimensions": {
+        "trend": 1,
+        "technical_signal": 1,
+        "volume_spread": 0
+      },
+      "evidence": [
+        "Daily MA18: Above MA18",
+        "Daily signal: Risk On",
+        "Daily VSA: Neutral"
+      ],
+      "limitations": [
+        "daily price RRG unavailable"
+      ],
+      "standout": false,
+      "adverse_alignment": false
+    },
+    {
+      "symbol": "XLU",
+      "group": "US Markets",
+      "region": "United States",
+      "timeframe": "daily",
+      "evidence_score": 2,
+      "available_dimensions": 3,
+      "dimensions": {
+        "trend": 1,
+        "technical_signal": 1,
+        "volume_spread": 0
+      },
+      "evidence": [
+        "Daily MA18: Above MA18",
+        "Daily signal: Risk On",
+        "Daily VSA: Neutral"
+      ],
+      "limitations": [
+        "daily price RRG unavailable"
+      ],
+      "standout": false,
+      "adverse_alignment": false
+    },
+    {
+      "symbol": "XMC.TO",
+      "group": "US Markets",
+      "region": "United States",
+      "timeframe": "daily",
+      "evidence_score": 2,
+      "available_dimensions": 3,
+      "dimensions": {
+        "trend": 1,
+        "technical_signal": 1,
+        "volume_spread": 0
+      },
+      "evidence": [
+        "Daily MA18: Above MA18",
+        "Daily signal: Risk On",
+        "Daily VSA: Neutral"
+      ],
+      "limitations": [
+        "daily price RRG unavailable"
+      ],
+      "standout": false,
+      "adverse_alignment": false
+    },
+    {
+      "symbol": "XQQ.TO",
+      "group": "US Markets",
+      "region": "United States",
+      "timeframe": "daily",
+      "evidence_score": 2,
+      "available_dimensions": 3,
+      "dimensions": {
+        "trend": 1,
+        "technical_signal": 1,
+        "volume_spread": 0
+      },
+      "evidence": [
+        "Daily MA18: Above MA18",
+        "Daily signal: Risk On",
+        "Daily VSA: Neutral"
+      ],
+      "limitations": [
+        "daily price RRG unavailable"
+      ],
+      "standout": false,
+      "adverse_alignment": false
+    },
+    {
+      "symbol": "XSU.TO",
+      "group": "US Markets",
+      "region": "United States",
+      "timeframe": "daily",
+      "evidence_score": 2,
+      "available_dimensions": 3,
+      "dimensions": {
+        "trend": 1,
+        "technical_signal": 1,
+        "volume_spread": 0
+      },
+      "evidence": [
+        "Daily MA18: Above MA18",
+        "Daily signal: Risk On",
+        "Daily VSA: Neutral"
+      ],
+      "limitations": [
+        "daily price RRG unavailable"
+      ],
+      "standout": false,
+      "adverse_alignment": false
+    },
+    {
+      "symbol": "XUU.TO",
+      "group": "US Markets",
+      "region": "United States",
+      "timeframe": "daily",
+      "evidence_score": 2,
+      "available_dimensions": 3,
+      "dimensions": {
+        "trend": 1,
+        "technical_signal": 1,
+        "volume_spread": 0
+      },
+      "evidence": [
+        "Daily MA18: Above MA18",
+        "Daily signal: Risk On",
+        "Daily VSA: Neutral"
+      ],
+      "limitations": [
+        "daily price RRG unavailable"
+      ],
+      "standout": false,
+      "adverse_alignment": false
+    },
+    {
+      "symbol": "ZLU.TO",
+      "group": "US Markets",
+      "region": "United States",
       "timeframe": "daily",
       "evidence_score": 2,
       "available_dimensions": 3,
@@ -5135,6 +10388,29 @@
   ],
   "weekly_picks": [
     {
+      "symbol": "CIBR.TO",
+      "group": "US Markets",
+      "region": "United States",
+      "timeframe": "weekly",
+      "evidence_score": 3,
+      "available_dimensions": 3,
+      "dimensions": {
+        "trend": 1,
+        "technical_signal": 1,
+        "volume_spread": 1
+      },
+      "evidence": [
+        "Weekly MA18: Above MA18",
+        "Weekly signal: Risk On",
+        "Weekly VSA: Strength Coming In"
+      ],
+      "limitations": [
+        "weekly price RRG unavailable"
+      ],
+      "standout": false,
+      "adverse_alignment": false
+    },
+    {
       "symbol": "GROWWDEFNC.NS",
       "group": "India Markets",
       "region": "India",
@@ -5296,6 +10572,29 @@
       "adverse_alignment": false
     },
     {
+      "symbol": "EQL.TO",
+      "group": "US Markets",
+      "region": "United States",
+      "timeframe": "weekly",
+      "evidence_score": 2,
+      "available_dimensions": 3,
+      "dimensions": {
+        "trend": 1,
+        "technical_signal": 1,
+        "volume_spread": 0
+      },
+      "evidence": [
+        "Weekly MA18: Above MA18",
+        "Weekly signal: Better Buy",
+        "Weekly VSA: Neutral"
+      ],
+      "limitations": [
+        "weekly price RRG unavailable"
+      ],
+      "standout": false,
+      "adverse_alignment": false
+    },
+    {
       "symbol": "ESG.NS",
       "group": "India Markets",
       "region": "India",
@@ -5365,9 +10664,55 @@
       "adverse_alignment": false
     },
     {
+      "symbol": "HERO.TO",
+      "group": "US Markets",
+      "region": "United States",
+      "timeframe": "weekly",
+      "evidence_score": 2,
+      "available_dimensions": 3,
+      "dimensions": {
+        "trend": 1,
+        "technical_signal": 1,
+        "volume_spread": 0
+      },
+      "evidence": [
+        "Weekly MA18: Above MA18",
+        "Weekly signal: Better Buy",
+        "Weekly VSA: Neutral"
+      ],
+      "limitations": [
+        "weekly price RRG unavailable"
+      ],
+      "standout": false,
+      "adverse_alignment": false
+    },
+    {
       "symbol": "ICICIB22.NS",
       "group": "India Markets",
       "region": "India",
+      "timeframe": "weekly",
+      "evidence_score": 2,
+      "available_dimensions": 3,
+      "dimensions": {
+        "trend": 1,
+        "technical_signal": 1,
+        "volume_spread": 0
+      },
+      "evidence": [
+        "Weekly MA18: Above MA18",
+        "Weekly signal: Good Buy",
+        "Weekly VSA: Neutral"
+      ],
+      "limitations": [
+        "weekly price RRG unavailable"
+      ],
+      "standout": false,
+      "adverse_alignment": false
+    },
+    {
+      "symbol": "IHI",
+      "group": "US Markets",
+      "region": "United States",
       "timeframe": "weekly",
       "evidence_score": 2,
       "available_dimensions": 3,
@@ -5411,6 +10756,52 @@
       "adverse_alignment": false
     },
     {
+      "symbol": "ITA",
+      "group": "US Markets",
+      "region": "United States",
+      "timeframe": "weekly",
+      "evidence_score": 2,
+      "available_dimensions": 3,
+      "dimensions": {
+        "trend": 1,
+        "technical_signal": 1,
+        "volume_spread": 0
+      },
+      "evidence": [
+        "Weekly MA18: Above MA18",
+        "Weekly signal: Risk On",
+        "Weekly VSA: Neutral"
+      ],
+      "limitations": [
+        "weekly price RRG unavailable"
+      ],
+      "standout": false,
+      "adverse_alignment": false
+    },
+    {
+      "symbol": "IYT",
+      "group": "US Markets",
+      "region": "United States",
+      "timeframe": "weekly",
+      "evidence_score": 2,
+      "available_dimensions": 3,
+      "dimensions": {
+        "trend": 1,
+        "technical_signal": 1,
+        "volume_spread": 0
+      },
+      "evidence": [
+        "Weekly MA18: Above MA18",
+        "Weekly signal: Good Buy",
+        "Weekly VSA: Neutral"
+      ],
+      "limitations": [
+        "weekly price RRG unavailable"
+      ],
+      "standout": false,
+      "adverse_alignment": false
+    },
+    {
       "symbol": "JUNIORBEES.NS",
       "group": "India Markets",
       "region": "India",
@@ -5425,6 +10816,29 @@
       "evidence": [
         "Weekly MA18: Above MA18",
         "Weekly signal: Better Buy",
+        "Weekly VSA: Neutral"
+      ],
+      "limitations": [
+        "weekly price RRG unavailable"
+      ],
+      "standout": false,
+      "adverse_alignment": false
+    },
+    {
+      "symbol": "KIE",
+      "group": "US Markets",
+      "region": "United States",
+      "timeframe": "weekly",
+      "evidence_score": 2,
+      "available_dimensions": 3,
+      "dimensions": {
+        "trend": 1,
+        "technical_signal": 1,
+        "volume_spread": 0
+      },
+      "evidence": [
+        "Weekly MA18: Above MA18",
+        "Weekly signal: Good Buy",
         "Weekly VSA: Neutral"
       ],
       "limitations": [
@@ -5595,6 +11009,29 @@
       "adverse_alignment": false
     },
     {
+      "symbol": "PAVE",
+      "group": "US Markets",
+      "region": "United States",
+      "timeframe": "weekly",
+      "evidence_score": 2,
+      "available_dimensions": 3,
+      "dimensions": {
+        "trend": 1,
+        "technical_signal": 1,
+        "volume_spread": 0
+      },
+      "evidence": [
+        "Weekly MA18: Above MA18",
+        "Weekly signal: Good Buy",
+        "Weekly VSA: Neutral"
+      ],
+      "limitations": [
+        "weekly price RRG unavailable"
+      ],
+      "standout": false,
+      "adverse_alignment": false
+    },
+    {
       "symbol": "PHARMABEES.NS",
       "group": "India Markets",
       "region": "India",
@@ -5621,6 +11058,374 @@
       "symbol": "TNIDETF.NS",
       "group": "India Markets",
       "region": "India",
+      "timeframe": "weekly",
+      "evidence_score": 2,
+      "available_dimensions": 3,
+      "dimensions": {
+        "trend": 1,
+        "technical_signal": 1,
+        "volume_spread": 0
+      },
+      "evidence": [
+        "Weekly MA18: Above MA18",
+        "Weekly signal: Good Buy",
+        "Weekly VSA: Neutral"
+      ],
+      "limitations": [
+        "weekly price RRG unavailable"
+      ],
+      "standout": false,
+      "adverse_alignment": false
+    },
+    {
+      "symbol": "USMV",
+      "group": "US Markets",
+      "region": "United States",
+      "timeframe": "weekly",
+      "evidence_score": 2,
+      "available_dimensions": 3,
+      "dimensions": {
+        "trend": 1,
+        "technical_signal": 1,
+        "volume_spread": 0
+      },
+      "evidence": [
+        "Weekly MA18: Above MA18",
+        "Weekly signal: Better Buy",
+        "Weekly VSA: Neutral"
+      ],
+      "limitations": [
+        "weekly price RRG unavailable"
+      ],
+      "standout": false,
+      "adverse_alignment": false
+    },
+    {
+      "symbol": "UUP",
+      "group": "US Markets",
+      "region": "United States",
+      "timeframe": "weekly",
+      "evidence_score": 2,
+      "available_dimensions": 3,
+      "dimensions": {
+        "trend": 1,
+        "technical_signal": 1,
+        "volume_spread": 0
+      },
+      "evidence": [
+        "Weekly MA18: Above MA18",
+        "Weekly signal: Better Buy",
+        "Weekly VSA: Neutral"
+      ],
+      "limitations": [
+        "weekly price RRG unavailable"
+      ],
+      "standout": false,
+      "adverse_alignment": false
+    },
+    {
+      "symbol": "VIG",
+      "group": "US Markets",
+      "region": "United States",
+      "timeframe": "weekly",
+      "evidence_score": 2,
+      "available_dimensions": 3,
+      "dimensions": {
+        "trend": 1,
+        "technical_signal": 1,
+        "volume_spread": 0
+      },
+      "evidence": [
+        "Weekly MA18: Above MA18",
+        "Weekly signal: Better Buy",
+        "Weekly VSA: Neutral"
+      ],
+      "limitations": [
+        "weekly price RRG unavailable"
+      ],
+      "standout": false,
+      "adverse_alignment": false
+    },
+    {
+      "symbol": "XBI",
+      "group": "US Markets",
+      "region": "United States",
+      "timeframe": "weekly",
+      "evidence_score": 2,
+      "available_dimensions": 3,
+      "dimensions": {
+        "trend": 1,
+        "technical_signal": 1,
+        "volume_spread": 0
+      },
+      "evidence": [
+        "Weekly MA18: Above MA18",
+        "Weekly signal: Risk On",
+        "Weekly VSA: Neutral"
+      ],
+      "limitations": [
+        "weekly price RRG unavailable"
+      ],
+      "standout": false,
+      "adverse_alignment": false
+    },
+    {
+      "symbol": "XDNA.TO",
+      "group": "US Markets",
+      "region": "United States",
+      "timeframe": "weekly",
+      "evidence_score": 2,
+      "available_dimensions": 3,
+      "dimensions": {
+        "trend": 1,
+        "technical_signal": 1,
+        "volume_spread": 0
+      },
+      "evidence": [
+        "Weekly MA18: Above MA18",
+        "Weekly signal: Good Buy",
+        "Weekly VSA: Neutral"
+      ],
+      "limitations": [
+        "weekly price RRG unavailable"
+      ],
+      "standout": false,
+      "adverse_alignment": false
+    },
+    {
+      "symbol": "XEXP.TO",
+      "group": "US Markets",
+      "region": "United States",
+      "timeframe": "weekly",
+      "evidence_score": 2,
+      "available_dimensions": 3,
+      "dimensions": {
+        "trend": 1,
+        "technical_signal": 1,
+        "volume_spread": 0
+      },
+      "evidence": [
+        "Weekly MA18: Above MA18",
+        "Weekly signal: Good Buy",
+        "Weekly VSA: Neutral"
+      ],
+      "limitations": [
+        "weekly price RRG unavailable"
+      ],
+      "standout": false,
+      "adverse_alignment": false
+    },
+    {
+      "symbol": "XLB",
+      "group": "US Markets",
+      "region": "United States",
+      "timeframe": "weekly",
+      "evidence_score": 2,
+      "available_dimensions": 3,
+      "dimensions": {
+        "trend": 1,
+        "technical_signal": 1,
+        "volume_spread": 0
+      },
+      "evidence": [
+        "Weekly MA18: Above MA18",
+        "Weekly signal: Good Buy",
+        "Weekly VSA: Neutral"
+      ],
+      "limitations": [
+        "weekly price RRG unavailable"
+      ],
+      "standout": false,
+      "adverse_alignment": false
+    },
+    {
+      "symbol": "XLF",
+      "group": "US Markets",
+      "region": "United States",
+      "timeframe": "weekly",
+      "evidence_score": 2,
+      "available_dimensions": 3,
+      "dimensions": {
+        "trend": 1,
+        "technical_signal": 1,
+        "volume_spread": 0
+      },
+      "evidence": [
+        "Weekly MA18: Above MA18",
+        "Weekly signal: Good Buy",
+        "Weekly VSA: Neutral"
+      ],
+      "limitations": [
+        "weekly price RRG unavailable"
+      ],
+      "standout": false,
+      "adverse_alignment": false
+    },
+    {
+      "symbol": "XLI",
+      "group": "US Markets",
+      "region": "United States",
+      "timeframe": "weekly",
+      "evidence_score": 2,
+      "available_dimensions": 3,
+      "dimensions": {
+        "trend": 1,
+        "technical_signal": 1,
+        "volume_spread": 0
+      },
+      "evidence": [
+        "Weekly MA18: Above MA18",
+        "Weekly signal: Good Buy",
+        "Weekly VSA: Neutral"
+      ],
+      "limitations": [
+        "weekly price RRG unavailable"
+      ],
+      "standout": false,
+      "adverse_alignment": false
+    },
+    {
+      "symbol": "XLP",
+      "group": "US Markets",
+      "region": "United States",
+      "timeframe": "weekly",
+      "evidence_score": 2,
+      "available_dimensions": 3,
+      "dimensions": {
+        "trend": 1,
+        "technical_signal": 1,
+        "volume_spread": 0
+      },
+      "evidence": [
+        "Weekly MA18: Above MA18",
+        "Weekly signal: Good Buy",
+        "Weekly VSA: Neutral"
+      ],
+      "limitations": [
+        "weekly price RRG unavailable"
+      ],
+      "standout": false,
+      "adverse_alignment": false
+    },
+    {
+      "symbol": "XLRE",
+      "group": "US Markets",
+      "region": "United States",
+      "timeframe": "weekly",
+      "evidence_score": 2,
+      "available_dimensions": 3,
+      "dimensions": {
+        "trend": 1,
+        "technical_signal": 1,
+        "volume_spread": 0
+      },
+      "evidence": [
+        "Weekly MA18: Above MA18",
+        "Weekly signal: Good Buy",
+        "Weekly VSA: Neutral"
+      ],
+      "limitations": [
+        "weekly price RRG unavailable"
+      ],
+      "standout": false,
+      "adverse_alignment": false
+    },
+    {
+      "symbol": "XLU",
+      "group": "US Markets",
+      "region": "United States",
+      "timeframe": "weekly",
+      "evidence_score": 2,
+      "available_dimensions": 3,
+      "dimensions": {
+        "trend": 1,
+        "technical_signal": 1,
+        "volume_spread": 0
+      },
+      "evidence": [
+        "Weekly MA18: Above MA18",
+        "Weekly signal: Good Buy",
+        "Weekly VSA: Neutral"
+      ],
+      "limitations": [
+        "weekly price RRG unavailable"
+      ],
+      "standout": false,
+      "adverse_alignment": false
+    },
+    {
+      "symbol": "XLV",
+      "group": "US Markets",
+      "region": "United States",
+      "timeframe": "weekly",
+      "evidence_score": 2,
+      "available_dimensions": 3,
+      "dimensions": {
+        "trend": 1,
+        "technical_signal": 1,
+        "volume_spread": 0
+      },
+      "evidence": [
+        "Weekly MA18: Above MA18",
+        "Weekly signal: Good Buy",
+        "Weekly VSA: Neutral"
+      ],
+      "limitations": [
+        "weekly price RRG unavailable"
+      ],
+      "standout": false,
+      "adverse_alignment": false
+    },
+    {
+      "symbol": "XLY",
+      "group": "US Markets",
+      "region": "United States",
+      "timeframe": "weekly",
+      "evidence_score": 2,
+      "available_dimensions": 3,
+      "dimensions": {
+        "trend": 1,
+        "technical_signal": 1,
+        "volume_spread": 0
+      },
+      "evidence": [
+        "Weekly MA18: Above MA18",
+        "Weekly signal: Good Buy",
+        "Weekly VSA: Neutral"
+      ],
+      "limitations": [
+        "weekly price RRG unavailable"
+      ],
+      "standout": false,
+      "adverse_alignment": false
+    },
+    {
+      "symbol": "XMC.TO",
+      "group": "US Markets",
+      "region": "United States",
+      "timeframe": "weekly",
+      "evidence_score": 2,
+      "available_dimensions": 3,
+      "dimensions": {
+        "trend": 1,
+        "technical_signal": 1,
+        "volume_spread": 0
+      },
+      "evidence": [
+        "Weekly MA18: Above MA18",
+        "Weekly signal: Good Buy",
+        "Weekly VSA: Neutral"
+      ],
+      "limitations": [
+        "weekly price RRG unavailable"
+      ],
+      "standout": false,
+      "adverse_alignment": false
+    },
+    {
+      "symbol": "ZLU.TO",
+      "group": "US Markets",
+      "region": "United States",
       "timeframe": "weekly",
       "evidence_score": 2,
       "available_dimensions": 3,
@@ -5807,18 +11612,27 @@
     "Instruments below MA18 (e.g., SILVERBEES)",
     "Absence of RRG data limiting momentum insight",
     "Potential breaches of key pivot levels",
-    "Shift in daily VSA from No Supply to Supply Coming In"
+    "Shift in daily VSA from No Supply to Supply Coming In",
+    "Weekly price may slip below the MA18, eroding the modest bullish bias.",
+    "Emergence of adverse weekly VSA patterns such as upthrust or no‑demand.",
+    "Absence of RRG data limits insight into momentum shifts.",
+    "Neutral weekly VSA could turn bearish if demand does not materialise."
   ],
   "what_to_watch": [
     "Upthrust and selling‑pressure VSA signals in weekly data",
     "Instruments trading below MA18 such as SILVERBEES",
     "Release of RRG data for daily and weekly horizons",
     "Pivot level breaches that could trigger reversals",
-    "Any change in daily VSA sentiment from No Supply to Supply Coming In"
+    "Any change in daily VSA sentiment from No Supply to Supply Coming In",
+    "Weekly price relative to the MA18 and any move above the line.",
+    "Development of adverse weekly VSA signals (upthrust, no‑demand).",
+    "Release of daily and weekly RRG data.",
+    "Changes in weekly score mean or increase in adverse counts.",
+    "New instruments achieving higher evidence scores."
   ],
   "ai_batch_status": {
-    "total": 6,
-    "succeeded": 6,
+    "total": 12,
+    "succeeded": 12,
     "failed": 0
   },
   "failed_batches": [],

@@ -85,17 +85,22 @@
 .ai-chart-empty{font-size:10px;color:#94a3b8;padding:5px 0}
 @media(max-width:800px){.ai-chart-grid{grid-template-columns:1fr}}
 
+
+/* Opportunity Pulse v2.1 — isolated replacement for legacy AI Pulse view */
+.op-wrap{max-width:1440px;margin:0 auto;color:#172033}.op-hero{display:flex;justify-content:space-between;gap:18px;padding:20px;background:linear-gradient(120deg,#101c31,#1b3655);color:#f8fbff;border-radius:12px;margin-bottom:10px}.op-kicker{font-size:9px;font-weight:900;letter-spacing:1.2px;opacity:.72}.op-hero h2{font-size:23px;margin:5px 0}.op-hero p{font-size:12px;line-height:1.6;max-width:800px;color:#d7e3f1}.op-asof{display:flex;flex-direction:column;gap:4px;min-width:175px;font-size:10px;color:#c8d5e5}.op-asof b{font-size:15px;color:#fff}.op-kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:10px 0}.op-metric,.op-section,.op-card{background:#fff;border:1px solid #e5eaf1;border-radius:9px}.op-metric{padding:11px}.op-metric span,.op-metric small{display:block;font-size:10px;color:#718096}.op-metric b{display:block;font:900 21px 'Courier New',monospace;margin:4px 0}.op-section{padding:13px;margin:10px 0}.op-heading{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:9px}.op-heading span{font-size:9px;font-weight:900;letter-spacing:1px;color:#64748b}.op-heading h3{font-size:15px;margin:3px 0}.op-engine-tabs,.op-market-tabs{display:flex;flex-wrap:wrap;gap:5px;margin:8px 0}.op-engine-tabs button,.op-market-tabs button,.op-heading button{border:1px solid #d7e0ea;background:#f8fafc;border-radius:7px;padding:7px 10px;font-size:10px;font-weight:800;color:#475569;cursor:pointer}.op-engine-tabs button.active,.op-market-tabs button.active{background:#183653;color:#fff;border-color:#183653}.op-two{display:grid;grid-template-columns:1fr 1fr;gap:9px}.op-card{padding:11px;margin:7px 0;min-width:0}.op-card h4{font-size:11px;margin:0 0 8px;color:#334155}.op-card p{font-size:11px;line-height:1.55;color:#526174}.op-score{font:900 23px 'Courier New',monospace;margin:4px 0}.op-badge{display:inline-block;border-radius:99px;background:#eef2f7;color:#475569;padding:3px 7px;font-size:9px;font-weight:800}.op-facts{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:10px}.op-facts>div{display:flex;justify-content:space-between;gap:8px;border-bottom:1px solid #f0f3f7;padding:5px 0;font-size:10px}.op-facts span{color:#718096;text-transform:capitalize}.op-facts b{text-align:right;color:#26364a}.op-facts-wide{grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}.op-facts-wide>div{display:flex;flex-direction:column}.op-facts-wide b{text-align:left}.op-table-wrap{overflow-x:auto}.op-table{width:100%;border-collapse:collapse;font-size:10px;min-width:580px}.op-table th{text-align:left;color:#718096;background:#f8fafc;font-size:9px;padding:8px 7px;white-space:nowrap}.op-table td{padding:8px 7px;border-top:1px solid #edf1f5;color:#334155}.op-table tbody tr[data-op-symbol]{cursor:pointer}.op-table tbody tr[data-op-symbol]:hover{background:#f5f8fc}.op-table td b{color:#172033}.op-sub{display:block;font-size:9px;color:#94a3b8;margin-top:2px}.op-note{font-size:10px;color:#718096;line-height:1.5;margin:7px 0}.op-callout{background:#f3f6fa;border-left:3px solid #6b8db2;padding:9px;font-size:10px;line-height:1.5;color:#526174;margin-top:12px}.op-filters input{width:min(100%,380px);padding:9px;border:1px solid #d7e0ea;border-radius:7px;font-size:11px}.op-empty{padding:14px;color:#94a3b8;font-size:11px}.op-foot{font-size:9px;color:#94a3b8;padding:8px 2px 16px}.op-history{margin-top:10px}
+@media(max-width:800px){.op-hero{display:block}.op-asof{margin-top:12px}.op-kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.op-two{grid-template-columns:1fr}.op-facts-wide{grid-template-columns:repeat(2,minmax(0,1fr))}.op-engine-tabs{flex-wrap:nowrap;overflow-x:auto}.op-engine-tabs button{flex:0 0 auto}}
+
 </style>
 </head>
 <body>
 <div class="topbar"><div class="logo">Market<em>Pulse</em></div><div class="mkt-strip" id="mktStrip"></div><div class="upd" id="updated">Loading…</div></div>
-<div class="tabs" id="tabs"><div class="tab on" data-view="pulse">Pulse</div><div class="tab" data-view="broad">Broad Markets</div><div class="tab" data-view="detail">Detailed Group Analysis</div><div class="tab" data-view="technical">Technical Analysis</div><div class="tab" data-view="aiPulse">AI Pulse</div></div>
+<div class="tabs" id="tabs"><div class="tab on" data-view="pulse">Pulse</div><div class="tab" data-view="broad">Broad Markets</div><div class="tab" data-view="detail">Detailed Group Analysis</div><div class="tab" data-view="technical">Technical Analysis</div><div class="tab" data-view="aiPulse">Opportunity Pulse</div></div>
 <div class="subbar" id="subbar"></div><div class="sectionbar" id="sectionbar"></div><div class="cnt" id="app"><div class="loading">Loading MarketPulse JSON…</div></div><div class="footer">MarketPulse · close-based returns · prices preserved · technical analysis at the end</div>
 <script>
 const DATA_PATHS=['data/market_pulse_combined.json','./data/market_pulse_combined.json','market_pulse_combined.json','./market_pulse_combined.json'];
 const LAST_PATHS=['data/last_updated.json','./data/last_updated.json','last_updated.json','./last_updated.json'];
 const TECH_PATHS=['data/technical_summary.json','./data/technical_summary.json','technical_summary.json','./technical_summary.json'];
-const AI_PULSE_PATHS=['data/ai_pulse.json','./data/ai_pulse.json','ai_pulse.json','./ai_pulse.json'];
+const OPPORTUNITY_PULSE_PATHS=['data/opportunity_pulse.json','./data/opportunity_pulse.json','opportunity_pulse.json','./opportunity_pulse.json'];
 const MONTHS=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
 const GROUP_ORDER=['US Markets','Canada Markets','India Markets','Global / International','Gold','Silver & Other Metals','Crude Oil & Commodities','Natural Gas','Bonds Universe','Crypto'];
 const GROUP_LABELS={
@@ -116,7 +121,7 @@ const BENCH={
   US:'^GSPC',Canada:'^GSPTSE',India:'^NSEI',Global:'XEF.TO',SilverMetals:'SI=F',CrudeOil:'CL=F',NaturalGas:'NG=F',Bonds:'TLT'
 };
 const MAJOR_SYMS=['^GSPC','^GSPTSE','^NSEI','XEF.TO','GC=F','SI=F','CL=F','NG=F','TLT','SHY','BTC-USD','ETH-USD'];
-let STATE={aiPulse:null,ma18Group:'ALL',data:null,last:null,techRaw:null,techMap:{},groups:[],items:[],view:'pulse',group:'ALL',broadKey:'CROSS',broadSection:'overview',techGroup:'ALL',techTf:'monthly',techCoverage:'complete',sort:{},filter:''};
+let STATE={opportunityPulse:null,ma18Group:'ALL',data:null,last:null,techRaw:null,techMap:{},groups:[],items:[],view:'pulse',group:'ALL',broadKey:'CROSS',broadSection:'overview',techGroup:'ALL',techTf:'monthly',techCoverage:'complete',sort:{},filter:''};
 async function fetchFirst(paths,optional=false){let e;for(const p of paths){try{const r=await fetch(p+'?v='+Date.now(),{cache:'no-store'});if(r.ok)return await r.json();e=new Error(p+' '+r.status)}catch(x){e=x}}if(optional)return null;throw e||new Error('No JSON found')}
 function num(v){if(v===null||v===undefined||v==='')return null;if(typeof v==='number')return isFinite(v)?v:null;const n=parseFloat(String(v).replace('%','').replace('+','').replace(/,/g,''));return isFinite(n)?n:null}
 function get(o,paths,f=null){for(const p of paths){let x=o;for(const k of p.split('.')){if(x&&Object.prototype.hasOwnProperty.call(x,k))x=x[k];else{x=undefined;break}}if(x!==undefined&&x!==null&&x!=='')return x}return f}
@@ -373,129 +378,57 @@ function supportTable(items){return sortableTable(items.map(i=>({Symbol:i.symbol
 /* ---- Consolidated AI Pulse view ---- */
 function aiList(items){return items&&items.length?'<ul>'+items.map(x=>'<li>'+esc(typeof x==='string'?x:(x.rationale||x.view||x.claim||JSON.stringify(x)))+'</li>').join('')+'</ul>':'<div class="ai-muted">No items flagged in this run.</div>'}
 function aiAnalysisCards(items,limited=false){return items&&items.length?items.map(x=>`<article class="ai-pulse-row"><div class="ai-pulse-row-head"><b>${esc(x.symbol||'')}</b><span class="ai-pill">${esc(x.priority|| (limited?'Limited data':'Full data'))}</span></div><div>${esc(x.view||x.rationale||'')}</div>${x.evidence?`<div class="ai-muted">Evidence: ${esc(Array.isArray(x.evidence)?x.evidence.join(' · '):x.evidence)}</div>`:''}${x.available_evidence?`<div class="ai-muted">Available: ${esc(x.available_evidence.join(', '))}</div>`:''}${x.limitations?`<div class="ai-muted">Unavailable: ${esc(x.limitations.join(', '))}</div>`:''}</article>`).join(''):'<div class="ai-muted">No instrument commentary generated for this section.</div>'}
-function renderAIPulse(){
- const d=STATE.aiPulse;
- if(!d){document.getElementById('app').innerHTML='<div class="err">AI Pulse is not available yet. The daily AI workflow may not have completed successfully.</div>';return}
- const technicalSnapshot=String(STATE.techRaw?.generated_at||'').trim();
- const aiSnapshot=String(d.data_generated_at||'').trim();
- const snapshotMatched=!!technicalSnapshot&&!!aiSnapshot&&technicalSnapshot===aiSnapshot;
- const aiStatus=String(d.ai_status||'').trim().toLowerCase();
- const isIncremental=String(d.report_type||'')==='incremental_regional_comprehensive_ai_pulse';
- const regionalBuckets=['east','west_us','west_canada_global','west_others'];
- const regionalRecords=d.regions&&typeof d.regions==='object'?d.regions:{};
- const validRegionalBuckets=regionalBuckets.filter(bucket=>{
-  const r=regionalRecords[bucket]||{},a=r.ai||{},o=r.opportunity||{};
-  return r.status==='complete'&&a.bucket===bucket&&a.ai_status==='complete'&&
-   o.bucket===bucket&&o.source_generated_at===r.data_generated_at&&
-   a.data_generated_at===r.data_generated_at;
- });
- const validIncremental=isIncremental&&validRegionalBuckets.length===Number(d.regional_count||0)&&validRegionalBuckets.length>0;
- if(isIncremental?!validIncremental:(aiStatus!=='complete'||!snapshotMatched)){
-  const reasons=[];
-  if(isIncremental){
-   reasons.push('Regional AI report failed its internal region/snapshot validation.');
-   reasons.push('Validated regional sections: '+validRegionalBuckets.length+'/4.');
-  }else{
-   if(aiStatus!=='complete') reasons.push('AI status is '+(aiStatus||'missing')+'; a complete synthesis is required.');
-   if(!technicalSnapshot||!aiSnapshot) reasons.push('A comparable technical/AI snapshot timestamp is missing.');
-   else if(!snapshotMatched) reasons.push('AI data timestamp does not match the current Technical Summary.');
-  }
-  document.getElementById('app').innerHTML='<div class="err"><b>AI Pulse is withheld to protect snapshot integrity.</b><br>'+reasons.map(esc).join('<br>')+'<br><br>Technical Summary: '+esc(technicalSnapshot||'Not supplied')+'<br>AI data: '+esc(aiSnapshot||'Not supplied')+'<br>AI status: '+esc(aiStatus||'Not supplied')+'</div>';
-  return;
- }
- const globalSynthesisStatus=String(d.global_synthesis_status||d.global_synthesis?.status||'pending').toLowerCase();
- const globalSynthesisUpdated=d.global_synthesis?.generated_at?String(d.global_synthesis.generated_at).replace('T',' ').replace('+00:00',' UTC'):'Not yet completed';
- const statusOrder=[['east','East'],['west_us','West US'],['west_canada_global','West Canada & Global'],['west_others','West Others']];
- const escText=x=>esc(String(x??''));
- const regionalStatusHtml=isIncremental?'<section class="ai-exec-panel"><div class="ai-section-tag">REGIONAL REFRESH STATUS</div><h3>Comprehensive regional intelligence</h3><div class="ai-panel-sub">Each region updates after its own workflow. Source dates remain independent because markets close at different times.</div><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:8px;margin-top:10px">'+statusOrder.map(([key,label])=>{
-  const x=(d.regional_status||{})[key]||{},available=x.status==='complete';
-  const updated=x.generated_at?String(x.generated_at).replace('T',' ').replace('+00:00',' UTC').slice(0,19):'No completed run';
-  return '<article class="ai-region-card"><div class="ai-region-card-head"><h4>'+label+'</h4><span class="ai-pill">'+(available?'Available':'Awaiting')+'</span></div><div class="ai-muted">Data as of: '+escText(x.asof||'—')+'</div><div class="ai-muted">AI updated: '+escText(updated)+'</div><div class="ai-muted">'+Number(x.instrument_count||0)+' instruments · '+escText(x.confidence||'—')+' confidence</div></article>';
- }).join('')+'</div><div class="ai-evidence-status" style="margin-top:10px"><b>Global synthesis:</b> '+escText(globalSynthesisStatus)+' · '+escText(globalSynthesisUpdated)+(globalSynthesisStatus==='complete'?'':' · Pending refresh after the latest regional update.')+'</div></section>':'';
- const stale=false;
- const counts=d.meta||{}, regions=[
-  {label:'Canada',group:'Canada Markets'},
-  {label:'United States',group:'US Markets'},
-  {label:'India',group:'India Markets'},
-  {label:'Global / International',group:'Global / International'},
-  {label:'Commodities & Alternatives',group:'Commodities & Alternatives'},
-  {label:'Bonds',group:'Bonds Universe'}
- ];
- const groups=Array.isArray(d.group_analysis)?d.group_analysis:[];
- const radar=Array.isArray(d.opportunity_radar)?d.opportunity_radar:[];
- const daily=Array.isArray(d.daily_picks)?d.daily_picks:[];
- const weekly=Array.isArray(d.weekly_picks)?d.weekly_picks:[];
- const qgroups=Array.isArray(d.quantitative_group_analysis)?d.quantitative_group_analysis:[];
- const batch=d.ai_batch_status||{}, failed=Array.isArray(d.failed_batches)?d.failed_batches:[];
- const full=Number(counts.full_data_count||0), limited=Number(counts.limited_data_count||0), total=Number(counts.universe_count||0);
- const ui=window.__aiPulseUI||(window.__aiPulseUI={group:'Canada',radar:'Canada',daily:'Canada',weekly:'Canada',risk:'Canada'});
- if(isIncremental&&qgroups.length){
-  const firstAvailable=regions.find(r=>qgroups.some(q=>q.group===r.group))?.label;
-  if(firstAvailable){
-   for(const key of ['group','radar','daily','weekly','risk']){
-    const currentGroup=regions.find(r=>r.label===ui[key])?.group;
-    if(!currentGroup||!qgroups.some(q=>q.group===currentGroup)) ui[key]=firstAvailable;
-   }
-  }
- }
- const regionFor=key=>regions.find(r=>r.label===ui[key])||regions[0];
- const regionOf=x=>x.region||({'Canada Markets':'Canada','US Markets':'United States','India Markets':'India','Global / International':'Global / International','Commodities & Alternatives':'Commodities & Alternatives','Bonds Universe':'Bonds'}[x.group]||'Unclassified');
- const fmtList=a=>Array.isArray(a)&&a.length?'<ul class="ai-bullet-list">'+a.map(x=>'<li>'+escText(typeof x==='string'?x:(x.view||x.rationale||JSON.stringify(x)))+'</li>').join('')+'</ul>':'<div class="ai-muted">No material items reported.</div>';
- const qFor=r=>qgroups.find(q=>q.group===r.group)||{};
- const gFor=r=>groups.find(g=>(g.group||g.market_group)===r.group)||{};
- const selector=(key)=>'<div class="ai-region-selector" role="group" aria-label="Select region">'+regions.map(r=>'<button type="button" data-ai-region="'+key+'" data-region="'+escText(r.label)+'" aria-pressed="'+(ui[key]===r.label)+'">'+escText(r.label)+'</button>').join('')+'</div>';
- const dist=(obj)=>{const entries=Object.entries(obj||{}).filter(([,v])=>Number.isFinite(Number(v))&&Number(v)>0);return entries.length?'<div class="ai-dist-chips">'+entries.map(([k,v])=>'<span>'+escText(k)+' <b>'+Number(v)+'</b></span>').join('')+'</div>':'<span class="ai-muted">Unavailable</span>'};
- const evidenceChart=(title,obj)=>{
-  const entries=Object.entries(obj||{}).map(([label,value])=>[label,Number(value)]).filter(([,value])=>Number.isFinite(value)&&value>0);
-  if(!entries.length)return '<div class="ai-chart"><h5>'+escText(title)+'</h5><div class="ai-chart-empty">No usable values supplied</div></div>';
-  const max=Math.max(...entries.map(x=>x[1]));
-  return '<div class="ai-chart"><h5>'+escText(title)+'</h5>'+entries.map(([label,value])=>'<div class="ai-chart-row"><span>'+escText(label)+'</span><div class="ai-chart-track"><div class="ai-chart-fill" style="width:'+Math.max(0,Math.min(100,value/max*100)).toFixed(1)+'%"></div></div><b>'+value+'</b></div>').join('')+'</div>';
- };
- const groupPanel=()=>{
-  const r=regionFor('group'),q=qFor(r),g=gFor(r),n=Number(q.instrument_count||0);
-  const kpi=(label,v)=>{const pct=n?Math.round(Number(v||0)/n*100):0;return '<div class="ai-measure"><div><span>'+label+'</span><b>'+Number(v||0)+' / '+n+' · '+pct+'%</b></div><i><em style="width:'+pct+'%"></em></i></div>'};
-  const dR=q.daily_rrg_distribution||{},wR=q.weekly_rrg_distribution||{},dV=q.daily_vsa_distribution||{},wV=q.weekly_vsa_distribution||{};
-  return '<div class="ai-region-card"><div class="ai-region-card-head"><div><h4>'+escText(r.group)+'</h4><span>'+n+' instruments</span></div><span class="ai-pill">'+escText(g.regime||'Quantitative group snapshot')+'</span></div>'+
-   '<div class="ai-measure-grid">'+kpi('Daily above MA18',q.daily_above_ma18_count)+kpi('Weekly above MA18',q.weekly_above_ma18_count)+'</div>'+
-   '<div class="ai-eligible-line">Eligible candidates <b>Daily '+Number(q.daily_eligible_count||0)+'</b><b>Weekly '+Number(q.weekly_eligible_count||0)+'</b></div>'+
-   '<div class="ai-chart-grid">'+evidenceChart('Daily RRG distribution',dR)+evidenceChart('Weekly RRG distribution',wR)+evidenceChart('Daily VSA distribution',dV)+evidenceChart('Weekly VSA distribution',wV)+'</div>'+
-   '<div class="ai-evidence-grid"><div><h5>Relative rotation · RRG</h5><div class="ai-dist-row"><label>Daily</label>'+dist(dR)+'</div><div class="ai-dist-row"><label>Weekly</label>'+dist(wR)+'</div></div><div><h5>Volume spread · VSA</h5><div class="ai-dist-row"><label>Daily</label>'+dist(dV)+'</div><div class="ai-dist-row"><label>Weekly</label>'+dist(wV)+'</div></div></div>'+
-   '<div class="ai-interpretation"><b>AI interpretation</b><p>'+escText(g.interpretation||'AI interpretation was not returned for this group; quantitative measurements are shown without an inferred narrative.')+'</p>'+
-   (g.strengths?.length?'<p><b>Strengths:</b> '+escText(g.strengths.join(' · '))+'</p>':'')+
-   (g.weaknesses?.length?'<p><b>Weaknesses:</b> '+escText(g.weaknesses.join(' · '))+'</p>':'')+
-   (g.what_to_watch?.length?'<p><b>Watch:</b> '+escText(g.what_to_watch.join(' · '))+'</p>':'')+'</div></div>';
- };
- const pickCards=(arr,r)=>{const xs=arr.filter(x=>regionOf(x)===r.label);return xs.length?'<div class="ai-picks-grid">'+xs.map(x=>'<article class="ai-pick-card"><div class="ai-pick-title"><b>'+escText(x.symbol)+'</b><span class="ai-pill">Score '+escText(x.evidence_score??'—')+'</span></div><p>'+escText(x.timeframe||'')+' · '+escText(x.group||r.group)+'</p><p>'+escText((x.evidence||[]).join(' · '))+'</p></article>').join('')+'</div>':'<div class="ai-empty-state">No qualifying candidates for this region in the current run.</div>'};
- const radarPanel=()=>{const r=regionFor('radar'),xs=radar.filter(x=>regionOf(x)===r.label);return '<div class="ai-region-card"><div class="ai-region-card-head"><div><h4>'+escText(r.group)+'</h4><span>'+xs.length+' standout opportunities</span></div></div>'+pickCards(radar,r)+'</div>'};
- const pickPanel=(key,arr)=>{const r=regionFor(key),xs=arr.filter(x=>regionOf(x)===r.label),label=key==='daily'?'Daily':'Weekly';return '<div class="ai-region-card"><div class="ai-region-card-head"><div><h4>'+escText(r.group)+'</h4><span>'+xs.length+' '+label.toLowerCase()+' candidates</span></div></div>'+pickCards(arr,r)+'</div>'};
- const riskPanel=()=>{const r=regionFor('risk'),q=qFor(r);return '<div class="ai-region-card"><div class="ai-region-card-head"><div><h4>'+escText(r.group)+'</h4><span>Measured adverse alignments</span></div></div><div class="ai-risk-grid"><div class="ai-risk-metric"><span>Daily adverse</span><b>'+Number(q.daily_adverse_count||0)+'</b></div><div class="ai-risk-metric"><span>Weekly adverse</span><b>'+Number(q.weekly_adverse_count||0)+'</b></div><div class="ai-risk-metric"><span>Daily eligible</span><b>'+Number(q.daily_eligible_count||0)+'</b></div><div class="ai-risk-metric"><span>Weekly eligible</span><b>'+Number(q.weekly_eligible_count||0)+'</b></div></div><p class="ai-risk-note">Eligible candidate counts are shown separately; they are not adverse-risk measurements.</p></div>'};
- const dev=d.developments||{},news=d.news_research||{};
- const evidencePanel='<details class="ai-evidence-details"><summary><span>Open evidence quality details</span><span class="ai-detail-hint">Coverage · processing · limitations · provenance</span></summary><div class="ai-evidence-content">'+
-  '<div class="ai-evidence-grid"><div><h5>Data coverage</h5><div class="ai-evidence-stat"><b>'+full+'/'+total+'</b><span>Full data</span></div><div class="ai-evidence-stat"><b>'+limited+'/'+total+'</b><span>Limited data</span></div></div><div><h5>AI processing</h5><div class="ai-evidence-stat"><b>'+Number(batch.succeeded||0)+'/'+Number(batch.total||0)+'</b><span>Successful batches</span></div><div class="ai-evidence-stat"><b>'+failed.length+'</b><span>Failed batches</span></div><div class="ai-evidence-stat"><b>'+escText(d.ai_status||'unknown')+'</b><span>Overall status</span></div></div></div>'+
-  '<div class="ai-evidence-status"><b>Final synthesis:</b> '+escText(d.executive_conclusion||'Unavailable or not returned.')+'</div>'+
-  '<div class="ai-evidence-status"><b>Prior snapshot comparison:</b> '+escText(dev.reason||(dev.status==='available'?'Comparable snapshot available.':'No comparable previous Technical Summary snapshot supplied.'))+'</div>'+
-  '<div class="ai-evidence-status"><b>News research:</b> '+escText(news.reason||'No sourced news feed is connected; no news catalyst claims are made.')+'</div>'+
-  fmtList(d.confidence_notes)+
-  '<div class="ai-data-note">Confidence is based on full-data coverage, successful batch coverage and final synthesis status; it is not assigned by the language model. Python owns measurements, eligibility and rankings. AI interprets supplied evidence without changing quantitative scores.<br>'+escText(d.disclaimer||'')+'<br>'+(isIncremental?'Regional source timestamps are displayed independently above.':'Technical snapshot: '+escText(d.data_generated_at||'—'))+' · Model: '+escText(d.model||'—')+' · Prompt: '+escText(d.prompt_version||'—')+'</div>'+
-  (failed.length?'<details class="ai-failed-details"><summary>Failed AI batches ('+failed.length+')</summary>'+fmtList(failed.map(x=>'Batch '+x.batch+': '+x.error))+'</details>':'')+'</div></details>';
- const app=document.getElementById('app');
- app.innerHTML='<div class="ai-pulse-wrap">'+
-  '<section class="ai-exec-hero"><div><div class="ai-eyebrow">MARKETPULSE · EXECUTIVE MARKET INTELLIGENCE</div><h2>AI Pulse</h2><div class="ai-regime-line">'+escText(d.market_regime||'Market regime not stated')+'</div><p>'+escText(d.market_overview||'No executive market overview supplied.')+'</p></div><div class="ai-exec-meta"><div>Evidence confidence<br><strong>'+escText(String(d.confidence||'—').toUpperCase())+'</strong></div><div>'+(isIncremental?'Latest regional data as of':'Market data as of')+'<br><strong>'+escText(d.asof||'—')+'</strong></div><div>AI generated<br><strong>'+escText(String(d.generated_at||'—').replace('T',' ').replace('+00:00',' UTC'))+'</strong></div><div>'+'<span class="ai-confidence"><i class="ai-confidence-dot"></i> '+escText(isIncremental?(globalSynthesisStatus==='complete'?'Global synthesis complete':validRegionalBuckets.length+'/4 regions updated · global pending'):'Complete · snapshot aligned')+'</span>'+'</div></div></section>'+regionalStatusHtml+
-  '<section class="ai-exec-kpis"><div class="ai-exec-kpi"><span>Universe</span><b>'+total+'</b></div><div class="ai-exec-kpi"><span>Full data</span><b>'+full+'</b></div><div class="ai-exec-kpi"><span>Limited data</span><b>'+limited+'</b></div><div class="ai-exec-kpi"><span>AI batches</span><b>'+Number(batch.succeeded||0)+'/'+Number(batch.total||0)+'</b></div></section>'+
-  '<section class="ai-exec-panel"><div class="ai-section-tag">01 · GROUP RESEARCH</div><h3>What the quantitative evidence says</h3><div class="ai-panel-sub">Select a region to inspect its existing measurements and interpretation.</div>'+selector('group')+'<div class="ai-region-content">'+groupPanel()+'</div></section>'+
-  '<section class="ai-exec-panel"><div class="ai-section-tag">02 · OPPORTUNITY RADAR</div><h3>Standout opportunities</h3><div class="ai-panel-sub">Python-qualified opportunities already present in this run.</div>'+selector('radar')+'<div class="ai-region-content">'+radarPanel()+'</div></section>'+
-  '<section class="ai-exec-panel"><div class="ai-section-tag">03 · DAILY PICKS</div><h3>Daily horizon candidates</h3><div class="ai-panel-sub">Existing daily candidates; no additional ranking or selection is performed here.</div>'+selector('daily')+'<div class="ai-region-content">'+pickPanel('daily',daily)+'</div></section>'+
-  '<section class="ai-exec-panel"><div class="ai-section-tag">04 · WEEKLY PICKS</div><h3>Weekly horizon candidates</h3><div class="ai-panel-sub">Existing weekly candidates, displayed independently from the daily horizon.</div>'+selector('weekly')+'<div class="ai-region-content">'+pickPanel('weekly',weekly)+'</div></section>'+
-  '<section class="ai-exec-panel"><div class="ai-section-tag">05 · RISK INTELLIGENCE</div><h3>Measured risks and contradictions</h3><div class="ai-panel-sub">Select a region to inspect its existing adverse-alignment counts.</div>'+selector('risk')+'<div class="ai-region-content">'+riskPanel()+'</div><div class="ai-risk-global"><b>Overall AI-reported risks</b>'+fmtList(d.risks)+'</div></section>'+
-  '<section class="ai-exec-panel"><div class="ai-section-tag">06 · EVIDENCE QUALITY</div><h3>Coverage, confidence and limitations</h3><div class="ai-evidence-summary"><span><b>'+full+'/'+total+'</b> Full data</span><span><b>'+limited+'/'+total+'</b> Limited data</span><span><b>'+Number(batch.succeeded||0)+'/'+Number(batch.total||0)+'</b> Batches successful</span><span><b>'+escText(d.ai_status||'unknown')+'</b> Status</span></div>'+evidencePanel+'</section>'+
-  '</div>';
- app.onclick=function(e){
-  const btn=e.target.closest('[data-ai-region]');if(btn){const key=btn.getAttribute('data-ai-region'),region=btn.getAttribute('data-region');ui[key]=region;renderAIPulse();return}
- };
-}
-function priorityRank(p){const s=String(p||'').toLowerCase();return s.includes('standout')?0:s.includes('high')?1:s.includes('emerging')?2:s.includes('watch')?3:4}
-function priorityClass(p){const s=String(p||'').toLowerCase();return s.includes('caution')||s.includes('risk')||s.includes('bear')?'risk':s.includes('watch')||s.includes('emerging')?'watch':''}
 
-async function init(){try{const[data,last,tech,aiPulse]=await Promise.all([fetchFirst(DATA_PATHS),fetchFirst(LAST_PATHS,true),fetchFirst(TECH_PATHS,true),fetchFirst(AI_PULSE_PATHS,true).catch(()=>null)]);const n=norm(data);STATE.data=data;STATE.last=last;STATE.techRaw=tech;STATE.aiPulse=aiPulse;STATE.techMap=buildTechMap(tech);STATE.groups=n.groups;STATE.items=n.items;STATE.group=STATE.groups[0]?.market_group||'ALL';setUpdated();buildStrip();render()}catch(e){document.getElementById('app').innerHTML=`<div class="err"><b>Unable to load MarketPulse data.</b><br>${esc(e.message)}<br><br>Expected JSON paths: ${DATA_PATHS.join(', ')}</div>`}}init();
+const OP_ENGINE_LABELS={breakout:'Breakout',trend:'Trend',mean_reversion:'Mean Reversion',momentum:'Momentum',cyclical:'Cyclical'};
+function opNum(v,d=1){return Number.isFinite(Number(v))?Number(v).toFixed(d):'—'}
+function opPct(v,d=1){return v===null||v===undefined?'—':opNum(v,d)+'%'}
+function opScore(v,m){return (v===undefined?'—':v)+' / '+(m??'—')}
+function opBadge(v){const s=String(v??'').replaceAll('_',' ');return '<span class="op-badge">'+esc(s||'—')+'</span>'}
+function opMetric(label,value,sub=''){return '<div class="op-metric"><span>'+esc(label)+'</span><b>'+value+'</b>'+(sub?'<small>'+esc(sub)+'</small>':'')+'</div>'}
+function opTable(rows,cols){if(!rows.length)return '<div class="op-empty">No matching records in this snapshot.</div>';return '<div class="op-table-wrap"><table class="op-table"><thead><tr>'+cols.map(c=>'<th>'+esc(c.label)+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr data-op-symbol="'+esc(r.symbol||'')+'">'+cols.map(c=>'<td>'+(c.html?c.html(r):esc(r[c.key]??'—'))+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>'}
+function opEngineDetail(x,key){const e=x.engines?.[key]||{},r=x.engines?.risk||{},h=x.historical_evaluation?.[key]||{},hs=h.horizons||{};const feature=e;
+ const fields=Object.entries(feature).filter(([k,v])=>!['peer_percentile'].includes(k)&&v!==null&&typeof v!=='object').slice(0,8);
+ return '<div class="op-detail-grid"><div class="op-card"><h4>'+OP_ENGINE_LABELS[key]+' evidence</h4><div class="op-score">'+opScore(e.score,e.max_score)+'</div>'+opBadge(e.stage||e.state||'no state')+'<div class="op-facts">'+fields.map(([k,v])=>'<div><span>'+esc(k.replaceAll('_',' '))+'</span><b>'+esc(typeof v==='number'?opNum(v,2):String(v))+'</b></div>').join('')+'</div></div><div class="op-card"><h4>Shared risk assessment</h4><div class="op-score">'+opScore(r.risk_score,r.max_score)+'</div>'+opBadge(r.regime||'unavailable')+'<div class="op-facts">'+[['Drawdown',opPct(r.drawdown_pct)],['20d realized volatility',opPct(r.realized_vol_20d_pct)],['20d downside volatility',opPct(r.downside_vol_20d_pct)],['ATR percentile',opPct(r.atr_percentile_1y)]].map(a=>'<div><span>'+a[0]+'</span><b>'+a[1]+'</b></div>').join('')+'</div></div></div>'+
+ '<div class="op-card op-history"><h4>Historical forward outcomes · '+OP_ENGINE_LABELS[key]+'</h4><p class="op-note">'+esc(h.signal_definition||h.status||'No historical study available')+' · Historical hit rates are not predictive probabilities.</p>'+opTable(['5','10','20','40'].map(n=>({h:n,...(hs[n]||{})})),[{label:'Horizon',key:'h',html:r=>r.h+' sessions'},{label:'Samples',key:'sample_count'},{label:'Positive outcome rate',key:'positive_directional_outcome_rate_pct',html:r=>opPct(r.positive_directional_outcome_rate_pct)},{label:'Mean return',key:'mean_directional_forward_return_pct',html:r=>opPct(r.mean_directional_forward_return_pct)},{label:'Mean MAE',key:'mean_mae_pct',html:r=>opPct(r.mean_mae_pct)}])+'</div>';
+}
+function renderAIPulse(){
+ const d=STATE.opportunityPulse;
+ if(!d){document.getElementById('app').innerHTML='<div class="err">Opportunity Pulse data is not available. Confirm data/opportunity_pulse.json is published.</div>';return}
+ const ui=window.__opPulseUI||(window.__opPulseUI={engine:'momentum',market:'ALL',symbol:'',search:''});
+ const items=Object.values(d.items||{}),engine=ui.engine,filtered=items.filter(x=>(ui.market==='ALL'||x.market_group===ui.market)&&(!ui.search||[x.symbol,x.name,x.sector,x.country].join(' ').toLowerCase().includes(ui.search.toLowerCase())));
+ const leaders=d.leaderboards?.[engine]||[],countries=Object.entries(d.country_research||{}),sectors=Object.entries(d.sector_research||{});
+ const chosen=ui.symbol?(d.items?.[ui.symbol]||null):null;
+ const counts=d.coverage||{}, risk=items.filter(x=>(x.engines?.risk?.regime||'').toLowerCase()==='elevated').length;
+ const selectedEngine=OP_ENGINE_LABELS[engine]||'Momentum';
+ const engineTabs=Object.entries(OP_ENGINE_LABELS).map(([k,v])=>'<button class="'+(engine===k?'active':'')+'" data-op-engine="'+k+'">'+v+'</button>').join('');
+ const marketOpts=['ALL',...Array.from(new Set(items.map(x=>x.market_group).filter(Boolean))).sort()];
+ const marketTabs=marketOpts.map(x=>'<button class="'+(ui.market===x?'active':'')+'" data-op-market="'+esc(x)+'">'+(x==='ALL'?'All markets':esc(x))+'</button>').join('');
+ const groupRows=(d.group_analysis||[]).map(x=>({...x}));
+ const leaderRows=leaders.slice(0,15).map(x=>({...x}));
+ const sectorRows=sectors.slice(0,12).map(([name,x])=>({name,...x}));
+ const instrumentRows=filtered.slice().sort((a,b)=>Number(b.engines?.[engine]?.score||0)-Number(a.engines?.[engine]?.score||0)).slice(0,60);
+ const ml=d.ml_model_evaluation||{}, prob=d.research_architecture?.predictive_probabilities||{};
+ document.getElementById('app').innerHTML='<div class="op-wrap">'+
+ '<section class="op-hero"><div><div class="op-kicker">MARKETPULSE · QUANTITATIVE RESEARCH</div><h2>Opportunity Pulse</h2><p>Five independent discovery engines, a shared risk assessment and historical outcome research. Scores rank measured evidence; they are not forecasts or probabilities.</p></div><div class="op-asof"><span>Snapshot date</span><b>'+esc(d.asof||d.generated_at||'—')+'</b><span>Engine '+esc(d.engine_version||'—')+'</span><span>'+esc(d.schema_version||'')+'</span></div></section>'+
+ '<section class="op-kpis">'+opMetric('Analysed instruments',counts.analysed??items.length)+opMetric('Market groups',counts.market_groups??countries.length)+opMetric('Sector groups',counts.sector_groups??sectors.length)+opMetric('Elevated risk',risk,'of analysed instruments')+'</section>'+
+ '<section class="op-section"><div class="op-heading"><div><span>01 · DISCOVERY ENGINES</span><h3>Choose the opportunity lens</h3></div></div><div class="op-engine-tabs">'+engineTabs+'</div><p class="op-note">Engine scores are rule/feature evidence ranks. Compare score, state and peer percentile; do not interpret them as probability.</p><div class="op-two"><div class="op-card"><h4>'+selectedEngine+' leaderboard</h4>'+opTable(leaderRows,[{label:'Instrument',key:'symbol',html:r=>'<b>'+esc(r.symbol)+'</b>'},{label:'Market',key:'market_group'},{label:'Sector',key:'sector'},{label:'Score',key:'score'},{label:'State',key:'state',html:r=>opBadge(r.state)},{label:'Risk',key:'risk_regime',html:r=>opBadge(r.risk_regime)}])+'</div><div class="op-card"><h4>Engine interpretation</h4><p>'+({breakout:'Identifies compression, proximity to prior highs and volume expansion. A watch is not a confirmed breakout.',trend:'Measures moving-average alignment, MA18 slope and medium-term rate of change.',mean_reversion:'Measures statistical stretch and stabilization evidence; a stretched price can remain stretched.',momentum:'Combines positive return horizons, acceleration and MACD/volume evidence.',cyclical:'Tests monthly seasonality and return autocorrelation; weak cycle evidence is not a timing signal.'}[engine])+'</p><div class="op-callout">Shared risk is displayed separately for every instrument. A high discovery score does not override elevated risk.</div></div></div></section>'+
+ '<section class="op-section"><div class="op-heading"><div><span>02 · MARKET REGIME & BREADTH</span><h3>Compare tracked market groups</h3></div></div>'+opTable(groupRows,[{label:'Market group',key:'market_group',html:r=>'<b>'+esc(r.market_group)+'</b>'},{label:'Instruments',key:'instrument_count'},{label:'Positive trend',key:'positive_trend_pct',html:r=>opPct(r.positive_trend_pct)},{label:'Improving momentum',key:'improving_momentum_pct',html:r=>opPct(r.improving_momentum_pct)},{label:'Breakout watch',key:'breakout_watch_count'},{label:'Elevated risk',key:'elevated_risk_count'}])+'<p class="op-note">Breadth reflects only instruments tracked in this MarketPulse universe. It is not constituent-level exchange breadth.</p></section>'+
+ '<section class="op-section"><div class="op-heading"><div><span>03 · INSTRUMENT EXPLORER</span><h3>Filter and inspect the full universe</h3></div></div><div class="op-filters"><input id="opSearch" type="search" placeholder="Search symbol, name, sector or country" value="'+esc(ui.search)+'"><div class="op-market-tabs">'+marketTabs+'</div></div>'+opTable(instrumentRows,[{label:'Instrument',key:'symbol',html:r=>'<b>'+esc(r.symbol)+'</b><small class="op-sub">'+esc(r.name||'')+'</small>'},{label:'Country',key:'country'},{label:'Sector',key:'sector'},{label:selectedEngine+' score',key:'score',html:r=>opScore(r.engines?.[engine]?.score,r.engines?.[engine]?.max_score)},{label:'Engine state',key:'state',html:r=>opBadge(r.engines?.[engine]?.state||r.engines?.[engine]?.stage)},{label:'Risk',key:'risk',html:r=>opBadge(r.engines?.risk?.regime)}])+'<p class="op-note">Showing '+instrumentRows.length+' of '+filtered.length+' matching instruments. Select a row for its evidence and historical study.</p></section>'+
+ (chosen?'<section class="op-section" id="opSelected"><div class="op-heading"><div><span>04 · INSTRUMENT RESEARCH</span><h3>'+esc(chosen.symbol)+' · '+esc(chosen.name||'')+'</h3></div><button data-op-clear>Clear selection</button></div><div class="op-facts op-facts-wide">'+[['Country',chosen.country],['Market group',chosen.market_group],['Sector',chosen.sector],['As of',chosen.asof],['Industry',chosen.industry||'Not classified in source metadata']].map(a=>'<div><span>'+a[0]+'</span><b>'+esc(a[1]||'—')+'</b></div>').join('')+'</div><div class="op-engine-tabs">'+Object.entries(OP_ENGINE_LABELS).map(([k,v])=>'<button class="'+(engine===k?'active':'')+'" data-op-engine="'+k+'">'+v+'</button>').join('')+'</div>'+opEngineDetail(chosen,engine)+'</section>':'')+
+ '<section class="op-section"><div class="op-heading"><div><span>05 · COUNTRY & SECTOR RESEARCH</span><h3>Aggregated research coverage</h3></div></div><div class="op-two"><div class="op-card"><h4>Country / market research</h4>'+opTable(countries.map(([name,x])=>({name,...(x.coverage||{}),regime:x.market_regime_proxy?.state||x.market_regime_proxy?.regime||'—'})),[{label:'Country / group',key:'name'},{label:'Instruments',key:'instrument_count'},{label:'Regime proxy',key:'regime'}])+'</div><div class="op-card"><h4>Sector research · first 12 groups</h4>'+opTable(sectorRows,[{label:'Sector group',key:'name'},{label:'Instruments',key:'instrument_count'},{label:'Positive trend',key:'positive_trend_pct',html:r=>opPct(r.positive_trend_pct)}])+'</div></div><div class="op-card"><h4>Theme research</h4><p class="op-note">'+Object.keys(d.theme_research||{}).length+' explicit theme groups are available. Theme and variant groupings are kept distinct from industry taxonomy.</p></div><div class="op-card"><h4>Industry taxonomy</h4><p>'+esc(d.industry_research?.note||'Industry classification unavailable from source metadata.')+'</p><b>'+Number(d.industry_research?.classified_group_count||0)+' classified industry groups</b></div></section>'+
+ '<section class="op-section"><div class="op-heading"><div><span>06 · MODEL VALIDATION & RESEARCH GUARDRAILS</span><h3>What is—and is not—validated</h3></div></div><div class="op-two"><div class="op-card"><h4>Predictive probability status</h4>'+opBadge(prob.status||'not stated')+'<p>'+esc(prob.reason||'No calibrated predictive probabilities are published.')+'</p></div><div class="op-card"><h4>ML challenger evaluation</h4><p>Status: <b>'+esc(ml.status||'not evaluated')+'</b></p><p>Samples: <b>'+Number(ml.sample_count||0).toLocaleString()+'</b></p><p>ML models are challengers only; no automatic promotion.</p></div></div><p class="op-note">'+esc(d.methodology?.scores||'Scores are descriptive research ranks, not probabilities.')+' Historical hit rates are conditional past outcomes and are not guarantees of future performance.</p></section>'+
+ '<div class="op-foot">Generated '+esc(d.generated_at||'—')+' · Source: '+esc(d.source||'—')+' · Minimum history: '+esc(d.methodology?.minimum_history_sessions??'—')+' sessions · Forward outcome horizons: '+esc((d.methodology?.forward_outcome_horizons_sessions||[]).join(' / '))+' sessions.</div></div>';
+ const app=document.getElementById('app');
+ app.onclick=function(ev){const b=ev.target.closest('[data-op-engine],[data-op-market],[data-op-symbol],[data-op-clear]');if(!b)return;
+ if(b.hasAttribute('data-op-engine'))ui.engine=b.getAttribute('data-op-engine');
+ if(b.hasAttribute('data-op-market'))ui.market=b.getAttribute('data-op-market');
+ if(b.hasAttribute('data-op-symbol'))ui.symbol=b.getAttribute('data-op-symbol');
+ if(b.hasAttribute('data-op-clear'))ui.symbol='';
+ renderAIPulse();
+ };
+ const search=document.getElementById('opSearch');if(search)search.addEventListener('input',function(){ui.search=this.value;const pos=this.selectionStart;renderAIPulse();const next=document.getElementById('opSearch');next.focus();next.setSelectionRange(pos,pos)});
+}
+
+async function init(){try{const[data,last,tech,opportunityPulse]=await Promise.all([fetchFirst(DATA_PATHS),fetchFirst(LAST_PATHS,true),fetchFirst(TECH_PATHS,true),fetchFirst(OPPORTUNITY_PULSE_PATHS,true).catch(()=>null)]);const n=norm(data);STATE.data=data;STATE.last=last;STATE.techRaw=tech;STATE.opportunityPulse=opportunityPulse;STATE.techMap=buildTechMap(tech);STATE.groups=n.groups;STATE.items=n.items;STATE.group=STATE.groups[0]?.market_group||'ALL';setUpdated();buildStrip();render()}catch(e){document.getElementById('app').innerHTML=`<div class="err"><b>Unable to load MarketPulse data.</b><br>${esc(e.message)}<br><br>Expected JSON paths: ${DATA_PATHS.join(', ')}</div>`}}init();
 </script>
 </body></html>
